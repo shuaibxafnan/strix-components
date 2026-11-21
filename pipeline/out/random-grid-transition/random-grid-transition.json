@@ -29,7 +29,7 @@
     {"name": "scrubAmount", "type": "number", "default": 2.5},
     {"name": "lerp", "type": "number", "default": 0.15},
     {"name": "showIntro", "type": "boolean", "default": true},
-    {"name": "introTitle", "type": "string", "default": "On-Scroll Mask Transitions"},
+    {"name": "introTitle", "type": "string", "default": "Qorvex"},
     {"name": "introHint", "type": "string", "default": "Scroll down"},
     {"name": "showOutro", "type": "boolean", "default": true},
     {"name": "outroText", "type": "string", "default": "End of transition"},

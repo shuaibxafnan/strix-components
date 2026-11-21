@@ -107,49 +107,16 @@ const GALLERY_LAYOUTS = [
 
 const PRINT_ROTATIONS = [-4, 3, -2, 5, -3, 2];
 
-const STYLE_TEXT =
-  "*,*::before,*::after{box-sizing:border-box;}" +
-  ".mgg-root{--mgg-mono:'IBM Plex Mono',ui-monospace,monospace;--mgg-display:'Fraunces','Iowan Old Style',serif;--mgg-body:'Inter',system-ui,sans-serif;position:relative;min-height:100vh;overflow:hidden;font-family:var(--mgg-body);isolation:isolate;}" +
-  ".mgg-grain{position:absolute;inset:-20%;z-index:1;pointer-events:none;opacity:0.05;mix-blend-mode:overlay;background-image:url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E\");}" +
-  ".mgg-bg-wrap{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:2;}" +
-  ".mgg-bg-gallery{position:absolute;top:0;left:0;width:100%;height:min(62vh,520px);display:grid;grid-template-columns:repeat(25,4%);grid-template-rows:repeat(25,4%);}" +
-  ".mgg-print{opacity:0;position:relative;justify-self:start;padding:6px 6px 20px;background:var(--mgg-paper);box-shadow:0 12px 30px -12px rgba(0,0,0,0.55);will-change:transform;}" +
-  ".mgg-print img{display:block;width:100%;height:100%;object-fit:cover;filter:sepia(0.12) contrast(1.03);}" +
-  ".mgg-print::after{content:attr(data-idx);position:absolute;left:6px;bottom:5px;font-family:var(--mgg-mono);font-size:8px;letter-spacing:0.08em;color:#00000088;}" +
-  ".mgg-print.mgg-size-a{width:clamp(130px,26vw,260px);}" +
-  ".mgg-print.mgg-size-b{width:clamp(96px,19vw,180px);}" +
-  ".mgg-print.mgg-align-start{align-self:start;}" +
-  ".mgg-print.mgg-align-end{align-self:end;}" +
-  ".mgg-menu{position:relative;z-index:10;display:flex;flex-direction:column;align-items:center;width:100%;max-width:980px;margin:16vh auto 0;padding:0 2rem;user-select:none;}" +
-  ".mgg-row{cursor:pointer;position:relative;display:flex;justify-content:center;align-items:baseline;gap:1.25rem;padding:1.1rem 0;width:100%;border-top:1px solid var(--mgg-line);overflow:hidden;}" +
-  ".mgg-menu > .mgg-row:first-child{border-top:none;}" +
-  ".mgg-menu > .mgg-row:last-child{border-bottom:1px solid var(--mgg-line);}" +
-  ".mgg-plate{font-family:var(--mgg-mono);font-size:0.75rem;letter-spacing:0.1em;color:var(--mgg-accent);flex:0 0 auto;padding-top:0.6em;}" +
-  ".mgg-row-title{font-family:var(--mgg-display);font-style:italic;font-weight:650;font-size:clamp(2.4rem,7vw,6rem);line-height:1;overflow:hidden;flex:1 1 auto;}" +
-  ".mgg-row-title span{display:inline-block;color:var(--mgg-paper);transition:color 0.25s ease;}" +
-  ".mgg-row.is-selected .mgg-row-title span,.mgg-row:hover .mgg-row-title span{color:var(--mgg-accent);}" +
-  ".mgg-row-cta{display:inline-flex;align-items:center;gap:0.5rem;font-family:var(--mgg-mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--mgg-paper);opacity:0;flex:0 0 auto;padding-top:0.6em;}" +
-  ".mgg-row-cta::after{content:'\\2192';font-size:0.9rem;transition:transform 0.25s ease;}" +
-  ".mgg-row-cta:hover::after{transform:translateX(4px);}" +
-  ".mgg-page{position:fixed;inset:0;z-index:30;overflow-y:auto;pointer-events:none;opacity:0;transition:opacity 0.4s ease;}" +
-  ".mgg-page.is-open{pointer-events:auto;opacity:1;}" +
-  ".mgg-content{max-width:980px;margin:0 auto;padding:5rem 2rem 8rem;text-align:center;}" +
-  ".mgg-back{display:inline-flex;align-items:center;gap:0.6rem;cursor:pointer;margin-bottom:3rem;font-family:var(--mgg-mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--mgg-paper);}" +
-  ".mgg-back svg{transform:rotate(180deg);}" +
-  ".mgg-content-eyebrow{display:block;font-family:var(--mgg-mono);font-size:0.72rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--mgg-accent-strong);margin-bottom:1rem;}" +
-  ".mgg-content-title{font-family:var(--mgg-display);font-style:italic;font-weight:650;font-size:clamp(2.6rem,7vw,6.5rem);margin:0 0 1.75rem;line-height:0.98;color:var(--mgg-paper);}" +
-  ".mgg-content-intro{margin:0 auto 1.25rem;font-size:1.2rem;line-height:1.55;max-width:440px;color:var(--mgg-paper);}" +
-  ".mgg-content-date{display:block;margin-bottom:3rem;font-family:var(--mgg-mono);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;color:var(--mgg-muted);}" +
-  ".mgg-gallery{margin-top:2rem;display:grid;grid-gap:1px;background:var(--mgg-line);border:1px solid var(--mgg-line);grid-template-columns:repeat(3,1fr);}" +
-  ".mgg-gallery figure{margin:0;opacity:0;transform:translateY(18px);background:var(--mgg-ink);padding:0.85rem 0.85rem 1.1rem;}" +
-  ".mgg-gallery img{width:100%;display:block;object-fit:cover;aspect-ratio:4/5;filter:sepia(0.1) contrast(1.03);}" +
-  ".mgg-gallery figcaption{margin-top:0.65rem;display:flex;justify-content:space-between;font-family:var(--mgg-mono);font-size:0.68rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--mgg-muted);}" +
-  ".mgg-cursor{display:none;}" +
-  "@media (any-pointer:fine){.mgg-cursor{position:fixed;top:0;left:0;pointer-events:none;z-index:9999;display:block;}}" +
-  ".mgg-cursor-ring{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--mgg-accent-strong);transition:border-color 0.2s ease;}" +
-  ".mgg-cursor-dot{position:absolute;top:11px;left:11px;width:4px;height:4px;border-radius:50%;background:var(--mgg-accent-strong);}" +
-  "@media (max-width:640px){.mgg-gallery{grid-template-columns:repeat(2,1fr);}.mgg-row{gap:0.75rem;}.mgg-plate{display:none;}}" +
-  "@media (prefers-reduced-motion:reduce){.mgg-print,.mgg-row-title span,.mgg-gallery figure{transition:none !important;}}";
+
+const GRAIN =
+  `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")`;
+
+const MONO = "font-['IBM_Plex_Mono',ui-monospace,monospace]";
+const DISPLAY = "font-['Fraunces','Iowan_Old_Style',serif]";
+const PAPER = "text-[color:var(--mgg-paper)]";
+const ACCENT = "text-[color:var(--mgg-accent)]";
+const MUTED = "text-[color:var(--mgg-muted)]";
+const LINE = "border-[color:var(--mgg-line)]";
 
 export default function MenuGridGallery({
   inkColor = "#121410",
@@ -194,22 +161,22 @@ export default function MenuGridGallery({
         const gsap = mod.gsap || mod.default;
         if (cancelled || !gsap || !rootRef.current) return;
         const root = rootRef.current;
-        ctx = gsap.context(() => {});
+        ctx = gsap.context(() => { });
 
-        const menuItemEls = [...root.querySelectorAll(".mgg-row")];
-        const galleryEls = [...root.querySelectorAll(".mgg-bg-gallery")];
-        const pageEls = [...root.querySelectorAll(".mgg-page")];
+        const menuItemEls = [...root.querySelectorAll("[data-row]")];
+        const galleryEls = [...root.querySelectorAll("[data-bg-gallery]")];
+        const pageEls = [...root.querySelectorAll("[data-page]")];
 
         gsap.set(
-          menuItemEls.map((el) => el.querySelector(".mgg-row-cta")),
+          menuItemEls.map((el) => el.querySelector("[data-cta]")),
           { opacity: 0 },
         );
 
         const highlight = (idx) => {
           const gallery = galleryEls[idx];
-          const bgItems = [...gallery.querySelectorAll(".mgg-print")];
+          const bgItems = [...gallery.querySelectorAll("[data-print]")];
           menuItemEls[idx].classList.add("is-selected");
-          gsap.set(menuItemEls[idx].querySelector(".mgg-row-cta"), {
+          gsap.set(menuItemEls[idx].querySelector("[data-cta]"), {
             opacity: 1,
           });
           gsap.fromTo(
@@ -241,10 +208,10 @@ export default function MenuGridGallery({
           nextItem.classList.add("is-selected");
 
           const curGalleryItems = [
-            ...galleryEls[curIdx].querySelectorAll(".mgg-print"),
+            ...galleryEls[curIdx].querySelectorAll("[data-print]"),
           ];
           const nextGalleryItems = [
-            ...galleryEls[nextIdx].querySelectorAll(".mgg-print"),
+            ...galleryEls[nextIdx].querySelectorAll("[data-print]"),
           ];
 
           gsap
@@ -254,12 +221,12 @@ export default function MenuGridGallery({
               onComplete: () => (isAnimatingRef.current = false),
             })
             .to(
-              nextItem.querySelector(".mgg-row-title span"),
+              nextItem.querySelector("[data-title] span"),
               { ease: "expo.in", duration: 0.5, y: dir * -100 + "%" },
               0,
             )
             .to(
-              nextItem.querySelector(".mgg-row-title span"),
+              nextItem.querySelector("[data-title] span"),
               {
                 ease: "expo",
                 duration: 0.8,
@@ -269,7 +236,7 @@ export default function MenuGridGallery({
               0.5,
             )
             .to(
-              curItem.querySelector(".mgg-row-cta"),
+              curItem.querySelector("[data-cta]"),
               { y: "100%", opacity: 0 },
               0,
             )
@@ -284,7 +251,7 @@ export default function MenuGridGallery({
             )
             .addLabel("upcoming", 0.1)
             .to(
-              nextItem.querySelector(".mgg-row-cta"),
+              nextItem.querySelector("[data-cta]"),
               { startAt: { y: dir * 100 + "%" }, y: "0%", opacity: 1 },
               "upcoming",
             )
@@ -310,9 +277,9 @@ export default function MenuGridGallery({
           const page = pageEls[idx];
           const item = menuItemEls[idx];
           const galleryItems = [
-            ...galleryEls[idx].querySelectorAll(".mgg-print"),
+            ...galleryEls[idx].querySelectorAll("[data-print]"),
           ];
-          const figures = [...page.querySelectorAll(".mgg-gallery figure")];
+          const figures = [...page.querySelectorAll("[data-gallery] figure")];
 
           gsap
             .timeline({
@@ -331,7 +298,7 @@ export default function MenuGridGallery({
               0,
             )
             .to(
-              menuItemEls.map((el) => el.querySelector(".mgg-row-title span")),
+              menuItemEls.map((el) => el.querySelector("[data-title] span")),
               { y: "100%", stagger: { each: 0.03, from: "end" } },
               0,
             )
@@ -359,18 +326,18 @@ export default function MenuGridGallery({
             })
             .to(document.body, { backgroundColor: inkColor }, 0)
             .to(
-              page.querySelectorAll(".mgg-gallery figure"),
+              page.querySelectorAll("[data-gallery] figure"),
               { opacity: 0, y: 18, stagger: 0.05 },
               0,
             )
             .addLabel("menuBack", 0.3)
             .to(
-              menuItemEls.map((el) => el.querySelector(".mgg-row-title span")),
+              menuItemEls.map((el) => el.querySelector("[data-title] span")),
               { y: "0%", stagger: { each: 0.03, from: "start" } },
               "menuBack",
             )
             .to(
-              [...galleryEls[idx].querySelectorAll(".mgg-print")],
+              [...galleryEls[idx].querySelectorAll("[data-print]")],
               {
                 y: 0,
                 rotation: (i, t) => t.dataset.rot,
@@ -380,7 +347,7 @@ export default function MenuGridGallery({
               "menuBack",
             )
             .to(
-              menuItemEls[idx].querySelector(".mgg-row-cta"),
+              menuItemEls[idx].querySelector("[data-cta]"),
               { y: "0%" },
               "menuBack",
             );
@@ -393,7 +360,7 @@ export default function MenuGridGallery({
             const direction = currentRef.current < idx ? "up" : "down";
             ctx.add(() => toggleMenuItems(idx, direction));
           };
-          const ctaEl = itemEl.querySelector(".mgg-row-cta");
+          const ctaEl = itemEl.querySelector("[data-cta]");
           const onCtaClick = (ev) => {
             ev.stopPropagation();
             if (isAnimatingRef.current) return;
@@ -408,7 +375,7 @@ export default function MenuGridGallery({
         });
 
         pageEls.forEach((page, idx) => {
-          const backEl = page.querySelector(".mgg-back");
+          const backEl = page.querySelector("[data-back]");
           const onBack = (ev) => {
             ev.preventDefault();
             ctx.add(() => showMenu(idx));
@@ -441,7 +408,7 @@ export default function MenuGridGallery({
 
           window.addEventListener("mousemove", onFirstMove, { once: true });
 
-          const links = [...root.querySelectorAll("a, .mgg-row, .mgg-back")];
+          const links = [...root.querySelectorAll("a, [data-row], [data-back]")];
           const onEnter = () => (state.scale = 1.9);
           const onLeave = () => (state.scale = 1);
           links.forEach((l) => {
@@ -459,7 +426,7 @@ export default function MenuGridGallery({
           };
         }
       })
-      .catch(() => {});
+      .catch(() => { });
 
     return () => {
       cancelled = true;
@@ -469,10 +436,10 @@ export default function MenuGridGallery({
       const root = rootRef.current;
       if (!root) return;
       root
-        .querySelectorAll(".mgg-row")
+        .querySelectorAll("[data-row]")
         .forEach((el) => el._mggCleanup && el._mggCleanup());
       root
-        .querySelectorAll(".mgg-page")
+        .querySelectorAll("[data-page]")
         .forEach((el) => el._mggCleanup && el._mggCleanup());
       if (root._mggCursorCleanup) root._mggCursorCleanup();
     };
@@ -484,34 +451,50 @@ export default function MenuGridGallery({
     "--mgg-ink": inkColor,
     "--mgg-paper": paperColor,
     "--mgg-accent": accentColor,
-    "--mgg-accent-strong": accentColor,
     "--mgg-muted": "rgba(237,230,216,0.5)",
     "--mgg-line": "rgba(237,230,216,0.16)",
   };
 
   return (
-    <div ref={rootRef} className={`mgg-root ${className}`} style={rootVars}>
-      <style>{STYLE_TEXT}</style>
-      <div className="mgg-grain" />
+    <div
+      ref={rootRef}
+      className={`relative isolate flex min-h-screen w-full items-center justify-center overflow-hidden font-['Inter',system-ui,sans-serif] ${className}`}
+      style={rootVars}
+    >
+      <div
+        className="pointer-events-none absolute -inset-[20%] z-[1] opacity-5 mix-blend-overlay"
+        style={{ backgroundImage: GRAIN }}
+      />
 
-      <div className="mgg-bg-wrap">
+      <div className="pointer-events-none absolute inset-0 z-[2] overflow-hidden">
         {items.map((item, idx) => (
-          <div className="mgg-bg-gallery" key={`bg-${idx}`}>
+          <div
+            data-bg-gallery
+            key={`bg-${idx}`}
+            className="absolute left-0 top-1/2 grid h-[min(62vh,520px)] w-full -translate-y-1/2 grid-cols-[repeat(25,4%)] grid-rows-[repeat(25,4%)]"
+          >
             {item.images.map((src, i) => {
               const [row, col] =
                 GALLERY_LAYOUTS[idx % GALLERY_LAYOUTS.length][i].split("/");
               const isOdd = (i + 1) % 2 !== 0;
-              const sizeClass = isOdd ? "mgg-size-b" : "mgg-size-a";
-              const alignClass = i < 3 ? "mgg-align-start" : "mgg-align-end";
+              const sizeClass = isOdd
+                ? "w-[clamp(96px,19vw,180px)]"
+                : "w-[clamp(130px,26vw,260px)]";
+              const alignClass = i < 3 ? "self-start" : "self-end";
               return (
                 <div
                   key={i}
-                  className={`mgg-print ${sizeClass} ${alignClass}`}
+                  data-print
+                  className={`relative justify-self-start bg-[color:var(--mgg-paper)] px-1.5 pb-5 pt-1.5 opacity-0 shadow-[0_12px_30px_-12px_rgba(0,0,0,0.55)] will-change-transform after:absolute after:bottom-[5px] after:left-1.5 after:text-[8px] after:tracking-[0.08em] after:text-[#00000088] after:content-[attr(data-idx)] motion-reduce:transition-none ${MONO} ${sizeClass} ${alignClass}`}
                   data-idx={`${String(idx + 1).padStart(2, "0")}.${i + 1}`}
                   data-rot={PRINT_ROTATIONS[i]}
                   style={{ gridRow: row, gridColumn: col }}
                 >
-                  <img src={src} alt="" />
+                  <img
+                    src={src}
+                    alt=""
+                    className="block h-full w-full object-cover sepia-[0.12] contrast-[1.03]"
+                  />
                 </div>
               );
             })}
@@ -519,63 +502,117 @@ export default function MenuGridGallery({
         ))}
       </div>
 
-      <nav className="mgg-menu">
+      <nav className="relative z-10 mx-auto flex w-full max-w-[980px] select-none flex-col items-center px-8">
         {items.map((item, idx) => (
           <a
             key={idx}
+            data-row
             href={`#content-${idx}`}
-            className={`mgg-row${idx === 0 ? " is-selected" : ""}`}
+            className={`group relative flex w-full cursor-pointer items-baseline justify-center gap-3 overflow-hidden border-t py-[1.1rem] first:border-t-0 last:border-b sm:gap-5 ${LINE}${idx === 0 ? " is-selected" : ""}`}
           >
-            <span className="mgg-plate">
+            <span
+              className={`hidden flex-none pt-[0.6em] text-xs tracking-[0.1em] sm:block ${MONO} ${ACCENT}`}
+            >
               {plateLabel}{String(idx + 1).padStart(2, "0")}
             </span>
-            <span className="mgg-row-title">
-              <span>{item.title}</span>
+            <span
+              data-title
+              className={`flex-1 overflow-hidden text-center text-[clamp(2.4rem,7vw,6rem)] font-[650] italic leading-none ${DISPLAY}`}
+            >
+              <span
+                className={`inline-block transition-colors duration-[250ms] group-hover:text-[color:var(--mgg-accent)] group-[.is-selected]:text-[color:var(--mgg-accent)] motion-reduce:transition-none ${PAPER}`}
+              >
+                {item.title}
+              </span>
             </span>
-            <span className="mgg-row-cta">{exploreLabel}</span>
+            <span
+              data-cta
+              className={`inline-flex flex-none items-center gap-2 pt-[0.6em] text-[0.72rem] uppercase tracking-[0.14em] opacity-0 after:text-[0.9rem] after:transition-transform after:duration-[250ms] after:content-['→'] hover:after:translate-x-1 ${MONO} ${PAPER}`}
+            >
+              {exploreLabel}
+            </span>
           </a>
         ))}
       </nav>
 
       {items.map((item, idx) => (
-        <div className="mgg-page" key={`page-${idx}`}>
-          <div className="mgg-content">
-            <div className="mgg-back">
-              <svg
-                width="16"
-                height="16"
-                viewBox="0 0 511.996 511.996"
-                fill="currentColor"
+        <div
+          data-page
+          key={`page-${idx}`}
+          className="pointer-events-none fixed inset-0 z-30 overflow-y-auto opacity-0 transition-opacity duration-[400ms] [&.is-open]:pointer-events-auto [&.is-open]:opacity-100"
+        >
+          <div className="flex min-h-full items-center justify-center">
+            <div className="w-full max-w-[980px] px-8 pb-32 pt-20 text-center">
+              <div
+                data-back
+                className={`mb-12 inline-flex cursor-pointer items-center gap-[0.6rem] text-[0.72rem] uppercase tracking-[0.14em] ${MONO} ${PAPER}`}
               >
-                <path d="M462.51 220.392H172.707l67.017-68.342a7.133 7.133 0 00.014-9.956l-39.544-40.612a7.13 7.13 0 00-10.204 0L44.383 251.028a7.128 7.128 0 000 9.941L189.99 410.514c1.338 1.375 3.176 2.15 5.099 2.15s3.76-.775 5.105-2.15l39.544-40.612a7.126 7.126 0 00-.014-9.956l-67.017-68.342H462.51c3.93 0 7.12-3.19 7.12-7.12v-56.97a7.124 7.124 0 00-7.12-7.122z" />
-              </svg>
-              <span>{backLabel}</span>
-            </div>
-            <span className="mgg-content-eyebrow">
-              {eyebrowLabel} {plateLabel}{String(idx + 1).padStart(2, "0")}
-            </span>
-            <h2 className="mgg-content-title">{item.title}</h2>
-            <p className="mgg-content-intro">{item.intro}</p>
-            <span className="mgg-content-date">{item.date}</span>
-            <div className="mgg-gallery">
-              {item.galleryImages.map((src, i) => (
-                <figure key={i}>
-                  <img src={src} alt="" />
-                  <figcaption>
-                    <span>{item.captions[i % item.captions.length]}</span>
-                    <span>{String(i + 1).padStart(2, "0")}</span>
-                  </figcaption>
-                </figure>
-              ))}
+                <svg
+                  width="16"
+                  height="16"
+                  viewBox="0 0 511.996 511.996"
+                  fill="currentColor"
+                  className="rotate-180"
+                >
+                  <path d="M462.51 220.392H172.707l67.017-68.342a7.133 7.133 0 00.014-9.956l-39.544-40.612a7.13 7.13 0 00-10.204 0L44.383 251.028a7.128 7.128 0 000 9.941L189.99 410.514c1.338 1.375 3.176 2.15 5.099 2.15s3.76-.775 5.105-2.15l39.544-40.612a7.126 7.126 0 00-.014-9.956l-67.017-68.342H462.51c3.93 0 7.12-3.19 7.12-7.12v-56.97a7.124 7.124 0 00-7.12-7.122z" />
+                </svg>
+                <span>{backLabel}</span>
+              </div>
+              <span
+                className={`mb-4 block text-[0.72rem] uppercase tracking-[0.14em] ${MONO} ${ACCENT}`}
+              >
+                {eyebrowLabel} {plateLabel}{String(idx + 1).padStart(2, "0")}
+              </span>
+              <h2
+                className={`mb-7 mt-0 text-[clamp(2.6rem,7vw,6.5rem)] font-[650] italic leading-[0.98] ${DISPLAY} ${PAPER}`}
+              >
+                {item.title}
+              </h2>
+              <p
+                className={`mx-auto mb-5 max-w-[440px] text-[1.2rem] leading-[1.55] ${PAPER}`}
+              >
+                {item.intro}
+              </p>
+              <span
+                className={`mb-12 block text-[0.72rem] uppercase tracking-[0.1em] ${MONO} ${MUTED}`}
+              >
+                {item.date}
+              </span>
+              <div
+                data-gallery
+                className={`mt-8 grid grid-cols-2 gap-px border bg-[color:var(--mgg-line)] sm:grid-cols-3 ${LINE}`}
+              >
+                {item.galleryImages.map((src, i) => (
+                  <figure
+                    key={i}
+                    className="m-0 bg-[color:var(--mgg-ink)] px-[0.85rem] pb-[1.1rem] pt-[0.85rem] opacity-0 [transform:translateY(18px)] motion-reduce:transition-none"
+                  >
+                    <img
+                      src={src}
+                      alt=""
+                      className="block aspect-[4/5] w-full object-cover sepia-[0.1] contrast-[1.03]"
+                    />
+                    <figcaption
+                      className={`mt-[0.65rem] flex justify-between text-[0.68rem] uppercase tracking-[0.06em] ${MONO} ${MUTED}`}
+                    >
+                      <span>{item.captions[i % item.captions.length]}</span>
+                      <span>{String(i + 1).padStart(2, "0")}</span>
+                    </figcaption>
+                  </figure>
+                ))}
+              </div>
             </div>
           </div>
         </div>
       ))}
 
       {enableCursor && (
-        <div ref={cursorRef} className="mgg-cursor">
-          <div className="mgg-cursor-ring" />
-          <div className="mgg-cursor-dot" />
+        <div
+          ref={cursorRef}
+          className="pointer-events-none fixed left-0 top-0 z-[9999] hidden [@media(any-pointer:fine)]:block"
+        >
+          <div className="h-[26px] w-[26px] rounded-full border-[1.5px] border-[color:var(--mgg-accent)] transition-colors duration-200" />
+          <div className="absolute left-[11px] top-[11px] h-1 w-1 rounded-full bg-[color:var(--mgg-accent)]" />
         </div>
       )}
     </div>

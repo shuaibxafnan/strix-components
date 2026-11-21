@@ -1,12 +1,16 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useEffect, useId, useRef, useState } from "react";
+
+const photo = (id) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=1200&h=1200&q=80`;
 
 const DEFAULT_IMAGES = [
-  "https://images.unsplash.com/photo-1595857819837-1c820f33e62d?auto=format&fit=crop&w=1534&q=80",
-  "https://images.unsplash.com/photo-1595719078597-f8ba9cc6ae72?auto=format&fit=crop&w=1533&q=80",
-  "https://images.unsplash.com/photo-1462804993656-fac4ff489837?auto=format&fit=crop&w=3150&q=80",
-];
+  "1752150127767-77bccbed07e2",
+  "1781935307999-e8bb5e62ebb1",
+  "1533387520709-752d83de3630",
+  "1759458856846-097935f54111",
+].map(photo);
 
 class SupahBlob {
   constructor(obj) {
@@ -116,7 +120,8 @@ export default function BlobCarousel({
   const path1Ref = useRef(null);
   const path2Ref = useRef(null);
   const imagesRef = useRef(null);
-  const maskId = useRef(`blob-mask-${Math.random().toString(36).slice(2, 8)}`);
+  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
+  const maskId = useRef(`blob-mask-${uid}`);
 
   useEffect(() => {
     let cancelled = false;
@@ -202,7 +207,7 @@ export default function BlobCarousel({
           aspectRatio: "1",
         }}
       >
-          <svg
+        <svg
           viewBox="0 0 800 800"
           className="absolute inset-0 w-full h-full pointer-events-none"
           style={{ zIndex: 1 }}
@@ -212,7 +217,7 @@ export default function BlobCarousel({
               <path ref={path1Ref} />
             </clipPath>
           </defs>
-              <path
+          <path
             ref={path2Ref}
             fill={blobBgFill}
             stroke={blobBgStroke}
@@ -220,7 +225,7 @@ export default function BlobCarousel({
           />
         </svg>
 
-          <div
+        <div
           ref={imagesRef}
           className="absolute inset-0 overflow-hidden"
           style={{
@@ -247,7 +252,7 @@ export default function BlobCarousel({
             />
           ))}
 
-              <div
+          <div
             className="absolute inset-0 pointer-events-none"
             style={{
               zIndex: 3,
@@ -257,7 +262,7 @@ export default function BlobCarousel({
           />
         </div>
 
-          <div
+        <div
           className="absolute flex items-baseline gap-1 font-mono select-none"
           style={{
             zIndex: 10,
@@ -280,7 +285,7 @@ export default function BlobCarousel({
           </span>
         </div>
 
-          <div
+        <div
           className="absolute flex gap-2 items-center"
           style={{
             zIndex: 10,
@@ -308,7 +313,7 @@ export default function BlobCarousel({
           ))}
         </div>
 
-          <button
+        <button
           aria-label="Next slide"
           onClick={handleNext}
           className="absolute flex items-center justify-center rounded-full select-none cursor-pointer overflow-hidden group"
@@ -340,7 +345,7 @@ export default function BlobCarousel({
             e.currentTarget.style.transform = "rotate(-18deg) scale(1)";
           }}
         >
-              <span
+          <span
             className="absolute inset-0 rounded-full pointer-events-none group-hover:scale-100"
             style={{
               boxShadow: `inset 0 0 0 10px rgba(255,255,255,0.18)`,

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "drag-float-3d-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "drag-float3-d-gallery -> drag-float-3d-gallery. Added className, imageAlt props. Nothing removed. No frame change; no variants. 100vh stage uses window size; touch scroll blocked over it (fixed).",
-  "updatedAt": "2026-11-01T06:22:27.763Z",
+  "updatedAt": "2026-11-10T17:51:37.683Z",
   "gateOutput": "gates passed"
 }

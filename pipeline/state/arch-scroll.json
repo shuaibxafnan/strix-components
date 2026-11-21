@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "arch-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Output is a copy of gold ArchScroll; not diffed line by line against source. Outfit font links removed (template 1.5 conflict). className/textColor/linkTextColor props. Gates passed.",
-  "updatedAt": "2026-10-31T19:53:53.477Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.313Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/arch-scroll/arch-scroll.jsx",
+    "metaKey": "components/scroll-section-layouts/arch-scroll/arch-scroll.json",
+    "codeSha256": "918b4d31e7a0814ebb970d3646ce99a058453ef4d174aec61d24087054b9a432",
+    "publishedAt": "2026-11-08T18:30:54.568Z",
+    "codeFile": "arch-scroll.jsx",
+    "metaHash": "5caeec6c43665eeabd08db5752babf144c4f1a3dabace7ac5b74e9f9c0ba4b29"
+  }
 }

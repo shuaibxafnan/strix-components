@@ -3,48 +3,126 @@
     "name": "Clipped Scroll Gallery",
     "category": "scroll-section-layouts",
     "isReactBits": false,
-    "description": "Pinned scroll sequence where a 3D perspective image collage zooms toward the viewer, followed by full-screen slides that wipe away with clip-path while a thumbnail stack reveals in sync.",
+    "description": "Full-screen intro, then a pinned scroll sequence where full-screen slides wipe away with clip-path while a thumbnail stack reveals in sync, then a closing outro.",
     "contents": [
-        "Header and footer labels around the sequence",
-        "Perspective collage of images at configurable positions",
-        "Slides with blurred background image, title and meta lines",
-        "Thumbnail stack beside the slides"
+        "Intro section with title and animated scroll hint",
+        "Slides with blurred background image, counter, kicker pill, title and ruled meta rows",
+        "Thumbnail stack beside the slides",
+        "Outro section with label and closing text"
     ],
     "behavior": [
-        "Gallery section is pinned and scrubbed: the wrapper moves along Z while each image scales up",
         "Slide section is pinned and each slide clip-path wipes upward to reveal the next",
         "Thumbnails wipe in sync with a scrub lag",
-        "Layout refreshes on prop changes and all triggers are reverted on unmount"
+        "Layout refreshes on prop changes and all triggers are reverted on unmount",
+        "Intro hint chevron bounces continuously"
     ],
     "props": [
-        { "name": "images", "type": "string[]", "default": "12 sample Unsplash images" },
-        { "name": "imageAlts", "type": "string[]", "default": [] },
-        { "name": "bgColor", "type": "string", "default": "#0a0a0a" },
-        { "name": "textColor", "type": "string", "default": "#f5f5f5" },
-        { "name": "headerLabel", "type": "string", "default": "scroll down" },
-        { "name": "footerLabel", "type": "string", "default": "scroll up" },
-        { "name": "showBookends", "type": "boolean", "default": true },
-        { "name": "spacerCount", "type": "number", "default": 2 },
-        { "name": "perspective", "type": "string", "default": "100dvh" },
-        { "name": "galleryScrollLength", "type": "number", "default": 3 },
-        { "name": "galleryEndZ", "type": "string", "default": "50dvh" },
-        { "name": "galleryLayout", "type": "{width,left,right,top,endScale,aspect}[]", "default": "6 sample positions" },
-        { "name": "galleryCenterIndex", "type": "number", "default": 4 },
-        { "name": "slides", "type": "{title,meta,imageIndex}[]", "default": "3 sample slides" },
-        { "name": "parallaxScrollLength", "type": "number", "default": 3 },
-        { "name": "parallaxScrub", "type": "number", "default": 1 },
-        { "name": "blurAmount", "type": "number", "default": 12 },
-        { "name": "blurScale", "type": "number", "default": 1.1 },
-        { "name": "thumbWidth", "type": "string", "default": "35%" },
-        { "name": "thumbLeft", "type": "string", "default": "7.5%" },
-        { "name": "thumbAspect", "type": "string", "default": "1/1" },
-        { "name": "className", "type": "string", "default": "" }
+        {
+            "name": "images",
+            "type": "string[]",
+            "default": "3 sample Unsplash images"
+        },
+        {
+            "name": "imageAlts",
+            "type": "string[]",
+            "default": []
+        },
+        {
+            "name": "slides",
+            "type": "{kicker,title,meta,imageIndex}[]",
+            "default": "3 sample slides"
+        },
+        {
+            "name": "bgColor",
+            "type": "string",
+            "default": "#0a0a0a"
+        },
+        {
+            "name": "textColor",
+            "type": "string",
+            "default": "#f5f5f5"
+        },
+        {
+            "name": "showIntro",
+            "type": "boolean",
+            "default": true
+        },
+        {
+            "name": "introTitle",
+            "type": "string",
+            "default": "Qorvex"
+        },
+        {
+            "name": "introHint",
+            "type": "string",
+            "default": "Scroll down"
+        },
+        {
+            "name": "showOutro",
+            "type": "boolean",
+            "default": true
+        },
+        {
+            "name": "outroText",
+            "type": "string",
+            "default": "End of transition"
+        },
+        {
+            "name": "outroLabel",
+            "type": "string",
+            "default": "FIN"
+        },
+        {
+            "name": "scrollLength",
+            "type": "number",
+            "default": 3
+        },
+        {
+            "name": "scrub",
+            "type": "number",
+            "default": 1
+        },
+        {
+            "name": "blurAmount",
+            "type": "number",
+            "default": 12
+        },
+        {
+            "name": "blurScale",
+            "type": "number",
+            "default": 1.1
+        },
+        {
+            "name": "thumbAspect",
+            "type": "string",
+            "default": "1/1"
+        },
+        {
+            "name": "titleFontFamily",
+            "type": "string",
+            "default": "'Playfair Display', serif"
+        },
+        {
+            "name": "bodyFontFamily",
+            "type": "string",
+            "default": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+        },
+        {
+            "name": "labelFontFamily",
+            "type": "string",
+            "default": "'Space Mono', monospace"
+        },
+        {
+            "name": "className",
+            "type": "string",
+            "default": ""
+        }
     ],
     "editableByProps": [
-        "Images, alt text, slide titles and meta lines",
-        "Collage positions, sizes and zoom amounts",
-        "Background and text colors, header and footer labels",
-        "Scroll lengths, blur, thumbnail size and position"
+        "Images, alt text, slide kickers, titles and meta lines",
+        "Intro and outro: visibility, title, hint, label, closing text",
+        "Background and text colors, fonts",
+        "Scroll length, scrub lag, blur and thumbnail aspect"
     ],
     "needsCodeEdit": [
         {
@@ -52,17 +130,39 @@
             "where": "CLOSED_CLIP constant"
         },
         {
-            "change": "Change typography",
-            "where": "Root div className font-[Helvetica,Arial,sans-serif]"
+            "change": "Change thumbnail size and position",
+            "where": "thumbnail wrapper className"
+        },
+        {
+            "change": "Change the intro hint chevron animation",
+            "where": "style block keyframes at the end of the component"
         }
     ],
     "fixed": [
-        "Pins two sections with GSAP ScrollTrigger and adds scroll distance to the page",
-        "Includes full-screen spacer blocks between the gallery and slides (spacerCount) to give scroll room",
-        "Image index slots are shared between the collage and slides and wrap around the images array"
+        "Pins the slide section with GSAP ScrollTrigger and adds scroll distance to the page",
+        "Pinned section height is (scrollLength + 1) times 100vh, intro and outro are 100dvh each",
+        "Slide image indexes wrap around the images array",
+        "Loads Playfair Display and Space Mono from Google Fonts at mount"
     ],
-    "mood": ["cinematic", "immersive", "editorial", "dark"],
-    "industries": ["photography", "portfolio", "travel", "art", "agency"],
-    "sections": ["gallery", "portfolio"],
-    "dependencies": ["gsap"]
+    "mood": [
+        "cinematic",
+        "immersive",
+        "editorial",
+        "dark"
+    ],
+    "industries": [
+        "photography",
+        "portfolio",
+        "travel",
+        "art",
+        "agency"
+    ],
+    "sections": [
+        "hero",
+        "portfolio",
+        "gallery"
+    ],
+    "dependencies": [
+        "gsap"
+    ]
 }

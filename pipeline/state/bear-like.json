@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "bear-like-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "bear-like -> bear-like-button. Removed demo bgColor prop and page background. Frame added. GSAP CDN script loader replaced by npm dynamic import. Kept Roboto font link. No variants.",
-  "updatedAt": "2026-10-31T19:58:11.666Z",
+  "updatedAt": "2026-11-08T14:17:37.008Z",
   "gateOutput": "gates passed"
 }

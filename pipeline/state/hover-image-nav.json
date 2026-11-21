@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-image-nav",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed empty comment remnants. Added bgColor, textColor, className; white rgba now color-mix on --hn-text. Frame: none. Variants: none. Responsive ok. Google Fonts @import kept (Cormorant Garamond, DM Mono).",
-  "updatedAt": "2026-11-01T08:11:09.974Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:14.648Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/hover-image-nav/hover-image-nav.jsx",
+    "metaKey": "components/navigation-menus/hover-image-nav/hover-image-nav.json",
+    "codeSha256": "8b416db8df5771c90c3fbaa1d312f16db96e1e589f4c11772058b5d257226e4e",
+    "codeFile": "hover-image-nav.jsx",
+    "publishedAt": "2026-11-12T16:58:15.816Z",
+    "metaHash": "5a1b2024fa1f32f4711e00ea36cf66bdd30dc8503f03f56f35fba2d4ec232ba1"
+  }
 }

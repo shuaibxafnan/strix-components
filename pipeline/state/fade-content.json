@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "fade-content",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, metadata only. Category ui-elements. effect prop documented as variants (fade, focus, develop, dissolve, mist, pixel). Needs Tailwind invisible class; scroller falls back to #snap-main-container; noise effects append hidden SVG to body.",
-  "updatedAt": "2026-11-01T06:48:35.590Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.271Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/fade-content/fade-content.jsx",
+    "metaKey": "components/ui-elements/fade-content/fade-content.json",
+    "codeSha256": "761981579e10d937556110673d497661ba9ce0daa3afd35e9a0a637f2b814021",
+    "publishedAt": "2026-11-07T17:51:23.621Z",
+    "codeFile": "fade-content.jsx",
+    "metaHash": "ecc519a3f2f40e74fbe9ef290bf495686c13c15e2d7b4332ed28df4b6ea71528"
+  }
 }

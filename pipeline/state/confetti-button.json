@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "confetti-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added; variant prop (dark, white, grey) replaces isWhiteVariant/isGreyVariant; CDN gsap -> import('gsap'); unmount cleanup; confettiColors prop. Behavior change: invalid rgba(hex) shadows replaced with color-mix, so cannon and button shadows now render. Gates passed.",
-  "updatedAt": "2026-11-01T05:15:01.437Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.268Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/confetti-button/confetti-button.jsx",
+    "metaKey": "components/ui-elements/confetti-button/confetti-button.json",
+    "codeSha256": "117136f1d330c3db1faf0bfcb1a111a8b5634002b2335b88dc7d4a2034dd4f0d",
+    "codeFile": "confetti-button.jsx",
+    "publishedAt": "2026-11-10T17:37:16.218Z",
+    "metaHash": "f9a47fb6c997504119334e8182870c776ff7a5469d68399b1b4d427e43e73634"
+  }
 }

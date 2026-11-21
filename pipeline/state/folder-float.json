@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "folder-float",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. Dep matter-js. No variants. Inline-block root, no frame. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:17:33.868Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.357Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/folder-float/folder-float.jsx",
+    "metaKey": "components/ui-elements/folder-float/folder-float.json",
+    "codeSha256": "4bf56fad01a16e818c9724dd573e604abd39c054f58d39046e945fa05186295e",
+    "publishedAt": "2026-11-07T17:57:45.108Z",
+    "codeFile": "folder-float.jsx",
+    "metaHash": "d7c03000b3fbe42e17e784b9c96ca39379fff60f44ba5cceb9b86a47151fda85"
+  }
 }

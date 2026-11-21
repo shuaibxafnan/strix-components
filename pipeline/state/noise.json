@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "noise",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Decorative overlay, no children, no deps, no variants. Non-fixed mode needs relative parent. Pauses offscreen and under reduced motion.",
-  "updatedAt": "2026-11-01T10:14:47.090Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.487Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/noise/noise.jsx",
+    "metaKey": "components/backgrounds-3d/noise/noise.json",
+    "codeSha256": "a797bca1b52540805eea6ea09560986e3d834f15d6da01eaf3043d7336d73347",
+    "publishedAt": "2026-11-07T18:10:40.389Z",
+    "codeFile": "noise.jsx",
+    "metaHash": "705c9d2817f8ed3d565b77a718a9a23cc0c285dbb90a45cb07b64767369aca95"
+  }
 }

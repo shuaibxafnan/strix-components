@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "circular-web-gl-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "ogl CDN import replaced with import(ogl); added className; header comment removed. Agent gates not run (missing ajv, @babel/parser).",
-  "updatedAt": "2026-10-31T19:15:55.831Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.946Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/circular-web-gl-gallery/circular-web-gl-gallery.jsx",
+    "metaKey": "components/cards-galleries/circular-web-gl-gallery/circular-web-gl-gallery.json",
+    "codeSha256": "a14947f51584cb8dffd92ef4fef5041ebdf3bb0061e213b418abbc2d02046dac",
+    "publishedAt": "2026-11-08T18:59:49.701Z",
+    "codeFile": "circular-web-gl-gallery.jsx",
+    "metaHash": "87a474ae2da8bbb4ad18b68c54f4a070b253bef0b4d1b0cf4bb4b3d5e2f0e7cb"
+  }
 }

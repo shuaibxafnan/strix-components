@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "black-hole-portal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "BlackHoleVisualization -> BlackHolePortal. Removed CDN gsap script load (unused), isMounted placeholder; added enterLabel and className props; fixed cleanup of rAF and click timeouts. No frame change (full-bleed). No variants.",
-  "updatedAt": "2026-10-31T20:03:34.626Z",
+  "updatedAt": "2026-11-08T15:36:13.891Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

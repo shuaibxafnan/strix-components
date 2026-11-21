@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "crystallized-ball",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs ogl; renders nothing without WebGL2; parent must be sized; window pointer listeners; GPU-heavy up to 15000 particles; 8 presets, default plasma.",
-  "updatedAt": "2026-11-01T06:03:37.699Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.042Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/crystallized-ball/crystallized-ball.jsx",
+    "metaKey": "components/backgrounds-3d/crystallized-ball/crystallized-ball.json",
+    "codeSha256": "1bcd83b8d70122e5c6fc370575fce0ab29a4e979d718d59262c16d52bd8bced0",
+    "publishedAt": "2026-11-07T17:46:11.047Z",
+    "codeFile": "crystallized-ball.jsx",
+    "metaHash": "ee9f2a256e5714bfc17ccd7b06deb6b739febcb7c2a20002011e030483f55ac6"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "threads",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category backgrounds-3d. Needs WebGL2 and sized parent. Gates passed.",
-  "updatedAt": "2026-11-01T14:17:51.322Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.365Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/threads/threads.jsx",
+    "metaKey": "components/backgrounds-3d/threads/threads.json",
+    "codeSha256": "50df076168d5ce2eda93797e6e65b674bae0930e8264b04735d08ffa616f73eb",
+    "publishedAt": "2026-11-07T18:27:29.899Z",
+    "codeFile": "threads.jsx",
+    "metaHash": "bb77b31592f8d42010dbb5e18c5fbba09f95f49115c230e492b662671e8b7aee"
+  }
 }

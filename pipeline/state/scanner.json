@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "scanner",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Category backgrounds-3d. Variants on scanDirection. Needs WebGL2; parent needs size; window pointer listeners.",
-  "updatedAt": "2026-11-01T11:15:23.005Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.093Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/scanner/scanner.jsx",
+    "metaKey": "components/backgrounds-3d/scanner/scanner.json",
+    "codeSha256": "14788a9aabf71a182ba74932614104351c6db1edc416aebbfe168da300d0c619",
+    "publishedAt": "2026-11-07T18:18:04.576Z",
+    "codeFile": "scanner.jsx",
+    "metaHash": "5d8fd4d411ba4e595c79f7d17ee9dfc236345a575252b455706f2bcaff38e31a"
+  }
 }

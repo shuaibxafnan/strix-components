@@ -26,7 +26,8 @@ const DEFAULT_ITEMS = [
   {
     title: "White Low-Top Sneaker",
     price: "$75",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-001.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-001.png",
     brand: "Nike",
     primary_color: "white",
     primary_color_hex: "#f1f0eb",
@@ -34,7 +35,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Black Mesh Running Shoe",
     price: "$89",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-002.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-002.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#202124",
@@ -42,7 +44,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Cream Retro Basketball Sneaker",
     price: "$95",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-003.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-003.png",
     brand: "Nike",
     primary_color: "cream",
     primary_color_hex: "#d9cfb9",
@@ -50,7 +53,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Max 90",
     price: "$130",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-004.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-004.png",
     brand: "Nike",
     primary_color: "white",
     primary_color_hex: "#e9e7e2",
@@ -58,7 +62,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Max 97",
     price: "$175",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-005.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-005.png",
     brand: "Nike",
     primary_color: "silver",
     primary_color_hex: "#a7adb5",
@@ -66,7 +71,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Max 270",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-006.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-006.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#202124",
@@ -74,7 +80,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Max DN",
     price: "$160",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-007.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-007.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#242a26",
@@ -82,7 +89,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Force 1 Low White",
     price: "$115",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-008.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-008.png",
     brand: "Nike",
     primary_color: "white",
     primary_color_hex: "#f5f4ef",
@@ -90,7 +98,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Force 1 Low Triple Black",
     price: "$115",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-009.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-009.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#171717",
@@ -98,7 +107,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Dunk Low Navy",
     price: "$110",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-010.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-010.png",
     brand: "Nike",
     primary_color: "blue",
     primary_color_hex: "#243d70",
@@ -106,7 +116,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike SB Dunk Low Brown Cream",
     price: "$120",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-011.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-011.png",
     brand: "Nike",
     primary_color: "brown",
     primary_color_hex: "#76513e",
@@ -114,7 +125,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Air Jordan 1 High",
     price: "$180",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-012.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-012.png",
     brand: "Nike",
     primary_color: "red",
     primary_color_hex: "#b5282d",
@@ -122,7 +134,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Air Jordan 4",
     price: "$210",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-013.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-013.png",
     brand: "Nike",
     primary_color: "gray",
     primary_color_hex: "#96999b",
@@ -130,7 +143,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike LeBron Basketball Shoe",
     price: "$190",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-014.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-014.png",
     brand: "Nike",
     primary_color: "purple",
     primary_color_hex: "#67449b",
@@ -138,7 +152,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike KD Basketball Shoe",
     price: "$160",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-015.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-015.png",
     brand: "Nike",
     primary_color: "blue",
     primary_color_hex: "#1769d2",
@@ -146,7 +161,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Giannis Basketball Shoe",
     price: "$130",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-016.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-016.png",
     brand: "Nike",
     primary_color: "green",
     primary_color_hex: "#72c83c",
@@ -154,7 +170,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Pegasus",
     price: "$140",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-017.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-017.png",
     brand: "Nike",
     primary_color: "gray",
     primary_color_hex: "#a6a8aa",
@@ -162,7 +179,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Vomero",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-018.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-018.png",
     brand: "Nike",
     primary_color: "blue",
     primary_color_hex: "#a8c9df",
@@ -170,7 +188,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Alphafly",
     price: "$285",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-019.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-019.png",
     brand: "Nike",
     primary_color: "white",
     primary_color_hex: "#f1f0eb",
@@ -178,7 +197,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Vaporfly",
     price: "$260",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-020.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-020.png",
     brand: "Nike",
     primary_color: "pink",
     primary_color_hex: "#ed8eb4",
@@ -186,7 +206,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Metcon",
     price: "$130",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-021.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-021.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#292929",
@@ -194,7 +215,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Free Run",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-022.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-022.png",
     brand: "Nike",
     primary_color: "gray",
     primary_color_hex: "#414348",
@@ -202,7 +224,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike ZoomX Invincible Run",
     price: "$180",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-023.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-023.png",
     brand: "Nike",
     primary_color: "white",
     primary_color_hex: "#efeee9",
@@ -210,7 +233,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Mercurial Football Boot",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-024.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-024.png",
     brand: "Nike",
     primary_color: "orange",
     primary_color_hex: "#f07827",
@@ -218,7 +242,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Phantom GX Football Boot",
     price: "$160",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-025.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-025.png",
     brand: "Nike",
     primary_color: "green",
     primary_color_hex: "#a5df4a",
@@ -226,7 +251,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Tiempo Legend Football Boot",
     price: "$190",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-026.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-026.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#202020",
@@ -234,7 +260,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Pegasus Trail",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-027.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-027.png",
     brand: "Nike",
     primary_color: "green",
     primary_color_hex: "#68734b",
@@ -242,7 +269,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike ACG Hiking Shoe",
     price: "$145",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-028.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-028.png",
     brand: "Nike",
     primary_color: "brown",
     primary_color_hex: "#78634c",
@@ -250,7 +278,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Calm Slide",
     price: "$55",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-029.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-029.png",
     brand: "Nike",
     primary_color: "black",
     primary_color_hex: "#171717",
@@ -258,7 +287,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Nike Air Max 1 Black White Blue",
     price: "$140",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-030.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-030.png",
     brand: "Nike",
     primary_color: "blue",
     primary_color_hex: "#2456a6",
@@ -266,7 +296,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 574",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-031.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-031.png",
     brand: "New Balance",
     primary_color: "gray",
     primary_color_hex: "#85888b",
@@ -274,7 +305,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 990v6",
     price: "$200",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-032.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-032.png",
     brand: "New Balance",
     primary_color: "gray",
     primary_color_hex: "#85878a",
@@ -282,7 +314,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 991v2",
     price: "$250",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-033.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-033.png",
     brand: "New Balance",
     primary_color: "gray",
     primary_color_hex: "#4a4b4e",
@@ -290,7 +323,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 2002R",
     price: "$145",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-034.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-034.png",
     brand: "New Balance",
     primary_color: "gray",
     primary_color_hex: "#a5a7aa",
@@ -298,7 +332,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 1906R",
     price: "$155",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-035.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-035.png",
     brand: "New Balance",
     primary_color: "silver",
     primary_color_hex: "#b9bdc2",
@@ -306,7 +341,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 9060 Cream Beige",
     price: "$160",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-036.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-036.png",
     brand: "New Balance",
     primary_color: "cream",
     primary_color_hex: "#d7cbb5",
@@ -314,7 +350,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 530",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-037.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-037.png",
     brand: "New Balance",
     primary_color: "white",
     primary_color_hex: "#eeece7",
@@ -322,7 +359,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 327",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-038.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-038.png",
     brand: "New Balance",
     primary_color: "cream",
     primary_color_hex: "#ded3bd",
@@ -330,7 +368,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 550",
     price: "$110",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-039.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-039.png",
     brand: "New Balance",
     primary_color: "green",
     primary_color_hex: "#315a43",
@@ -338,7 +377,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 650",
     price: "$130",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-040.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-040.png",
     brand: "New Balance",
     primary_color: "red",
     primary_color_hex: "#79343d",
@@ -346,7 +386,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance Fresh Foam X 1080",
     price: "$165",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-041.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-041.png",
     brand: "New Balance",
     primary_color: "blue",
     primary_color_hex: "#8bbbdc",
@@ -354,7 +395,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance Fresh Foam X More",
     price: "$155",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-042.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-042.png",
     brand: "New Balance",
     primary_color: "black",
     primary_color_hex: "#252525",
@@ -362,7 +404,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance FuelCell Rebel",
     price: "$140",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-043.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-043.png",
     brand: "New Balance",
     primary_color: "green",
     primary_color_hex: "#b2df42",
@@ -370,7 +413,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance FuelCell SuperComp Elite",
     price: "$250",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-044.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-044.png",
     brand: "New Balance",
     primary_color: "red",
     primary_color_hex: "#d94343",
@@ -378,7 +422,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance Fresh Foam X Hierro",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-045.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-045.png",
     brand: "New Balance",
     primary_color: "green",
     primary_color_hex: "#555d3b",
@@ -386,7 +431,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance Minimus",
     price: "$110",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-046.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-046.png",
     brand: "New Balance",
     primary_color: "black",
     primary_color_hex: "#202020",
@@ -394,7 +440,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 480",
     price: "$90",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-047.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-047.png",
     brand: "New Balance",
     primary_color: "white",
     primary_color_hex: "#f0eee8",
@@ -402,7 +449,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 1000",
     price: "$150",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-048.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-048.png",
     brand: "New Balance",
     primary_color: "silver",
     primary_color_hex: "#aeb8c4",
@@ -410,7 +458,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 9060 Dusty Pink",
     price: "$160",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-049.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-049.png",
     brand: "New Balance",
     primary_color: "pink",
     primary_color_hex: "#c99fa8",
@@ -418,7 +467,8 @@ const DEFAULT_ITEMS = [
   {
     title: "New Balance 574 Outdoor",
     price: "$110",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-050.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-050.png",
     brand: "New Balance",
     primary_color: "green",
     primary_color_hex: "#455a40",
@@ -426,7 +476,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Ultraboost",
     price: "$180",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-051.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-051.png",
     brand: "Adidas",
     primary_color: "black",
     primary_color_hex: "#222222",
@@ -434,7 +485,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Samba OG",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-052.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-052.png",
     brand: "Adidas",
     primary_color: "white",
     primary_color_hex: "#f0eee8",
@@ -442,7 +494,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Superstar",
     price: "$95",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-053.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-053.png",
     brand: "Adidas",
     primary_color: "white",
     primary_color_hex: "#f2f0e9",
@@ -450,7 +503,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Adizero Adios Pro",
     price: "$250",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-054.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-054.png",
     brand: "Adidas",
     primary_color: "yellow",
     primary_color_hex: "#d7ed42",
@@ -458,7 +512,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Predator Elite",
     price: "$280",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-055.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-055.png",
     brand: "Adidas",
     primary_color: "red",
     primary_color_hex: "#d52e35",
@@ -466,7 +521,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Terrex Hiking Shoe",
     price: "$140",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-056.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-056.png",
     brand: "Adidas",
     primary_color: "green",
     primary_color_hex: "#68734a",
@@ -474,7 +530,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Forum Low",
     price: "$100",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-057.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-057.png",
     brand: "Adidas",
     primary_color: "blue",
     primary_color_hex: "#2855a2",
@@ -482,7 +539,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Gazelle Indoor",
     price: "$120",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-058.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-058.png",
     brand: "Adidas",
     primary_color: "red",
     primary_color_hex: "#762d3e",
@@ -490,7 +548,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Copa Pure",
     price: "$180",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-059.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-059.png",
     brand: "Adidas",
     primary_color: "black",
     primary_color_hex: "#202020",
@@ -498,7 +557,8 @@ const DEFAULT_ITEMS = [
   {
     title: "Adidas Adilette Slide",
     price: "$35",
-    image_url: "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-060.png",
+    image_url:
+      "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/shoe-060.png",
     brand: "Adidas",
     primary_color: "black",
     primary_color_hex: "#171717",
@@ -541,6 +601,7 @@ const BASE_CONFIG = {
   bgSpeed: 0.05,
   bgScale: 3,
   bgLineThickness: 0.03,
+  textScale: 1,
 };
 
 const calcGridDims = (count, config) => {
@@ -748,7 +809,8 @@ function Rig({ gridW, gridH, rigState, config }) {
         rigState.activeId = null;
       }
       const { x: bx, y: by, visibleHeight } = getBounds();
-      const sensitivity = (visibleHeight / window.innerHeight) * config.dragSpeed;
+      const sensitivity =
+        (visibleHeight / window.innerHeight) * config.dragSpeed;
       let targetX = initialRigX + dx * sensitivity;
       let targetY = initialRigY - dy * sensitivity;
       if (targetX > bx) targetX = bx + (targetX - bx) * config.dragResistance;
@@ -756,8 +818,14 @@ function Rig({ gridW, gridH, rigState, config }) {
       if (targetY > by) targetY = by + (targetY - by) * config.dragResistance;
       if (targetY < -by) targetY = -by + (targetY + by) * config.dragResistance;
       const maxOvershoot = 3;
-      targetX = Math.max(-bx - maxOvershoot, Math.min(bx + maxOvershoot, targetX));
-      targetY = Math.max(-by - maxOvershoot, Math.min(by + maxOvershoot, targetY));
+      targetX = Math.max(
+        -bx - maxOvershoot,
+        Math.min(bx + maxOvershoot, targetX),
+      );
+      targetY = Math.max(
+        -by - maxOvershoot,
+        Math.min(by + maxOvershoot, targetY),
+      );
       rigState.target.set(targetX, targetY, 0);
     };
 
@@ -769,8 +837,10 @@ function Rig({ gridW, gridH, rigState, config }) {
       if (rigState.activeId !== null) return;
       const { x: bx, y: by } = getBounds();
       const isZoomedOut = camera.position.z > config.zoomIn + 2;
-      const snapX = isZoomedOut ? 0 : Math.max(-bx, Math.min(bx, rigState.target.x));
-      const snapY = isZoomedOut ? 2 : Math.max(-by, Math.min(by, rigState.target.y));
+      const clampX = Math.max(-bx, Math.min(bx, rigState.target.x));
+      const clampY = Math.max(-by, Math.min(by, rigState.target.y));
+      const snapX = isZoomedOut && bx <= 2 ? 0 : clampX;
+      const snapY = isZoomedOut && by <= 2 ? 2 : clampY;
       rigState.target.set(snapX, snapY, 0);
     };
 
@@ -993,7 +1063,13 @@ function ShoeTile({
     );
 
     material.uTime = state.clock.elapsedTime;
-    easing.damp(material, "uActive", isActive ? 1 : 0, isActive ? 0.6 : 0.15, delta);
+    easing.damp(
+      material,
+      "uActive",
+      isActive ? 1 : 0,
+      isActive ? 0.6 : 0.15,
+      delta,
+    );
 
     const recovering = !isFocusMode && wasDimmedByFocus.current;
     let opacityDamp = gridVisible
@@ -1037,7 +1113,7 @@ function ShoeTile({
     if (rigState.zoom > config.zoomIn + 2) rigState.zoom = config.zoomIn;
   };
 
-  const textY = -(imageDims.height / 2) - 0.25;
+  const textY = -(imageDims.height / 2) - 0.25 * config.textScale;
 
   return (
     <group ref={ref}>
@@ -1058,11 +1134,11 @@ function ShoeTile({
           <Text
             ref={titleRef}
             position={[0, textY, 0.01]}
-            fontSize={0.1}
+            fontSize={0.1 * config.textScale}
             color={accentColor}
             anchorY="top"
             anchorX="center"
-            maxWidth={2.5}
+            maxWidth={2.5 * config.textScale}
             fillOpacity={0}
           >
             {data.title}
@@ -1070,8 +1146,8 @@ function ShoeTile({
           {data.price && (
             <Text
               ref={priceRef}
-              position={[0, textY - 0.22, 0.01]}
-              fontSize={0.09}
+              position={[0, textY - 0.22 * config.textScale, 0.01]}
+              fontSize={0.09 * config.textScale}
               color={mutedColor}
               anchorY="top"
               anchorX="center"
@@ -1084,7 +1160,11 @@ function ShoeTile({
       )}
       <CloseButton
         isActive={focusedIndex === index}
-        position={[imageDims.width / 2 - 0.15, imageDims.height / 2 - 0.15, 0.02]}
+        position={[
+          imageDims.width / 2 - 0.15,
+          imageDims.height / 2 - 0.15,
+          0.02,
+        ]}
         onClose={() => (rigState.activeId = null)}
       />
     </group>
@@ -1179,7 +1259,12 @@ function GridHeader({
   );
 }
 
-const islandTransition = { type: "spring", stiffness: 500, damping: 30, mass: 1 };
+const islandTransition = {
+  type: "spring",
+  stiffness: 500,
+  damping: 30,
+  mass: 1,
+};
 
 const swap = {
   initial: { opacity: 0, scale: 0.9, filter: "blur(4px)" },
@@ -1198,7 +1283,7 @@ function IconButton({ onClick, icon, label }) {
       whileTap={{ scale: 0.9 }}
       transition={{ duration: 0.2 }}
       aria-label={label}
-      className="flex h-9 w-9 items-center justify-center rounded-full text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_8%,transparent)] sm:h-11 sm:w-11"
+      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full text-[var(--ink)] hover:bg-[color-mix(in_srgb,var(--ink)_8%,transparent)] sm:h-11 sm:w-11"
     >
       <svg
         width="18"
@@ -1223,12 +1308,12 @@ function TabButton({ children, isActive, onClick, count }) {
       layout
       type="button"
       onClick={onClick}
-      className={`relative z-[1] whitespace-nowrap rounded-full px-3.5 py-2 text-xs font-semibold uppercase tracking-wide sm:text-sm ${isActive ? "text-[var(--ink)]" : "text-[var(--muted)]"
+      className={`relative z-[1] shrink-0 whitespace-nowrap rounded-full px-3 py-2 text-[11px] font-semibold uppercase tracking-wide sm:px-3.5 sm:text-sm ${isActive ? "text-[var(--ink)]" : "text-[var(--muted)]"
         }`}
     >
       <span className="flex items-baseline gap-1.5">
         {children}
-        <span className="font-serif text-[11px] normal-case tracking-normal opacity-70">
+        <span className="hidden font-serif text-[11px] normal-case tracking-normal opacity-70 sm:inline">
           {count}
         </span>
       </span>
@@ -1256,11 +1341,11 @@ function ControlIsland({
   zoomOutLabel,
 }) {
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-6 z-[100] flex flex-col items-center gap-2 sm:bottom-9">
+    <div className="pointer-events-none fixed inset-x-0 bottom-[calc(1rem+env(safe-area-inset-bottom))] z-[100] flex flex-col items-center gap-2 px-3 sm:bottom-9 sm:px-0">
       <motion.div
         layout
         transition={islandTransition}
-        className="pointer-events-auto flex h-12 items-center overflow-hidden rounded-[28px] border border-[color-mix(in_srgb,var(--muted)_20%,transparent)] bg-[color-mix(in_srgb,var(--bg)_80%,transparent)] p-1.5 backdrop-blur-2xl sm:h-14 sm:rounded-[32px]"
+        className="pointer-events-auto flex h-12 max-w-full items-center overflow-hidden rounded-[28px] border border-[color-mix(in_srgb,var(--muted)_20%,transparent)] bg-[color-mix(in_srgb,var(--bg)_80%,transparent)] p-1.5 backdrop-blur-2xl sm:h-14 sm:rounded-[32px]"
       >
         <AnimatePresence mode="popLayout" initial={false}>
           {hasActiveSelection ? (
@@ -1286,15 +1371,15 @@ function ControlIsland({
             <motion.div
               key="expanded"
               {...swap}
-              className="flex items-center gap-1.5 px-0.5"
+              className="flex min-w-0 max-w-full items-center gap-1 px-0.5 sm:gap-1.5"
             >
               <IconButton
                 icon="plus"
                 onClick={() => onZoom("IN")}
                 label={zoomInLabel}
               />
-              <div className="mx-1 h-6 w-px bg-[color-mix(in_srgb,var(--muted)_25%,transparent)]" />
-              <div className="flex items-baseline gap-1">
+              <div className="mx-1 h-6 w-px shrink-0 bg-[color-mix(in_srgb,var(--muted)_25%,transparent)]" />
+              <div className="flex min-w-0 items-center gap-0.5 overflow-x-auto [scrollbar-width:none] sm:gap-1 [&::-webkit-scrollbar]:hidden">
                 {collections.map((collection, index) => (
                   <TabButton
                     key={collection.label}
@@ -1337,7 +1422,8 @@ function ArchiveMap({
 
   useEffect(() => {
     const update = () => {
-      const wp = window.innerWidth < 480 ? 20 : window.innerWidth < 768 ? 15 : 8;
+      const wp =
+        window.innerWidth < 480 ? 20 : window.innerWidth < 768 ? 15 : 8;
       setWidthPercent(wp);
       const width = (window.innerWidth * wp) / 100;
       setDims({ width, height: width / aspectRatio });
@@ -1406,8 +1492,10 @@ function ArchiveMap({
         const viewWidth = viewHeight * (window.innerWidth / window.innerHeight);
         const rectW = Math.min(viewWidth / gridDims.width, 1) * w;
         const rectH = Math.min(viewHeight / gridDims.height, 1) * h;
-        const rectX = (0.5 - rigState.current.x / gridDims.width) * w - rectW / 2;
-        const rectY = (0.5 + rigState.current.y / gridDims.height) * h - rectH / 2;
+        const rectX =
+          (0.5 - rigState.current.x / gridDims.width) * w - rectW / 2;
+        const rectY =
+          (0.5 + rigState.current.y / gridDims.height) * h - rectH / 2;
         ctx.globalAlpha = 0.85;
         ctx.strokeStyle = dotColor;
         ctx.lineWidth = 1.5 / zoom;
@@ -1423,7 +1511,7 @@ function ArchiveMap({
   return (
     <div
       ref={containerRef}
-      className="pointer-events-none fixed bottom-[2vh] right-[2vw] z-[100] overflow-hidden border border-[color-mix(in_srgb,var(--bg)_20%,transparent)] bg-[color-mix(in_srgb,var(--ink)_80%,transparent)] opacity-0 backdrop-blur-[10px]"
+      className="pointer-events-none fixed bottom-[calc(5.5rem+env(safe-area-inset-bottom))] right-3 z-[100] sm:bottom-[2vh] sm:right-[2vw] overflow-hidden border border-[color-mix(in_srgb,var(--bg)_20%,transparent)] bg-[color-mix(in_srgb,var(--ink)_80%,transparent)] opacity-0 backdrop-blur-[10px]"
       style={{ width: `${widthPercent}vw`, aspectRatio }}
     >
       <span className="absolute left-1.5 top-1 text-[8px] uppercase tracking-[0.2em] text-[color-mix(in_srgb,var(--bg)_50%,transparent)]">
@@ -1439,7 +1527,7 @@ function ArchiveMap({
   );
 }
 
-function LoadingScreen({ brandName, loadingLabel }) {
+function LoadingScreen({ loadingLabel }) {
   const { progress, active } = useProgress();
   const [dismissed, setDismissed] = useState(false);
 
@@ -1451,23 +1539,16 @@ function LoadingScreen({ brandName, loadingLabel }) {
 
   if (dismissed) return null;
 
+  const loading = active || progress < 100;
+
   return (
     <div
-      className={`fixed inset-0 z-[200] flex flex-col items-center justify-center bg-[var(--bg)] transition-opacity duration-300 ${active ? "opacity-100" : "opacity-0"
+      role="status"
+      className={`fixed inset-0 z-[200] flex items-center justify-center bg-[var(--bg)] transition-opacity duration-300 ${loading ? "opacity-100" : "opacity-0"
         }`}
     >
-      <span className="font-serif text-sm uppercase tracking-[0.3em] text-[var(--ink)]">
-        {brandName}
-      </span>
-      <div className="mt-5 h-px w-40 overflow-hidden bg-[color-mix(in_srgb,var(--muted)_20%,transparent)]">
-        <div
-          className="h-full bg-[var(--ink)] transition-[width] duration-150 ease-out"
-          style={{ width: `${Math.min(progress, 100)}%` }}
-        />
-      </div>
-      <span className="mt-3 text-[10px] uppercase tracking-[0.2em] text-[var(--muted)]">
-        {loadingLabel} {Math.round(progress)}%
-      </span>
+      <span className="h-8 w-8 animate-spin rounded-full border-2 border-[color-mix(in_srgb,var(--muted)_30%,transparent)] border-t-[var(--ink)]" />
+      <span className="sr-only">{loadingLabel}</span>
     </div>
   );
 }
@@ -1497,15 +1578,60 @@ export default function ShoeGrid({
   className = "",
 }) {
   const [mounted, setMounted] = useState(false);
+  const [layout, setLayout] = useState(null);
   const [currentCollection, setCurrentCollection] = useState(0);
   const [currentZoom, setCurrentZoom] = useState(zoomOutLevel);
   const [focusedIndex, setFocusedIndex] = useState(null);
   const timersRef = useRef([]);
 
   useEffect(() => {
+    const compute = () => {
+      const aspect = window.innerWidth / window.innerHeight;
+      if (aspect >= 1.1) {
+        return {
+          cols: gridCols,
+          zoomOut: zoomOutLevel,
+          zoomIn: zoomInLevel,
+          textScale: 1,
+        };
+      }
+      const cols =
+        aspect >= 0.75 ? Math.min(gridCols, 5) : Math.min(gridCols, 3);
+      const visiblePerUnit = 2 * Math.tan((45 * Math.PI) / 360) * aspect;
+      const fit = Math.ceil((cols * (itemSize + gap) + 1.5) / visiblePerUnit);
+      return {
+        cols,
+        zoomOut: Math.max(zoomInLevel + 6, Math.min(zoomOutLevel, fit)),
+        zoomIn: aspect >= 0.75 ? zoomInLevel + 1 : zoomInLevel + 2,
+        textScale: aspect >= 0.75 ? 1.15 : 1.3,
+      };
+    };
+
+    let lastWidth = window.innerWidth;
+    setLayout(compute());
     setMounted(true);
-    return () => timersRef.current.forEach(clearTimeout);
-  }, []);
+
+    const onResize = () => {
+      if (window.innerWidth === lastWidth) return;
+      lastWidth = window.innerWidth;
+      const next = compute();
+      setLayout((prev) =>
+        prev &&
+          prev.cols === next.cols &&
+          prev.zoomOut === next.zoomOut &&
+          prev.zoomIn === next.zoomIn &&
+          prev.textScale === next.textScale
+          ? prev
+          : next,
+      );
+    };
+
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.removeEventListener("resize", onResize);
+      timersRef.current.forEach(clearTimeout);
+    };
+  }, [gridCols, itemSize, gap, zoomOutLevel, zoomInLevel]);
 
   useEffect(() => {
     if (!mounted) return;
@@ -1514,29 +1640,71 @@ export default function ShoeGrid({
     });
   }, [mounted, items]);
 
+  const resolved = layout ?? {
+    cols: gridCols,
+    zoomOut: zoomOutLevel,
+    zoomIn: zoomInLevel,
+    textScale: 1,
+  };
+
   const config = useMemo(
     () => ({
       ...BASE_CONFIG,
-      gridCols,
+      gridCols: resolved.cols,
       itemSize,
       gap,
-      zoomOut: zoomOutLevel,
-      zoomIn: zoomInLevel,
+      zoomOut: resolved.zoomOut,
+      zoomIn: resolved.zoomIn,
+      textScale: resolved.textScale,
     }),
-    [gridCols, itemSize, gap, zoomOutLevel, zoomInLevel],
+    [
+      resolved.cols,
+      resolved.zoomOut,
+      resolved.zoomIn,
+      resolved.textScale,
+      itemSize,
+      gap,
+    ],
   );
 
-  const rigState = useMemo(
-    () => ({
-      target: new THREE.Vector3(0, 2, 0),
-      current: new THREE.Vector3(0, 2, 0),
+  const getStartY = useCallback(
+    (count) => {
+      const dims = calcGridDims(count, config);
+      const visibleHeight = 2 * Math.tan((45 * Math.PI) / 360) * config.zoomOut;
+      const maxY = Math.max(0, (dims.height - visibleHeight) / 2 + 2);
+      return maxY > 2 ? -(maxY - 1) : 2;
+    },
+    [config],
+  );
+
+  const collectionsData = useMemo(() => {
+    if (collectionsProp) {
+      return collectionsProp.map((c) => ({
+        label: c.label,
+        items: c.filterFn(items),
+      }));
+    }
+    const brands = [
+      ...new Set(items.map((item) => item.brand).filter(Boolean)),
+    ];
+    if (brands.length === 0) return [{ label: allLabel, items }];
+    return brands.map((brand) => ({
+      label: brand,
+      items: items.filter((item) => item.brand === brand),
+    }));
+  }, [items, collectionsProp, allLabel]);
+
+  const rigState = useMemo(() => {
+    const startY = getStartY(collectionsData[0]?.items.length ?? items.length);
+    return {
+      target: new THREE.Vector3(0, startY, 0),
+      current: new THREE.Vector3(0, startY, 0),
       velocity: new THREE.Vector3(0, 0, 0),
       zoom: config.zoomOut,
       isDragging: false,
       activeId: null,
-    }),
-    [config],
-  );
+    };
+  }, [config, getStartY]);
 
   useEffect(() => {
     if (!mounted) return;
@@ -1549,21 +1717,6 @@ export default function ShoeGrid({
     id = requestAnimationFrame(sync);
     return () => cancelAnimationFrame(id);
   }, [mounted, rigState]);
-
-  const collectionsData = useMemo(() => {
-    if (collectionsProp) {
-      return collectionsProp.map((c) => ({
-        label: c.label,
-        items: c.filterFn(items),
-      }));
-    }
-    const brands = [...new Set(items.map((item) => item.brand).filter(Boolean))];
-    if (brands.length === 0) return [{ label: allLabel, items }];
-    return brands.map((brand) => ({
-      label: brand,
-      items: items.filter((item) => item.brand === brand),
-    }));
-  }, [items, collectionsProp, allLabel]);
 
   const [gridLayers, setGridLayers] = useState(() => [
     {
@@ -1591,12 +1744,14 @@ export default function ShoeGrid({
       },
     ]);
     setCurrentCollection(index);
-    rigState.target.set(0, 2, 0);
+    rigState.target.set(0, getStartY(collectionsData[index].items.length), 0);
     rigState.activeId = null;
     timersRef.current.push(
       setTimeout(
         () =>
-          setGridLayers((prev) => prev.filter((layer) => layer.mode === "enter")),
+          setGridLayers((prev) =>
+            prev.filter((layer) => layer.mode === "enter"),
+          ),
         config.cleanupTimeout,
       ),
     );
@@ -1606,7 +1761,7 @@ export default function ShoeGrid({
     if (target === "OUT") {
       rigState.zoom = config.zoomOut;
       setCurrentZoom(config.zoomOut);
-      rigState.target.set(0, 2, 0);
+      rigState.target.set(0, getStartY(itemCount), 0);
     } else {
       rigState.zoom = config.zoomIn;
       setCurrentZoom(config.zoomIn);
@@ -1635,7 +1790,12 @@ export default function ShoeGrid({
   };
 
   if (!mounted) {
-    return <div className={`fixed inset-0 bg-[var(--bg)] ${className}`} style={colorVars} />;
+    return (
+      <div
+        className={`fixed inset-0 bg-[var(--bg)] ${className}`}
+        style={colorVars}
+      />
+    );
   }
 
   return (
@@ -1643,7 +1803,7 @@ export default function ShoeGrid({
       className={`fixed inset-0 touch-none overflow-hidden bg-[var(--bg)] ${className}`}
       style={colorVars}
     >
-      <LoadingScreen brandName={brandName} loadingLabel={loadingLabel} />
+      <LoadingScreen loadingLabel={loadingLabel} />
       <GridHeader
         brandName={brandName}
         brandTagline={brandTagline}

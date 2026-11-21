@@ -10,6 +10,6 @@
   "attempt": 0,
   "comments": [],
   "note": "Removed comments. Added backgroundColor prop, per-tile alt, relative on root. Added touch panning; images visible on no-hover devices. Desktop behavior unchanged.",
-  "updatedAt": "2026-11-01T10:20:34.111Z",
+  "updatedAt": "2026-11-15T12:05:31.008Z",
   "gateOutput": "gates passed"
 }

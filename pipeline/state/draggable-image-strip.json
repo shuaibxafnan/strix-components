@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "draggable-image-strip",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Dynamic import of gsap replaces CDN gsapUrl prop; added className; fixed listener cleanup on unmount. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:28:49.916Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.331Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/draggable-image-strip/draggable-image-strip.jsx",
+    "metaKey": "components/sliders-carousels/draggable-image-strip/draggable-image-strip.json",
+    "codeSha256": "ee242170f5bae877d190ec3a93eeabb75e3b79e0bce0e6b60115cf12d999843e",
+    "codeFile": "draggable-image-strip.jsx",
+    "publishedAt": "2026-11-12T15:37:34.001Z",
+    "metaHash": "3abe7bbe9170cef0eac67baf183758802f588562710976580c9ed1776884ab30"
+  }
 }

@@ -4,12 +4,21 @@
   "sourceHash": "501a4ac1c25de0bb69ceda6749ff9a57eb949800facb33c351a57faf449cbbf3",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "course-card-grid",
+  "slug": "accordion-cards",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed header block (label, count, h1, description) and showHeader/headerTitle/headerDesc props as placeholder hero; ambiguous, restore if intended. Responsive padding fixed; no frame; no variants. duration-[transitionSpeed] class kept as is.",
-  "updatedAt": "2026-11-01T06:00:43.251Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:15:17.229Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/accordion-cards/accordion-cards.jsx",
+    "metaKey": "components/cards-galleries/accordion-cards/accordion-cards.json",
+    "codeSha256": "48064c6698370a062a4d2d0d9598485e55b4ae15698d0cbe20d8b9ae7e66ce5e",
+    "codeFile": "accordion-cards.jsx",
+    "publishedAt": "2026-11-15T14:15:16.303Z",
+    "metaHash": "61547cc1ea3fe12d272a89db7c8700a752d835880c8c29ac5bf47e8560f9798b"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ripple-liquid-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Removed demo header (ambiguous). three/gsap CDN replaced by dynamic imports, listed in dependencies (untested; source used three r128). Added backgroundColor, textColor, accentColor, className. Hover glow color hardcoded. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:12:51.592Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.994Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/ripple-liquid-gallery/ripple-liquid-gallery.jsx",
+    "metaKey": "components/cards-galleries/ripple-liquid-gallery/ripple-liquid-gallery.json",
+    "codeSha256": "0af135153be4a5ca76e05f5de5d92606e171e0f0963c6e62de81d9e725c7f2ab",
+    "codeFile": "ripple-liquid-gallery.jsx",
+    "publishedAt": "2026-11-10T18:24:20.082Z",
+    "metaHash": "b5d93a8a311619ae379ca990092e0f2fc3dd5bb4564fb8f836bfff02c9622338"
+  }
 }

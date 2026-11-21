@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "bubbly-image-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className prop; removed unused time/clock/stateRef; cleanup returned directly and now kills uProgress tweens on unmount. Gates passed.",
-  "updatedAt": "2026-11-01T04:54:12.083Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.213Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/bubbly-image-reveal/bubbly-image-reveal.jsx",
+    "metaKey": "components/scroll-section-layouts/bubbly-image-reveal/bubbly-image-reveal.json",
+    "codeSha256": "5429616aa91de167040282a94c23487e983f59ee4da42221b635ec757ec54236",
+    "publishedAt": "2026-11-08T15:24:55.598Z",
+    "codeFile": "bubbly-image-reveal.jsx",
+    "metaHash": "9ec050299e2fe2b984469f5515ceda6a25efa9a1758379aa3a7ec2d9101fb3d9"
+  }
 }

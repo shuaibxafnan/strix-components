@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "micro-stats",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. backgrounds-3d. Deps ogl. Presets documented as variants on preset prop. Needs WebGL2; container h-full w-full. fixed pointer line corrected after source check.",
-  "updatedAt": "2026-11-01T09:46:02.240Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.545Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/micro-stats/micro-stats.jsx",
+    "metaKey": "components/backgrounds-3d/micro-stats/micro-stats.json",
+    "codeSha256": "156140915b68844bda20a911642d7ddfa8e7d6a96615fe64f5a81be70eda0249",
+    "publishedAt": "2026-11-07T18:09:30.757Z",
+    "codeFile": "micro-stats.jsx",
+    "metaHash": "99c45e2fc1d2519988efdefb0fa2372015883100ffe5f207f9e63c0d221aff76"
+  }
 }

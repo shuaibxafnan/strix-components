@@ -3,34 +3,151 @@
   "name": "Tip Coin Button",
   "category": "ui-elements",
   "isReactBits": false,
-  "description": "Tip button that, on click, tilts and tosses a shaded 3D coin in an arc, then lands it and reveals a thank you message before resetting.",
-  "contents": ["Button with label text", "Animated coin with front, back and edge faces and a shine", "Thank you message shown after the coin lands"],
-  "behavior": ["Click shakes the button and the label fades while the button shrinks into a slot", "Coin flips with a random spin count and rotation along a parabolic arc", "Thank you text pops in after landing, then the button resets after about 1.5s"],
+  "description": "Tip button that, on click, tilts and tosses a shaded 3D coin in a slow arc, then lands it back at the button and reveals a thank you message before resetting. Styled with Tailwind classes and React state, with no injected stylesheet.",
+  "contents": [
+    "Button with label text",
+    "Animated coin with front, back and edge faces and a shine, visible on the button before the click",
+    "Thank you message shown after the coin lands"
+  ],
+  "behavior": [
+    "Click shakes the button and the label fades while the button background shrinks into a slot",
+    "Coin flips with a random spin count and rotation along a parabolic arc, growing to coinLandScale by the time it lands",
+    "Thank you text pops in after landing, then the button resets after about 1.5s",
+    "Clicks are ignored while the animation runs"
+  ],
   "props": [
-    {"name": "className", "type": "string", "default": ""},
-    {"name": "bgButton", "type": "string", "default": "#031032"},
-    {"name": "fontColor", "type": "string", "default": "#ffffff"},
-    {"name": "buttonText", "type": "string", "default": "Send me a tip"},
-    {"name": "thankYouText", "type": "string", "default": "Thank you!"},
-    {"name": "coinSizeRem", "type": "number", "default": 3.5},
-    {"name": "colorLight", "type": "string", "default": "#fcfaf9"},
-    {"name": "colorMid", "type": "string", "default": "#c2cadf"},
-    {"name": "colorDark", "type": "string", "default": "#8590b3"},
-    {"name": "colorSide", "type": "string", "default": "#737c99"},
-    {"name": "colorShine", "type": "string", "default": "#e9f4ff"},
-    {"name": "maxMoveLoopCount", "type": "number", "default": 90},
-    {"name": "buttonWidth", "type": "string", "default": "9.5rem"},
-    {"name": "buttonHeight", "type": "string", "default": "2.6rem"},
-    {"name": "fontFamily", "type": "string", "default": "'Quicksand', sans-serif"}
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "bgButton",
+      "type": "string",
+      "default": "#031032"
+    },
+    {
+      "name": "fontColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "buttonText",
+      "type": "string",
+      "default": "Send me a tip"
+    },
+    {
+      "name": "thankYouText",
+      "type": "string",
+      "default": "Thank you!"
+    },
+    {
+      "name": "thankYouColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "coinSizeRem",
+      "type": "number",
+      "default": 3.5
+    },
+    {
+      "name": "coinLandScale",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "colorLight",
+      "type": "string",
+      "default": "#fcfaf9"
+    },
+    {
+      "name": "colorMid",
+      "type": "string",
+      "default": "#c2cadf"
+    },
+    {
+      "name": "colorDark",
+      "type": "string",
+      "default": "#8590b3"
+    },
+    {
+      "name": "colorSide",
+      "type": "string",
+      "default": "#737c99"
+    },
+    {
+      "name": "colorShine",
+      "type": "string",
+      "default": "#e9f4ff"
+    },
+    {
+      "name": "maxMoveLoopCount",
+      "type": "number",
+      "default": 150
+    },
+    {
+      "name": "buttonWidth",
+      "type": "string",
+      "default": "9.5rem"
+    },
+    {
+      "name": "buttonHeight",
+      "type": "string",
+      "default": "2.6rem"
+    },
+    {
+      "name": "fontFamily",
+      "type": "string",
+      "default": "'Quicksand', sans-serif"
+    },
+    {
+      "name": "fontUrl",
+      "type": "string",
+      "default": "Google Fonts stylesheet URL for Quicksand"
+    }
   ],
-  "editableByProps": ["Button and thank you text", "Button, text and coin colors", "Coin size, button size and flip duration", "Font family"],
+  "editableByProps": [
+    "Button and thank you text",
+    "Button, text, thank you and coin colors",
+    "Coin size, landing size, button size and flip duration",
+    "Font family and font stylesheet"
+  ],
   "needsCodeEdit": [
-    {"change": "Change the coin face artwork", "where": "tb-coin__front and tb-coin__back rules in the CSS constant"},
-    {"change": "Change the arc height of the toss", "where": "flipCoinLoop function"}
+    {
+      "change": "Change the coin face artwork",
+      "where": "FRONT_BG and BACK_BG constants at the top of the file"
+    },
+    {
+      "change": "Change the arc height of the toss",
+      "where": "the --coin-y-multiplier line in the flipCoin function"
+    },
+    {
+      "change": "Change the shake or the pause before reset",
+      "where": "the animate call in handleClick and the 1500 delay in flipCoin"
+    }
   ],
-  "fixed": ["Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.", "Font is not loaded by the component, the host page must load Quicksand or pass another fontFamily"],
-  "mood": ["playful", "friendly", "modern"],
-  "industries": ["creators", "nonprofit", "blogs", "fintech"],
-  "sections": ["cta", "other"],
+  "fixed": [
+    "Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.",
+    "Flip speed is counted in animation frames, so it runs faster on high refresh rate screens",
+    "thankYouColor defaults to white for dark pages, set it to a dark color on a light page",
+    "Appends a Google Fonts link for Quicksand",
+    "The coin holder clips only the area below the button, so the coin can overhang the button top and sides"
+  ],
+  "mood": [
+    "playful",
+    "friendly",
+    "modern"
+  ],
+  "industries": [
+    "creators",
+    "nonprofit",
+    "blogs",
+    "fintech"
+  ],
+  "sections": [
+    "cta",
+    "other"
+  ],
   "dependencies": []
 }

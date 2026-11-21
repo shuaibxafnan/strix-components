@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "carousel-patterns",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/Draggable/InertiaPlugin -> npm imports (InertiaPlugin in npm gsap since 3.13 not verified). Removed RESET/pattern button bar; added variant prop (circle, wave, stagger, grid, fan, depth). Cleanup: onmousemove cleared, font link removed on unmount. Depth supports 12 cards, stagger fixed 4x3. Gates passed.",
-  "updatedAt": "2026-11-01T05:00:12.327Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.445Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/carousel-patterns/carousel-patterns.jsx",
+    "metaKey": "components/sliders-carousels/carousel-patterns/carousel-patterns.json",
+    "codeSha256": "af0215beea01981e9cffceaf577dcff18c143ad0b126c4bd67e5b9c7771d1095",
+    "publishedAt": "2026-11-08T18:49:47.723Z",
+    "codeFile": "carousel-patterns.jsx",
+    "metaHash": "ef7a16263b294297e87aab09e95b75b4e8ee2d310e272984f50aa5f2c23f0ba5"
+  }
 }

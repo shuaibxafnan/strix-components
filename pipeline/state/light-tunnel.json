@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "light-tunnel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2; parent needs defined height; window pointer listeners, click surge only inside container; motion frozen under reduced-motion; default colors white so needs dark bg unless lightMode; pixel ratio capped at 2.",
-  "updatedAt": "2026-11-01T09:19:35.362Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.200Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/light-tunnel/light-tunnel.jsx",
+    "metaKey": "components/backgrounds-3d/light-tunnel/light-tunnel.json",
+    "codeSha256": "7a6ef61d3e7104a47fedcab3a2d415df4ac0b547384857d8c9f465fa5447c4e5",
+    "publishedAt": "2026-11-07T18:05:45.301Z",
+    "codeFile": "light-tunnel.jsx",
+    "metaHash": "08ddcf91b9de93415912950301fc4ac938605c0eed2330e435d8868b343b1d59"
+  }
 }

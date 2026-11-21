@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "perspective-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders and unused accentColor prop. Added viewLabel, prevLabel, nextLabel, className, slide.alt. Arrows now shown on mobile; card max 80vw/75vh; p-6 mobile. View Case button decorative, no link.",
-  "updatedAt": "2026-11-01T10:29:22.463Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.609Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/perspective-gallery/perspective-gallery.jsx",
+    "metaKey": "components/sliders-carousels/perspective-gallery/perspective-gallery.json",
+    "codeSha256": "d23fa9c89b8472e0714850c4f42c02dd47977e9c569c2768acd1e709f89515ab",
+    "codeFile": "perspective-gallery.jsx",
+    "publishedAt": "2026-11-14T11:38:41.000Z",
+    "metaHash": "e471c6c707a698f2bc1e21b45bff97aeb64fbed00dfd051e42bd919623b2cbfc"
+  }
 }

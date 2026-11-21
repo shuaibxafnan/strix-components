@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "glow-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits describe-only. Category cursor-effects. No dependencies. Variants: documented theme prop (dark, light). Needs WebGL2 and EXT_color_buffer_float; parent needs defined height.",
-  "updatedAt": "2026-11-01T07:46:22.984Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.061Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/glow-cursor/glow-cursor.jsx",
+    "metaKey": "components/cursor-effects/glow-cursor/glow-cursor.json",
+    "codeSha256": "9a5b0c1a1abf3c383c813a03e7ea79f976c4dc0e23413ff76c06f81789811666",
+    "publishedAt": "2026-11-07T18:35:19.459Z",
+    "codeFile": "glow-cursor.jsx",
+    "metaHash": "24f46474fa9c7b87eb1e6aa7c49312c0fc0c0306b9d2b86f91ea35250d8112ae"
+  }
 }

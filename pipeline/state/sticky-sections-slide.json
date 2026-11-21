@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sticky-sections-slide",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN loader replaced with dynamic imports of gsap, ScrollTrigger, lenis; lenisUrl prop and fallback removed; className prop added. Gates passed; warning: image-preload once listeners have no removeEventListener, left as source.",
-  "updatedAt": "2026-11-01T13:55:14.704Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:37:03.607Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-slide/sticky-sections-slide.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-slide/sticky-sections-slide.json",
+    "codeSha256": "c85b0d85a54f4b8eec16e9ac97d060f29b7ab905112ce016c18d8dc99ef2984a",
+    "codeFile": "sticky-sections-slide.jsx",
+    "publishedAt": "2026-11-14T11:14:58.004Z",
+    "metaHash": "0e0b2c38f52e6610936366529e2b04b769ef91ac40d6eb92a172bca02d09e597"
+  }
 }

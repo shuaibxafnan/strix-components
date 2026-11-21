@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "image-glitch",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. Removed unused containerRef and blank lines. className added to root and placeholder. Frame already present, kept. Hardcoded black canvas fill left (needsCodeEdit). Oversized images cropped, noted in fixed. Category ui-elements.",
-  "updatedAt": "2026-11-01T08:33:45.224Z",
+  "updatedAt": "2026-11-14T11:35:23.846Z",
   "gateOutput": "gates passed"
 }

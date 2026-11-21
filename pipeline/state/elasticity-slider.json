@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "elasticity-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "gsap and Observer via dynamic import replacing CDN loadScript; added className. Gate warning: style tag without template literal (concatenated CSS with scope id, kept). No frame change, no variants.",
-  "updatedAt": "2026-11-01T06:40:38.715Z",
+  "updatedAt": "2026-11-15T11:31:53.147Z",
   "gateOutput": "WARN  style tag without template literal\ngates passed"
 }

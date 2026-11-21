@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "horizontal-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Component PrecisionGallery -> HorizontalGallery. Removed EXPOSURE header, showHeader prop, comments, style jsx global (scrollbar hiding now Tailwind arbitrary classes). Added className, dragLabel. Frame kept. Variants: none. Responsive ok. isClient mount gate kept.",
-  "updatedAt": "2026-11-01T08:09:11.674Z",
+  "updatedAt": "2026-11-10T18:19:06.657Z",
   "gateOutput": "gates passed"
 }

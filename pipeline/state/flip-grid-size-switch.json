@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "flip-grid-size-switch",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed demo header. gsap now imported, listed as dependency. Added label/color props and className. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:07:53.163Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:39:29.844Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/flip-grid-size-switch/flip-grid-size-switch.jsx",
+    "metaKey": "components/cards-galleries/flip-grid-size-switch/flip-grid-size-switch.json",
+    "codeSha256": "7c1de14917006f2967952873f481fa62b685e88db4d29e97900bfacc59aa0e61",
+    "codeFile": "flip-grid-size-switch.jsx",
+    "publishedAt": "2026-11-12T16:39:27.327Z",
+    "metaHash": "dea2c55867a9d7054b2287553db44a4a763335274a71b2488c501635b2105681"
+  }
 }

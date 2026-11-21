@@ -3,44 +3,146 @@
   "name": "Action Bar",
   "category": "ui-elements",
   "isReactBits": false,
-  "description": "Floating icon toolbar with a glassy lens pointer that springs between buttons on hover and selection, plus delayed label tooltips above each icon.",
+  "description": "Pill shaped floating icon dock fixed to the bottom center of the viewport. A round glass lens springs between buttons on hover and selection, the selected button fills with a solid accent, and label tooltips appear above each icon after a short delay. Every dock, icon, lens and tooltip color is a prop.",
   "contents": [
-    "Row of icon buttons with accessible labels",
-    "Glass lens pointer following hover and selection",
-    "Tooltip label above hovered button"
+    "Row of round icon buttons with accessible labels",
+    "Glass lens that follows hover and selection",
+    "Tooltip label above the hovered button"
   ],
   "behavior": [
-    "Pointer glides with a spring easing to the hovered or focused button and returns to the selected one on leave",
-    "Click selects a button and fills its icon with the accent color",
+    "Docks to the bottom center of the viewport and stays in place on scroll",
+    "Lens glides with a spring easing to the hovered or focused button and returns to the selected one on leave",
+    "Lens sits above the icons so it bends and brightens whatever is behind it",
+    "Click selects a button and fills it with the selected color",
     "Tooltip appears after a delay, and faster when moving between buttons",
-    "Pointer position is re-measured with a ResizeObserver"
+    "Lens position is re-measured with a ResizeObserver"
   ],
   "props": [
-    {"name": "items", "type": "{icon,label}[]", "default": "6 sample items (Profile, Pinned, Following, Inbox, Edit, Business)"},
-    {"name": "initialIndex", "type": "number", "default": 2},
-    {"name": "tooltipDelay", "type": "number", "default": 300},
-    {"name": "tooltipQuick", "type": "number", "default": 100},
-    {"name": "accentColor", "type": "string", "default": "#ef4444"},
-    {"name": "accentBgColor", "type": "string", "default": "#fef2f2"},
-    {"name": "className", "type": "string", "default": ""}
+    {
+      "name": "items",
+      "type": "{icon,label}[]",
+      "default": "6 sample items (Home, Search, Create, Alerts, Messages, Settings)"
+    },
+    {
+      "name": "initialIndex",
+      "type": "number",
+      "default": 0
+    },
+    {
+      "name": "tooltipDelay",
+      "type": "number",
+      "default": 300
+    },
+    {
+      "name": "tooltipQuick",
+      "type": "number",
+      "default": 100
+    },
+    {
+      "name": "dockOffset",
+      "type": "string",
+      "default": "1.5rem"
+    },
+    {
+      "name": "lensOverhang",
+      "type": "number",
+      "default": 8
+    },
+    {
+      "name": "barBgColor",
+      "type": "string",
+      "default": "rgba(42,47,74,0.82)"
+    },
+    {
+      "name": "barBorderColor",
+      "type": "string",
+      "default": "rgba(180,186,217,0.22)"
+    },
+    {
+      "name": "iconColor",
+      "type": "string",
+      "default": "#b4bad9"
+    },
+    {
+      "name": "hoverIconColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "selectedBgColor",
+      "type": "string",
+      "default": "#ffb454"
+    },
+    {
+      "name": "selectedIconColor",
+      "type": "string",
+      "default": "#1b1f33"
+    },
+    {
+      "name": "lensTint",
+      "type": "string",
+      "default": "rgba(255,255,255,0.14)"
+    },
+    {
+      "name": "lensBorderColor",
+      "type": "string",
+      "default": "rgba(255,255,255,0.45)"
+    },
+    {
+      "name": "tooltipBgColor",
+      "type": "string",
+      "default": "#ffb454"
+    },
+    {
+      "name": "tooltipTextColor",
+      "type": "string",
+      "default": "#1b1f33"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
     "Number of buttons, their Material Symbols icon names and labels",
     "Initially selected button and tooltip timings",
-    "Selected state colors"
+    "Distance from the bottom edge of the viewport",
+    "How far the lens extends past each button",
+    "Dock, border, icon, selected, lens and tooltip colors"
   ],
   "needsCodeEdit": [
-    {"change": "Change bar surface or border colors", "where": "className on the barRef div"},
-    {"change": "Change pointer spring feel", "where": "SPRING constant"},
-    {"change": "Change lens distortion strength", "where": "feDisplacementMap inside the cyber-filter"}
+    {
+      "change": "Move the dock to the top or a side",
+      "where": "fixed positioning classes and bottom style on the root div"
+    },
+    {
+      "change": "Change the dock or button shape",
+      "where": "rounded-full classes on the barRef div and the button"
+    },
+    {
+      "change": "Change lens spring feel",
+      "where": "SPRING constant"
+    }
   ],
   "fixed": [
-    "Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.",
-    "Loads the Material Symbols Outlined icon font through a link element, so icon values must be Material Symbols names",
-    "Lens distortion uses an SVG backdrop filter that may not render in all browsers"
+    "Root is position fixed and does not take space in the page flow, so the page needs its own bottom padding if content must not sit behind the dock",
+    "Loads the Material Symbols Outlined icon font through a link element, so icon values must be Material Symbols names"
   ],
-  "mood": ["modern", "glassy", "minimal", "playful"],
-  "industries": ["saas", "social", "productivity", "mobile apps"],
-  "sections": ["other"],
+  "mood": [
+    "modern",
+    "glassy",
+    "minimal",
+    "playful"
+  ],
+  "industries": [
+    "saas",
+    "social",
+    "productivity",
+    "mobile apps"
+  ],
+  "sections": [
+    "other"
+  ],
   "dependencies": []
 }

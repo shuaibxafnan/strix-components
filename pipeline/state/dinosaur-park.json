@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "dinosaur-park",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed fixed header nav and Book now button with navItems, ctaLabel, ctaHref, ctaColor props (ambiguous, demo chrome); retry can restore. Added className. Google Fonts links kept. Fixed dot indicator in fixed. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:15:04.862Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T13:56:53.041Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/dinosaur-park/dinosaur-park.jsx",
+    "metaKey": "components/scroll-section-layouts/dinosaur-park/dinosaur-park.json",
+    "codeSha256": "35a16aaf3d5c78d22f4ca4a3bc2eb000f419e78f399c6ec4127f27df260aafaf",
+    "codeFile": "dinosaur-park.jsx",
+    "publishedAt": "2026-11-10T13:56:51.425Z",
+    "metaHash": "39dff35da156600437d14767948bbde42e4f779063e0e76ca4837bc52fc48251"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "refine-frame",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Needs img child (CORS-readable), @hugeicons/react, @hugeicons/core-free-icons. No frame. No variants.",
-  "updatedAt": "2026-11-01T11:06:16.335Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.729Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/refine-frame/refine-frame.jsx",
+    "metaKey": "components/ui-elements/refine-frame/refine-frame.json",
+    "codeSha256": "0253ee32bca9da5706995fe51950bba60101573fef1cadc6fb307705f8f9b832",
+    "publishedAt": "2026-11-07T18:17:02.865Z",
+    "codeFile": "refine-frame.jsx",
+    "metaHash": "d84a59f8bc2d6ed1347fbd66a45e9b0a3bb4ce862f1afcc396b7cb1d86ecacc3"
+  }
 }

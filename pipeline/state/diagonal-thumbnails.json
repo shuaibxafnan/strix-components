@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "diagonal-thumbnails",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. GSAP CDN script replaced with import(gsap), listed in dependencies. Removed unused useId, sid, data-dt attrs. fontUrl prop and Google Fonts link kept per template 1.5; review. Keydown listener and fixed custom cursor kept (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:14:29.067Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.221Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/diagonal-thumbnails/diagonal-thumbnails.jsx",
+    "metaKey": "components/sliders-carousels/diagonal-thumbnails/diagonal-thumbnails.json",
+    "codeSha256": "b169dc3cb0d59632de2869e8b818e99456c2ddfe7c00ecfc8be442233cf4bd76",
+    "codeFile": "diagonal-thumbnails.jsx",
+    "publishedAt": "2026-11-12T15:55:17.199Z",
+    "metaHash": "12dcd464683d8624fab5a1935b944f7adf1073c998a274c39509d755b2ee461c"
+  }
 }

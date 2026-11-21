@@ -4,12 +4,21 @@
   "sourceHash": "f9346934fa15ac32452308e864eeb0dc931f1c176bda218ea9473e10f0ae5264",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "reel-wave",
+  "slug": "wave-reel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Comments stripped, className added. Fixed full-viewport canvas, Lenis scroll takeover. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:05:42.338Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:19:05.235Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/wave-reel/wave-reel.jsx",
+    "metaKey": "components/backgrounds-3d/wave-reel/wave-reel.json",
+    "codeSha256": "06be7ada209336b075417fe3bcae318cdb893621cc01b08866340852c44dc6d0",
+    "codeFile": "wave-reel.jsx",
+    "publishedAt": "2026-11-15T14:19:04.391Z",
+    "metaHash": "a20294cb3b8b1b4c83e800fff7303b04011a5641eb7a1f7c7f6ecf05f4c30b20"
+  }
 }

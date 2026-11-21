@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "electric-logo",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, metadata only. Category ui-elements. Needs ogl and WebGL2; fills parent; remote logos need CORS; touch gets tap pulse only. No variants.",
-  "updatedAt": "2026-11-01T06:41:51.494Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.043Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/electric-logo/electric-logo.jsx",
+    "metaKey": "components/ui-elements/electric-logo/electric-logo.json",
+    "codeSha256": "b1545639db6e984c5641ce0229e7eb79daf79a72d226da4cf1ce6e2e0d788b8e",
+    "publishedAt": "2026-11-07T17:50:57.287Z",
+    "codeFile": "electric-logo.jsx",
+    "metaHash": "16b1fc7d029ed8bada347267b4af9e98d5eee267f6a580e1b7231a01178f9ab6"
+  }
 }

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "filter-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Removed Collection title, SS 2025 subtitle and No. 01 label as demo header; title/subtitle replaced by filterLabel and clearLabel props; w-screen/min-h-screen -> w-full; added className, bgColor. Text stays white (fixed, needsCodeEdit). Google Fonts link kept. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:56:11.937Z",
+  "updatedAt": "2026-11-12T16:36:45.918Z",
   "gateOutput": "gates passed"
 }

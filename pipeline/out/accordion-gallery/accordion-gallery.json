@@ -21,6 +21,8 @@
     {"name": "cardActivePercent", "type": "number", "default": 30},
     {"name": "cardHeightMobile", "type": "number", "default": 400},
     {"name": "cardHeightDesktop", "type": "number", "default": 600},
+    {"name": "cardCollapsedHeight", "type": "number", "default": 60},
+    {"name": "verticalBreakpoint", "type": "number", "default": 480},
     {"name": "transitionSpeed", "type": "number", "default": 600},
     {"name": "initialOpacity", "type": "number", "default": 0.2},
     {"name": "className", "type": "string", "default": ""}

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "bento-grid-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from jarallax-bento-slideshow (brand name); component BentoGridSlideshow. Removed unused nameColor/nameSize/textColor/textSize props, textAlign data, -name/-text CSS. No frame, no variants, responsive ok. Category sliders-carousels, no deps. Host must provide Kanit font. Fixed: window keydown/mousemove listeners, viewport-height root.",
-  "updatedAt": "2026-11-01T09:08:14.915Z",
+  "updatedAt": "2026-11-08T14:36:46.133Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "counter",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Value parent-driven; fontSize default 100px; intro spin once at 50% visible; honors reduced motion; Tailwind needed.",
-  "updatedAt": "2026-11-01T05:59:23.800Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.661Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/counter/counter.jsx",
+    "metaKey": "components/ui-elements/counter/counter.json",
+    "codeSha256": "d2ca6fbae6890792460c1541c2f4d943dcf0dff18e730de8edde2c3acdac4e24",
+    "publishedAt": "2026-11-07T17:45:43.126Z",
+    "codeFile": "counter.jsx",
+    "metaHash": "09797597aaff248a79cacf684e2a00d77ca3a04f9503af69dd546ae56851bd1b"
+  }
 }

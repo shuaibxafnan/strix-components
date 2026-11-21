@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "dither-veil",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs ogl, WebGL2; parent needs height; image needs CORS; src change restarts WebGL; floyd/atkinson CPU-heavy at small pixelSize; touch tap shockwaves only; pattern variants floyd/atkinson/bayer/noise/lines.",
-  "updatedAt": "2026-11-01T06:18:23.249Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.564Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/dither-veil/dither-veil.jsx",
+    "metaKey": "components/backgrounds-3d/dither-veil/dither-veil.json",
+    "codeSha256": "ab325cf9f7dc039ec3207a79e8797ed7efc4350b8b0cd4b010782f2d56b2f969",
+    "publishedAt": "2026-11-07T17:49:14.120Z",
+    "codeFile": "dither-veil.jsx",
+    "metaHash": "1805e03cb1c12ee60bb9eb104867c93d1bafb7332d8b1650d83282ed71255789"
+  }
 }

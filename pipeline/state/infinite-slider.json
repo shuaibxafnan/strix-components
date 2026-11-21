@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "infinite-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates run by finish. gsap, Draggable, InertiaPlugin CDN scripts replaced by dynamic imports from gsap; no fallback for missing InertiaPlugin now. Cleanup of listeners, Draggable, timeline, tweens; cancel flag added. Added backgroundColor, textColor, className; style jsx global -> plain style. Root font max(1.1vw,9px); below md counter and buttons in bottom strip. Archivo Black font-face kept though counter uses PP Neue Corp. Corner borders stay white.",
-  "updatedAt": "2026-11-01T08:53:31.779Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.346Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/infinite-slider/infinite-slider.jsx",
+    "metaKey": "components/sliders-carousels/infinite-slider/infinite-slider.json",
+    "codeSha256": "2945ebb03f3d0aaa0affcff13353769d06f59a4c51fca795409ba11eab83972b",
+    "codeFile": "infinite-slider.jsx",
+    "publishedAt": "2026-11-11T17:15:46.488Z",
+    "metaHash": "b8b2b9afcd76df11549883d887cdd437a723335dbbfbbbcd50caf986dc468ffc"
+  }
 }

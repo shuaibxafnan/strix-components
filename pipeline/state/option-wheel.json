@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "option-wheel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs parent with defined height. Captures wheel and touch, blocks page scroll. Labels do not wrap; reduce fontSize and inset on mobile. Audio only if soundUrl set. No deps, no variants.",
-  "updatedAt": "2026-11-01T10:18:03.652Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.722Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/option-wheel/option-wheel.jsx",
+    "metaKey": "components/ui-elements/option-wheel/option-wheel.json",
+    "codeSha256": "83dfec6d8a96713dcc6f6bc2e518baebbf4c8cc6f08c2f082f4c3dc9b0e6cb06",
+    "publishedAt": "2026-11-07T18:10:59.277Z",
+    "codeFile": "option-wheel.jsx",
+    "metaHash": "7746e8129211e037c3dbddbca07fbfc55bc477c7df881ebe1b543259e5226da6"
+  }
 }

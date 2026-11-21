@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "weave-reel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Nothing removed. Added className. No frame, no variants (direction stays a prop). Kept Lenis scroll takeover, fixed canvas, drei Loader; remote image CORS needed.",
-  "updatedAt": "2026-11-01T15:31:31.075Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:19:05.748Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/weave-reel/weave-reel.jsx",
+    "metaKey": "components/backgrounds-3d/weave-reel/weave-reel.json",
+    "codeSha256": "8bcacc25e4a636f950f5a04fb96983dca8a589ec0db1d4e78f4a7bbc8bf8e73e",
+    "publishedAt": "2026-11-08T14:30:50.944Z",
+    "codeFile": "weave-reel.jsx",
+    "metaHash": "0b7b3a06b03feafe26f82ce5e4534076d74d521bd1c67491a0af7b6096a0c7d8"
+  }
 }

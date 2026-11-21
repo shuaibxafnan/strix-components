@@ -61,6 +61,7 @@ function ToggleIcon({ state, color, dotsDuration, linesDuration }) {
 }
 
 export default function GridListToggle({
+  variant = "icon",
   darkBtnBg = "#2B3044",
   darkBtnHover = "#1E2235",
   lightBtnBg = "#275EFE",
@@ -115,6 +116,7 @@ export default function GridListToggle({
       />
 
       <div className="flex items-center space-x-5">
+        {variant !== "label" && (
         <button
           onClick={() => triggerToggle(1)}
           className="group relative flex p-1.5 border-none outline-none rounded-[9px] cursor-pointer select-none transition-all duration-300 active:scale-[0.95]"
@@ -129,7 +131,9 @@ export default function GridListToggle({
             linesDuration={linesDuration}
           />
         </button>
+        )}
 
+        {variant !== "icon" && (
         <button
           onClick={() => triggerToggle(2)}
           className="group relative flex items-center py-1.5 pr-3 pl-2 border-none outline-none rounded-[9px] cursor-pointer select-none transition-all duration-400 active:scale-[0.95]"
@@ -178,6 +182,7 @@ export default function GridListToggle({
             </span>
           </div>
         </button>
+        )}
       </div>
     </div>
   );

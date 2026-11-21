@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "ripple-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Category backgrounds-3d. Variants: lines, dots, cross. Needs WebGL2; parent needs height; window pointer listeners.",
-  "updatedAt": "2026-11-01T11:11:59.555Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.771Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/ripple-grid/ripple-grid.jsx",
+    "metaKey": "components/backgrounds-3d/ripple-grid/ripple-grid.json",
+    "codeSha256": "d996411aafcbf317f99b73fbad1cf41b64c6a123be16df7b78d321e52d6b83fb",
+    "publishedAt": "2026-11-07T18:17:24.169Z",
+    "codeFile": "ripple-grid.jsx",
+    "metaHash": "6074a8812c9f33bda47c723ff65cb5eb9bb7d2865d1ad044c39e19f95c45b38d"
+  }
 }

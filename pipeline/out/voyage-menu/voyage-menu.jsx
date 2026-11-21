@@ -1,6 +1,12 @@
 "use client";
 
 import { useEffect, useRef } from "react";
+import { Playfair_Display } from "next/font/google";
+
+const headingFont = Playfair_Display({
+  subsets: ["latin"],
+  weight: ["400", "600"],
+});
 
 const MENU_LINKS = [
   { label: "HOME", href: "/" },
@@ -8,12 +14,6 @@ const MENU_LINKS = [
   { label: "EXPLORE TRIPS", href: "/" },
   { label: "SERVICES", href: "/" },
   { label: "CONTACT US", href: "/" },
-];
-
-const SOCIAL_LINKS = [
-  { label: "Instagram", href: "/" },
-  { label: "TikTok", href: "/" },
-  { label: "Facebook", href: "/" },
 ];
 
 const BG_IMAGES = [
@@ -25,34 +25,12 @@ const BG_IMAGES = [
   "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=1600&q=80",
 ];
 
-function Arrow({ className }) {
-  return (
-    <svg
-      xmlns="http://www.w3.org/2000/svg"
-      width="18"
-      height="14"
-      viewBox="0 0 18 14"
-      fill="none"
-      className={className}
-    >
-      <path
-        fill="currentColor"
-        d="m17.76 6.857-5.727-5.688a.821.821 0 0 0-1.147.01.81.81 0 0 0-.01 1.139l4.33 4.3H.819a.821.821 0 0 0-.578.238.81.81 0 0 0 .578 1.388h14.389l-4.33 4.3a.813.813 0 0 0-.19.892.813.813 0 0 0 .765.505.824.824 0 0 0 .581-.248l5.727-5.688a.81.81 0 0 0 0-1.148Z"
-      />
-    </svg>
-  );
-}
-
 export default function VoyageMenu({
   menuLinks = MENU_LINKS,
-  socialLinks = SOCIAL_LINKS,
   bgImages = BG_IMAGES,
   logoText = "VOYAGE",
   menuToggleLabel = "Toggle menu",
   heroHeader = "Find Your Way to Anywhere in the world",
-  heroCtaText = "EXPLORE TRIPS",
-  heroCtaHref = "#",
-  heroCtaDesc = "From cityscapes to beaches, we guide you. We handle details so you can focus on getting lost in the moment.",
   heroBgUrl = "https://images.unsplash.com/photo-1777902609361-a8b8b7a697fb?auto=format&fit=crop&w=2000&q=80",
   footerTitle = "Where Will You Wander Next",
   className = "",
@@ -244,7 +222,7 @@ export default function VoyageMenu({
         <div className="flex h-full w-full">
           <div className="flex h-full w-full flex-col items-center justify-center gap-2.5 overflow-y-auto bg-[rgba(29,20,4,0.21)] px-[30px] py-[88px] text-center backdrop-blur-[67px] md:w-1/2">
             <div
-              className="group text-[clamp(2rem,4.862vw+0.936rem,5.313rem)] leading-[90%] tracking-[-1.2px] text-[#fff7e8]"
+              className={`group ${headingFont.className} text-[clamp(1.75rem,2.6vw+0.9rem,3.25rem)] leading-[100%] tracking-[-0.5px] text-[#fff7e8]`}
             >
               <ul className="m-0 list-none p-0">
                 {menuLinks.map((item, index) => (
@@ -272,19 +250,6 @@ export default function VoyageMenu({
                 ))}
               </ul>
             </div>
-
-            <ul className="m-0 mt-6 flex list-none flex-wrap justify-center gap-3.5 p-0 text-[clamp(1rem,0.55vw+0.88rem,1.375rem)] font-semibold tracking-[-0.44px] text-[#fff7e8]">
-              {socialLinks.map((social, idx) => (
-                <li key={idx}>
-                  <a
-                    href={social.href}
-                    className="transition-all hover:underline"
-                  >
-                    {social.label}
-                  </a>
-                </li>
-              ))}
-            </ul>
           </div>
         </div>
       </div>
@@ -293,7 +258,7 @@ export default function VoyageMenu({
         <nav className="mx-auto max-w-[1440px] px-5 sm:px-8">
           <div className="flex items-center justify-between">
             <span
-              className="text-2xl tracking-[0.08em] text-[#fff0dc] mix-blend-difference"
+              className={`${headingFont.className} text-2xl tracking-[0.08em] text-[#fff0dc] mix-blend-difference`}
             >
               {logoText}
             </span>
@@ -328,38 +293,16 @@ export default function VoyageMenu({
 
           <div className="relative mx-auto flex w-full max-w-[1440px] flex-col items-start justify-between gap-5 px-5 sm:px-8 lg:flex-row lg:items-end">
             <h1
-              className="max-w-[751px] bg-gradient-to-t from-[#ffd08e] to-[#fff9ee] bg-clip-text text-[clamp(2.75rem,7.89vw+1.024rem,8.125rem)] uppercase leading-[99%] tracking-[-2.6px] text-transparent"
+              className={`${headingFont.className} max-w-[751px] bg-gradient-to-t from-[#ffd08e] to-[#fff9ee] bg-clip-text text-[clamp(2rem,4.2vw+0.6rem,4.5rem)] leading-[105%] tracking-[-1px] text-transparent`}
             >
               {heroHeader}
             </h1>
-
-            <div className="w-full max-w-[385px] rounded-[20px] bg-gradient-to-b from-[rgba(23,20,14,0.59)] to-[rgba(106,63,2,0.59)] px-[18px] py-[22px] text-white/85 backdrop-blur-[10px]">
-              <svg
-                xmlns="http://www.w3.org/2000/svg"
-                viewBox="0 0 24 24"
-                className="h-9 w-9 text-[#ffad3b]"
-                fill="currentColor"
-              >
-                <path d="M12 0l2.5 9.5L24 12l-9.5 2.5L12 24l-2.5-9.5L0 12l9.5-2.5z" />
-              </svg>
-              <p className="my-3 text-[16px] leading-[22px] tracking-[-0.36px] sm:text-[18px] sm:leading-[23px]">
-                {heroCtaDesc}
-              </p>
-
-              <a
-                href={heroCtaHref}
-                className="flex w-full items-center justify-center gap-2.5 rounded-[10px] bg-[#ffad3b] p-3.5 text-xl text-white"
-              >
-                <span>{heroCtaText}</span>
-                <Arrow />
-              </a>
-            </div>
           </div>
         </section>
 
         <section className="flex min-h-[80svh] flex-col items-center justify-center bg-[#1d1404] px-6 py-24 text-center">
           <h2
-            className="max-w-[900px] text-[clamp(2.25rem,6vw+0.5rem,6rem)] uppercase leading-[100%] tracking-[-1.5px] text-[#fff7e8]"
+            className={`${headingFont.className} max-w-[900px] text-[clamp(2.25rem,6vw+0.5rem,6rem)] leading-[100%] tracking-[-1.5px] text-[#fff7e8]`}
           >
             {footerTitle}
           </h2>

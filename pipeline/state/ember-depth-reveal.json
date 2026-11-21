@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ember-depth-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop only. Kept next/font/google Tomorrow import (template 1.5 vs no-font-imports rule conflict, check). Fixed loader overlay and global data selectors in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:42:27.818Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:21:48.844Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/ember-depth-reveal/ember-depth-reveal.jsx",
+    "metaKey": "components/backgrounds-3d/ember-depth-reveal/ember-depth-reveal.json",
+    "codeSha256": "09b03e96ad54ac3a2da344994bb80ffa9c320458f0df15589e93f70ed1cdfcf9",
+    "codeFile": "ember-depth-reveal.jsx",
+    "publishedAt": "2026-11-13T19:33:00.874Z",
+    "metaHash": "c1690b2c52327836b28798877dd891dad9526531549bc1085c4b8d1b10d218ec"
+  }
 }

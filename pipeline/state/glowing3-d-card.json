@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "glowing-3d-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed glowing3-d-card -> glowing-3d-card. Removed header and inline comments. Frame kept. Added textColor, className props; maxWidth 100%. Variants: none. Tilt mouse-only.",
-  "updatedAt": "2026-11-07T05:46:56.027Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:44:25.839Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/glowing-3d-card/glowing-3d-card.jsx",
+    "metaKey": "components/cards-galleries/glowing-3d-card/glowing-3d-card.json",
+    "codeSha256": "0a5bbdd97d1d14414509102308bf2f2c69eb25c7c74f2060d9a10e8e5c82bca3",
+    "codeFile": "glowing-3d-card.jsx",
+    "publishedAt": "2026-11-12T16:44:24.505Z",
+    "metaHash": "c9bc85b0d26aa89529d50bd9fd1a8c457a8570a2baefa15133b994d8c23cdc54"
+  }
 }

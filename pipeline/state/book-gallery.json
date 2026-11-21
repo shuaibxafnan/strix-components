@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "book-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Component BookGallery3D -> BookGallery; className, headingColor, fallbackColor props; comments and empty placeholders removed. Gates passed.",
-  "updatedAt": "2026-10-31T20:06:16.559Z",
+  "updatedAt": "2026-11-08T15:29:29.319Z",
   "gateOutput": "gates passed"
 }

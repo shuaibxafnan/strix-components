@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "heart-fill",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. CDN gsap replaced with import('gsap'); dep gsap; cleanup on unmount. Frame added from demo wrapper. Removed bgColor prop (ambiguous), unused r() helper, empty placeholders. Added className. Variants: none. tankColor needs rgb/rgba.",
-  "updatedAt": "2026-11-01T08:05:23.582Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:48:41.877Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/heart-fill/heart-fill.jsx",
+    "metaKey": "components/ui-elements/heart-fill/heart-fill.json",
+    "codeSha256": "1776ac39a8a3a5f35e1256ede069120f3194ac520e64c4267cb08384ac2b8512",
+    "codeFile": "heart-fill.jsx",
+    "publishedAt": "2026-11-12T16:48:40.802Z",
+    "metaHash": "2b21d883b919f80457fecbb39519b101f69ba57508491d049712b3c907c80505"
+  }
 }

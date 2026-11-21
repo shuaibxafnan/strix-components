@@ -1,0 +1,356 @@
+{
+  "groups": {
+    "accordions": {
+      "name": "Accordions",
+      "parent": null,
+      "children": [
+        "accordion-gallery",
+        "accordion-slider",
+        "course-card-grid"
+      ]
+    },
+    "action-buttons": {
+      "name": "Action Buttons",
+      "parent": null,
+      "children": [
+        "confetti-button",
+        "submit-confetti-button",
+        "donate-envelope-button",
+        "elastic-morph-button",
+        "favorite-button",
+        "file-compressor-button",
+        "fly-plane-button",
+        "galaxy-button",
+        "like-confetti-button",
+        "loading-button",
+        "logout-jump-button",
+        "magnetic-buttons",
+        "neumorphic-wave-button",
+        "play-pause-button",
+        "shiny-button",
+        "tip-coin-button",
+        "animated-text-buttons"
+      ]
+    },
+    "bento-exhibits": {
+      "name": "Bento Exhibits",
+      "parent": null,
+      "children": [
+        "bento-flip-gallery",
+        "bento-gallery",
+        "pexels-gallery",
+        "open-prop-bento",
+        "bento-unflod"
+      ]
+    },
+    "chip-galleries": {
+      "name": "Chip Galleries",
+      "parent": null,
+      "children": [
+        "absinthe-gallery",
+        "futuristic-gallery",
+        "grid-slider-lenis"
+      ]
+    },
+    "circular-galleries": {
+      "name": "Circular Exhibits",
+      "parent": null,
+      "children": [
+        "image-tube-gallery3-d",
+        "ring-gallery",
+        "cinematic-cylinder-scroll",
+        "vortex-gallery",
+        "cylinder-carousel3-d",
+        "lightbox-carousel",
+        "scroll-carousel3-d"
+      ]
+    },
+    "clip-slideshows": {
+      "name": "Clip Slideshows",
+      "parent": "shape-slideshow-circle",
+      "children": [
+        "shape-slideshow-arrow",
+        "diamond-clip-slideshow",
+        "arch-clip-slideshow"
+      ]
+    },
+    "drag-galleries": {
+      "name": "Draggable Exhibits",
+      "parent": null,
+      "children": [
+        "draggable-image-strip",
+        "zoomable-drag-gallery",
+        "elastic-stack",
+        "parallax-drag-gallery",
+        "drag-trail-scatter",
+        "modern-draggale-grid",
+        "climbing-card-swiper",
+        "momentum-distortion-slider",
+        "circular-web-gl-gallery",
+        "card-scanner",
+        "carousel-patterns",
+        "drag-photo-grid",
+        "cloth-slideshow",
+        "aero-deck",
+        "infinite-gradient-carousel",
+        "infinite-inertial-skew-carousel",
+        "radial-card-deck",
+        "tinder-carousel",
+        "drag-gallery",
+        "card-stack-carousel",
+        "liquid-kinetic-stack"
+      ]
+    },
+    "drift-galleries": {
+      "name": "Drift Galleries",
+      "parent": "drift-skew-gallery",
+      "children": [
+        "drift-rail-gallery"
+      ]
+    },
+    "fancy-tab-bar": {
+      "name": "Fancy Tab Bars",
+      "parent": "tube-light-tab-bar",
+      "children": [
+        "liquid-tab-bar",
+        "action-bar",
+        "magnet-cursor-grid"
+      ]
+    },
+    "gsap-slideshows": {
+      "name": "GSAP Slideshows",
+      "parent": "slideshow-fade-collapse",
+      "children": [
+        "slideshow-contrast-pop",
+        "slideshow-curtain-wipe",
+        "slideshow-curtain-zoom",
+        "slideshow-flash-zoom",
+        "slideshow-horizontal-stretch",
+        "slideshow-multi-curtain",
+        "slideshow-panel-blinds",
+        "slideshow-tilt-spin",
+        "slideshow-zoom-fade",
+        "slideshow-spin-away",
+        "slideshow-vertical",
+        "slideshow-scale-x-wipe",
+        "slideshow-diagonal-slide"
+      ]
+    },
+    "hero-reveal-effects": {
+      "name": "Depth Effects",
+      "parent": "nature-rhythm-reveal",
+      "children": [
+        "ember-depth-reveal",
+        "neon-horizon-reveal"
+      ]
+    },
+    "hover-interactive-galleries": {
+      "name": "Interactive Exhibits",
+      "parent": null,
+      "children": [
+        "studio-session-gallery",
+        "image-distortion-grain",
+        "smart-mouse-gallery",
+        "ripple-liquid-gallery",
+        "zoomable-image-stack",
+        "ink-reveal-gallery",
+        "pan-gallery",
+        "web-gl-texture-displacement",
+        "hover-image-nav",
+        "image-preview-matrix",
+        "image-column-show-set",
+        "image-distort-hover",
+        "magic-wand-reveal",
+        "direction-aware-cube",
+        "image-gallery",
+        "image-gallery-transition",
+        "drinks-showcase",
+        "spatial-split-carousel",
+        "flip-tab-showcase",
+        "visual-silence"
+      ]
+    },
+    "interactive-backgrounds": {
+      "name": "Interactive Backgrounds",
+      "parent": null,
+      "children": [
+        "interactive-repulsion-grid",
+        "interactive-hover-grid",
+        "truchet-canvas",
+        "staggered-particles-effect",
+        "spotlight-cursor",
+        "spectral-ghost",
+        "interactive-star-field",
+        "grid-worm"
+      ]
+    },
+    "interactive-sliders": {
+      "name": "Fancy Sliders",
+      "parent": null,
+      "children": [
+        "emoji-reaction-card",
+        "emoji-reaction-slider",
+        "range-slider"
+      ]
+    },
+    "interactive-toggles": {
+      "name": "Interactive Toggles",
+      "parent": null,
+      "children": [
+        "notification-toggle",
+        "star-toggle",
+        "ember-toggle",
+        "gsap-toggle-switches",
+        "grid-list-toggle"
+      ]
+    },
+    "lenis-scroll-galleries": {
+      "name": "Lenis Scroll Galleries",
+      "parent": "ember-scroll-gallery",
+      "children": [
+        "impact-freeze-scroll-gallery",
+        "velocity-blur-scroll-gallery",
+        "spiral-scroll-gallery"
+      ]
+    },
+    "looped-linear-showcase": {
+      "name": "Looped Exhibits",
+      "parent": null,
+      "children": [
+        "perspective-gallery",
+        "focus-showcase-slider",
+        "infinite-slider",
+        "voyage-slider",
+        "kalli-slider",
+        "destination-slider",
+        "section-showcase",
+        "space-carousel",
+        "bird-slideshow",
+        "text-trail-slideshow",
+        "diagonal-thumbnails",
+        "blob-carousel",
+        "exploding-piece-carousel",
+        "team3-d-carousel",
+        "vertical-loop-carousel",
+        "vertical-split-slider",
+        "diagonal-slideshow",
+        "slanted-carousel",
+        "cosmic-warp-slideshow",
+        "activities-widget"
+      ]
+    },
+    "micro-widgets": {
+      "name": "Micro Widgets",
+      "parent": null,
+      "children": [
+        "user-filter-panel",
+        "week-scheduler",
+        "theme-picker",
+        "animated-check-box",
+        "social-dropdown",
+        "sneaker-reveal",
+        "flip-disc-diagnostics"
+      ]
+    },
+    "mouse-trail-effects": {
+      "name": "Mouse Trail Effects",
+      "parent": null,
+      "children": [
+        "mouse-trail-drop",
+        "mouse-flair-trail",
+        "cursor-trail-hero",
+        "image-mouse-trail"
+      ]
+    },
+    "product-grids": {
+      "name": "Product Grids",
+      "parent": "shoe-grid",
+      "children": [
+        "draggable-vase-grid"
+      ]
+    },
+    "reel-galleries": {
+      "name": "Reel Galleries",
+      "parent": "chevron-reel",
+      "children": [
+        "reel-wave",
+        "slant-reel",
+        "weave-reel",
+        "drift-reel"
+      ]
+    },
+    "scroll-gallery-transition": {
+      "name": "Lenis Scroll Transitions",
+      "parent": "column-grid-transition",
+      "children": [
+        "horizontal-blinds-transition",
+        "random-grid-transition"
+      ]
+    },
+    "shader-backgrounds": {
+      "name": "Shader Backgrounds",
+      "parent": null,
+      "children": [
+        "black-hole-vortex",
+        "generative-wrap-shader",
+        "deep-space-milky-way",
+        "firefly-canvas"
+      ]
+    },
+    "shader-image-effects": {
+      "name": "Shader Images",
+      "parent": null,
+      "children": [
+        "wind-cloth-frame",
+        "water-image-distortion",
+        "glitch-effect"
+      ]
+    },
+    "showcase-menu": {
+      "name": "Showcase Menu",
+      "parent": null,
+      "children": [
+        "infinite-menu-overlay",
+        "mountain-menu",
+        "background-scale-effect",
+        "hover-menu",
+        "image-tiles-menu",
+        "inline-menu-layout",
+        "letters-menu-hover",
+        "marquee-menu",
+        "menu-grid-gallery",
+        "perspective3-d-menu",
+        "voyage-menu",
+        "polaroid-menu",
+        "split-text-menu-hero"
+      ]
+    },
+    "sticky-cards": {
+      "name": "GSAP Sticky Sections",
+      "parent": "sticky-sections-cards",
+      "children": [
+        "sticky-sections-collapse",
+        "sticky-sections-dim",
+        "sticky-sections-fling",
+        "sticky-sections-slide",
+        "sticky-sections-stack"
+      ]
+    },
+    "text-effects": {
+      "name": "Text Effects",
+      "parent": null,
+      "children": [
+        "text-resolver",
+        "text-reveal",
+        "radial-text-reveal",
+        "animated-sparkle-text",
+        "text-sparks",
+        "spotlight-text",
+        "clipped-image-text",
+        "interactive-fluid-mask",
+        "stagger-cursor-portal",
+        "swing-light"
+      ]
+    }
+  }
+}

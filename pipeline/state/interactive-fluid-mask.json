@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "interactive-fluid-mask",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className and shapeColor props; removed unused ref and comments; fixed cleanup (resize listener, async cancel, WebGL context release). No frame added, root already full-bleed. No variants. Fixed: SVG lettering mask, 2048x1638 image size, window pointer listeners, full-window canvas. Category cursor-effects; dep ogl.",
-  "updatedAt": "2026-11-01T09:03:45.248Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.582Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/interactive-fluid-mask/interactive-fluid-mask.jsx",
+    "metaKey": "components/cursor-effects/interactive-fluid-mask/interactive-fluid-mask.json",
+    "codeSha256": "270ad19e1bf17c6dfedab17943b1f2f2e92e226cf1a08c1aa47bd8e221f59b5c",
+    "codeFile": "interactive-fluid-mask.jsx",
+    "publishedAt": "2026-11-14T11:29:23.475Z",
+    "metaHash": "26e65c7f6401d6f14ce997e3b1fe1793e0fd6ab65d9e3ec50b9388d8e2d0c66c"
+  }
 }

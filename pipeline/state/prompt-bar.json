@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "prompt-bar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Needs motion, @hugeicons/react, @hugeicons/core-free-icons. Width default 400px. No variants.",
-  "updatedAt": "2026-11-01T10:58:23.140Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.440Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/prompt-bar/prompt-bar.jsx",
+    "metaKey": "components/ui-elements/prompt-bar/prompt-bar.json",
+    "codeSha256": "5d5b00fea153aac30d3422dd93405e124cc9ef13a9c90d5d078a04e4914d40e5",
+    "publishedAt": "2026-11-07T18:14:36.776Z",
+    "codeFile": "prompt-bar.jsx",
+    "metaHash": "6dab440da2a75bd714ee959ffc31560389eca3da6383ddc5b37e54029169d56b"
+  }
 }

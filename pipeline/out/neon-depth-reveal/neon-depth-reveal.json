@@ -1,0 +1,179 @@
+{
+  "slug": "neon-depth-reveal",
+  "name": "Neon Depth Reveal",
+  "category": "backgrounds-3d",
+  "isReactBits": false,
+  "description": "Full-screen WebGPU image hero where a glowing neon scan line sweeps through a depth map with bloom, the image shifts with the pointer, and a bottom left hero title with description slides in after a loader.",
+  "contents": [
+    "Full-screen WebGPU canvas showing a depth-mapped image",
+    "Uppercase hero title split into words and a description below it, bottom left",
+    "Black loading screen with a spinner"
+  ],
+  "behavior": [
+    "A neon scan line repeatedly sweeps through the image following its depth map edges",
+    "Image shifts with pointer movement using the depth map for parallax",
+    "Bloom post-processing makes the scan line glow",
+    "Loader fades out when textures load, then title words slide down in sequence and the description rises"
+  ],
+  "props": [
+    {
+      "name": "textureSrc",
+      "type": "string",
+      "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon.png"
+    },
+    {
+      "name": "depthSrc",
+      "type": "string",
+      "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon-depth.png"
+    },
+    {
+      "name": "edgeSrc",
+      "type": "string",
+      "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon-edge.png"
+    },
+    {
+      "name": "planeWidth",
+      "type": "number",
+      "default": 1600
+    },
+    {
+      "name": "planeHeight",
+      "type": "number",
+      "default": 900
+    },
+    {
+      "name": "distortionStrength",
+      "type": "number",
+      "default": 0.01
+    },
+    {
+      "name": "baseDim",
+      "type": "number",
+      "default": 0.5
+    },
+    {
+      "name": "scanDuration",
+      "type": "number",
+      "default": 3
+    },
+    {
+      "name": "maskColor",
+      "type": "number[]",
+      "default": [
+        10,
+        0.4,
+        10
+      ]
+    },
+    {
+      "name": "bloomStrength",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "bloomThreshold",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "bloomRadius",
+      "type": "number",
+      "default": 0.5
+    },
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#000"
+    },
+    {
+      "name": "loaderBgColor",
+      "type": "string",
+      "default": "#000000"
+    },
+    {
+      "name": "loaderDotColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "default": "Signal Lights"
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "default": "A line of light crosses the frame and traces every edge it finds."
+    },
+    {
+      "name": "titleTextColor",
+      "type": "string",
+      "default": "#fff"
+    },
+    {
+      "name": "descTextColor",
+      "type": "string",
+      "default": "#fff"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
+  ],
+  "editableByProps": [
+    "Image, depth map and edge map sources",
+    "Title, description and text colors",
+    "Scan line color, speed, bloom and parallax strength",
+    "Background and loader colors"
+  ],
+  "needsCodeEdit": [
+    {
+      "change": "Change the title font",
+      "where": "tomorrow constant"
+    },
+    {
+      "change": "Change the title size",
+      "where": "title wrapper className"
+    },
+    {
+      "change": "Change title and description entrance animation",
+      "where": "useGSAP block in NeonHorizonReveal"
+    },
+    {
+      "change": "Move the text block",
+      "where": "text overlay wrapper className"
+    }
+  ],
+  "fixed": [
+    "Requires a WebGPU capable browser",
+    "Depth and edge maps must match the main image",
+    "Loading overlay is position fixed and covers the viewport until textures load",
+    "Section is full viewport height (h-svh)"
+  ],
+  "mood": [
+    "futuristic",
+    "cinematic",
+    "dark",
+    "glowing"
+  ],
+  "industries": [
+    "gaming",
+    "entertainment",
+    "technology",
+    "film",
+    "music"
+  ],
+  "sections": [
+    "hero",
+    "background"
+  ],
+  "dependencies": [
+    "@react-three/fiber",
+    "@react-three/drei",
+    "three",
+    "gsap",
+    "@gsap/react",
+    "next"
+  ]
+}

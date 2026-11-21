@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "futuristic-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Root w-screen to w-full. Canvas circle now responsive via min(size, 90vw). No frame, no variants. Caveat: circle and thumbnails may overlap on very short viewports.",
-  "updatedAt": "2026-11-01T07:22:43.525Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:20:15.011Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/futuristic-gallery/futuristic-gallery.jsx",
+    "metaKey": "components/cards-galleries/futuristic-gallery/futuristic-gallery.json",
+    "codeSha256": "fb3ff80d5e79c48b6c435ab08fa3e947593cb98274ca96274ab159abbe80be86",
+    "codeFile": "futuristic-gallery.jsx",
+    "publishedAt": "2026-11-12T16:01:10.505Z",
+    "metaHash": "da8d56eec5d2964e9c591ad260cb388ed3999ebfb8882275e5453044fd49f499"
+  }
 }

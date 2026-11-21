@@ -4,12 +4,21 @@
   "sourceHash": "10c2fc92e6bbd2acc88900e8db7a08dd6aa9290dcd6b4ce765e67ee7dcc614f9",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "justified-lightbox-gallery",
+  "slug": "bento-lightbox-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed PexelsGallery->JustifiedLightboxGallery. Removed Gallery Collection header and min-h-screen (ambiguous), empty comment placeholders, invalid classes. Added className, py-8 root. Lightbox sets body overflow hidden, reset on close/unmount.",
-  "updatedAt": "2026-11-01T10:32:36.442Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:09:01.652Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bento-lightbox-gallery/bento-lightbox-gallery.jsx",
+    "metaKey": "components/cards-galleries/bento-lightbox-gallery/bento-lightbox-gallery.json",
+    "codeSha256": "3642bab9b37ac5b8bef78c33cad20ad14d4adde9ca4ab2a3a2434bf93512173c",
+    "codeFile": "bento-lightbox-gallery.jsx",
+    "publishedAt": "2026-11-11T17:27:56.798Z",
+    "metaHash": "c77da40fb5457745894c04b478e24acec6519b2391591eaa3d153037d613923e"
+  }
 }

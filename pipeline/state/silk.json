@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "silk",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Needs WebGL2, fills parent, window listeners. No variants.",
-  "updatedAt": "2026-11-01T12:34:25.608Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:39.327Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/silk/silk.jsx",
+    "metaKey": "components/backgrounds-3d/silk/silk.json",
+    "codeSha256": "8196f471fde75442fac32ca563357ea5ec13e575cc3a75a0a2d161a3794a3f3f",
+    "publishedAt": "2026-11-07T18:32:49.438Z",
+    "codeFile": "silk.jsx",
+    "metaHash": "d3edec811bf74e5a62ff80b37e73c3e6ceb9426308db6c9d969f49e5aed4b09d"
+  }
 }

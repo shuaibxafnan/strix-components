@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "grid-worm",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Root now relative w-full h-full min-h-screen, canvas absolute inset-0. Frame: none (background). Variants: none. arrowOpacity and lineWidth props unused by drawing code; kept.",
-  "updatedAt": "2026-11-01T08:01:38.129Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:41.696Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/grid-worm/grid-worm.jsx",
+    "metaKey": "components/backgrounds-3d/grid-worm/grid-worm.json",
+    "codeSha256": "758224544b2b1ce31d99407ebcac5d5dd71a61e222f7245f66ac595d816ed55e",
+    "codeFile": "grid-worm.jsx",
+    "publishedAt": "2026-11-12T17:10:08.671Z",
+    "metaHash": "b16991d63c01b0aa10fffb170ffa661f83280fa17bb695bd1db98f85412ed0a3"
+  }
 }

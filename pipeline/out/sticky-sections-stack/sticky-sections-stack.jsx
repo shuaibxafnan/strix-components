@@ -8,45 +8,45 @@ const IMG = (n) =>
 const DEFAULT_SECTIONS = [
   {
     image: IMG("blue"),
-    titleLead: "The",
-    title: "Algorithm",
+    titleLead: "Visual",
+    title: "Identity",
     alt: "",
-    text: "The algorithm's workings are shrouded in complexity.",
+    text: "Brand systems.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("red"),
-    titleLead: "The",
-    title: "Dogma",
-    text: "Enshrining the principles of conformity and reinforcing the status quo.",
+    titleLead: "Digital",
+    title: "Products",
+    text: "Web and mobile.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("purple"),
-    titleLead: "The",
-    title: "Architects",
-    text: "The elusive entities, lacking human form, operate in the shadows.",
+    titleLead: "Motion",
+    title: "Design",
+    text: "Stories in movement.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("green"),
-    titleLead: "The",
-    title: "Wasteland",
-    text: "This overlooked realm, a consequence of algorithmic judgments.",
+    titleLead: "Editorial",
+    title: "Layouts",
+    text: "Print and screen.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("black"),
-    titleLead: "The",
-    title: "Narrative",
-    text: "The collective story sculpted by the architects.",
+    titleLead: "Spatial",
+    title: "Concepts",
+    text: "Ideas given form.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("dblue"),
-    titleLead: "The",
-    title: "Opulence",
-    text: "The cognitive elite's wealth in the algorithmic society.",
+    titleLead: "Creative",
+    title: "Direction",
+    text: "From vision to launch.",
     cardColor: "bg-neutral-800",
   },
 ];
@@ -55,9 +55,14 @@ const pad = (n) => String(n).padStart(2, "0");
 
 export default function StickySectionsStack({
   sections = DEFAULT_SECTIONS,
+  heroTitleLead = "Selected",
+  heroTitle = "Work",
+  heroDescription = "Recent projects.",
+  outro = "Let's build something together.",
   backgroundColor = "bg-black",
   textColor = "text-white",
-  loaderColor = "bg-white/60",
+  loaderBackground = "bg-black",
+  loaderColor = "border-t-white",
   cardTop = "top-[10vh]",
   cardRadius = "rounded-md",
   imageSize = "h-[50%]",
@@ -197,13 +202,31 @@ export default function StickySectionsStack({
       {showLoader ? (
         <div
           aria-hidden="true"
-          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${backgroundColor} ${ready ? "invisible opacity-0" : "visible opacity-100"
+          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${loaderBackground} ${ready ? "invisible opacity-0" : "visible opacity-100"
             }`}
         >
           <div
-            className={`h-[60px] w-[60px] animate-pulse rounded-full ${loaderColor}`}
+            className={`h-10 w-10 animate-spin rounded-full border-2 border-white/20 ${loaderColor}`}
           />
         </div>
+      ) : null}
+
+      {heroTitle || heroDescription ? (
+        <header className="flex min-h-[80vh] flex-col items-center justify-center px-6 py-[15vh] text-center">
+          {heroTitle ? (
+            <h1 className="m-0 text-[clamp(3rem,12vw,9rem)] font-medium leading-[0.95] tracking-[-0.05em]">
+              {heroTitleLead ? (
+                <span className="font-light">{heroTitleLead} </span>
+              ) : null}
+              {heroTitle}
+            </h1>
+          ) : null}
+          {heroDescription ? (
+            <p className="mt-8 max-w-xl text-base leading-[1.6] opacity-70 md:text-lg">
+              {heroDescription}
+            </p>
+          ) : null}
+        </header>
       ) : null}
 
       <div className="relative flex w-full flex-col items-center">
@@ -238,6 +261,14 @@ export default function StickySectionsStack({
           </div>
         ))}
       </div>
+
+      {outro ? (
+        <section className="flex min-h-screen flex-col items-center justify-center px-6">
+          <p className="m-0 max-w-[900px] text-center text-[clamp(1.5rem,5vw,3rem)] font-medium leading-[1.2] tracking-[-0.02em]">
+            {outro}
+          </p>
+        </section>
+      ) : null}
     </div>
   );
 }

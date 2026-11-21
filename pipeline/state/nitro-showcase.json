@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "split-product-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed nitro-showcase -> split-product-slider. brandName default Kiln -> Collection. sliders-carousels, no deps. Google Fonts link kept; key listener and timer cleaned up. No frame change, no variants.",
-  "updatedAt": "2026-11-01T10:06:19.649Z",
+  "updatedAt": "2026-11-11T16:40:31.112Z",
   "gateOutput": "gates passed"
 }

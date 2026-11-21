@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "gradient-reveal-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed interactive-card -> gradient-reveal-card. Frame added (w-full h-screen flex root, className merged); bgColor applied to root. Removed body centering rule, unused .meta-link/.roboto-mono CSS, demo wrapper div; :root vars moved to root. Subtitle effect/ref replaced by JSX spans with same per-word delay. CSS scoped with grc- prefix, textColor prop added. Anek Latin and Font Awesome imports kept. Touch tap-while-pressed claim in fixed untested.",
-  "updatedAt": "2026-11-01T08:59:00.074Z",
+  "updatedAt": "2026-11-12T17:08:57.836Z",
   "gateOutput": "gates passed"
 }

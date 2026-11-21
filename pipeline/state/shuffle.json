@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "shuffle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Variants slide, flip, blur. Font not loaded by component. Needs gsap, @gsap/react.",
-  "updatedAt": "2026-11-01T12:30:50.004Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:39.153Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/shuffle/shuffle.jsx",
+    "metaKey": "components/text-effects/shuffle/shuffle.json",
+    "codeSha256": "419255e55d6a5999b03a1eeffd0b0effbbf0bc7bf55b9cdd1478687ee50c6854",
+    "publishedAt": "2026-11-07T18:20:56.807Z",
+    "codeFile": "shuffle.jsx",
+    "metaHash": "9b420dd95da03f11dad42699f849793aa7225344c0d876db1885b1af4346e6fb"
+  }
 }

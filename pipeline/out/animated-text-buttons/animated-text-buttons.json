@@ -3,39 +3,90 @@
   "name": "Animated Text Buttons",
   "category": "ui-elements",
   "isReactBits": false,
-  "description": "Row of three pill buttons whose letters animate one by one on hover: a jumping bounce, a smoke blur-out, and a skewed drive-by.",
-  "contents": ["Three pill buttons with per-letter spans: jumping, smoke and drive hover styles"],
+  "description": "Single pill button whose letters animate one by one on hover. The effect prop switches between a jumping bounce, a smoke blur-out and a skewed drive-by, and each effect ships with its own default colors.",
+  "contents": [
+    "One pill button with per-letter spans and a selectable hover effect"
+  ],
   "behavior": [
-    "On hover each letter plays a staggered keyframe animation",
-    "Buttons lift and gain a stronger shadow on hover",
-    "Layout stacks vertically on small screens and sits in a row from sm up"
+    "On hover each letter plays a staggered keyframe animation chosen by the effect prop",
+    "The button lifts and gains a stronger shadow on hover",
+    "Each effect has its own default background, text and shadow colors, which can be overridden by props"
   ],
   "props": [
-    {"name": "primaryBg", "type": "string", "default": "#275efe"},
-    {"name": "primaryText", "type": "string", "default": "#ffffff"},
-    {"name": "darkBg", "type": "string", "default": "#2F3545"},
-    {"name": "darkText", "type": "string", "default": "#ffffff"},
-    {"name": "whiteBg", "type": "string", "default": "#ffffff"},
-    {"name": "whiteText", "type": "string", "default": "#275efe"},
-    {"name": "fontSize", "type": "string", "default": "16px"},
-    {"name": "letterSpacing", "type": "string", "default": "0.5px"},
-    {"name": "jumpingLabel", "type": "string", "default": "Jumping"},
-    {"name": "smokeLabel", "type": "string", "default": "Smoke"},
-    {"name": "driveLabel", "type": "string", "default": "Drive"},
-    {"name": "className", "type": "string", "default": ""}
+    {
+      "name": "effect",
+      "type": "'jumping' | 'smoke' | 'drive'",
+      "default": "jumping"
+    },
+    {
+      "name": "label",
+      "type": "string | null",
+      "default": "null, uses the effect's own label (Jumping, Smoke or Drive)"
+    },
+    {
+      "name": "bgColor",
+      "type": "string | null",
+      "default": "null, uses the effect's own color (#275efe, #2F3545 or #ffffff)"
+    },
+    {
+      "name": "textColor",
+      "type": "string | null",
+      "default": "null, uses the effect's own color (#ffffff, #ffffff or #275efe)"
+    },
+    {
+      "name": "shadowColor",
+      "type": "string | null",
+      "default": "null, uses the effect's own color (#275efe, #151924 or #0c1621)"
+    },
+    {
+      "name": "fontSize",
+      "type": "string",
+      "default": "16px"
+    },
+    {
+      "name": "letterSpacing",
+      "type": "string",
+      "default": "0.5px"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
-  "editableByProps": ["Button labels, background and text colors, font size and letter spacing"],
+  "editableByProps": [
+    "Hover effect type, button label, background, text and shadow colors, font size and letter spacing"
+  ],
   "needsCodeEdit": [
-    {"change": "Change the number of buttons or their hover effects", "where": "The three button elements and the move, smoke and drive keyframes in the style block"},
-    {"change": "Change the button shadow colors", "where": "The box-shadow classes on each button"}
+    {
+      "change": "Add a new effect or change an effect's timing and distances",
+      "where": "EFFECTS constant and the matching keyframes in the style block"
+    },
+    {
+      "change": "Change the button shape or padding",
+      "where": "rounded and padding values on the button"
+    }
   ],
   "fixed": [
     "Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.",
-    "Button shadow colors are hardcoded in the classes",
-    "Keyframes move, smoke and drive are injected as global CSS"
+    "Shadow strength is fixed at 32 percent at rest and 50 percent on hover of shadowColor",
+    "Keyframes move, smoke and drive are injected as global CSS",
+    "An unknown effect value falls back to jumping"
   ],
-  "mood": ["playful", "modern", "energetic"],
-  "industries": ["saas", "creative agency", "e-commerce", "gaming"],
-  "sections": ["hero", "cta"],
+  "mood": [
+    "playful",
+    "modern",
+    "energetic"
+  ],
+  "industries": [
+    "saas",
+    "creative agency",
+    "e-commerce",
+    "gaming"
+  ],
+  "sections": [
+    "hero",
+    "cta"
+  ],
   "dependencies": []
 }

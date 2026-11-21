@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "animated-list",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. Variants axis: animation; theme under editableByProps. Window keydown listener with preventDefault. Needs @hugeicons packages. Gates passed.",
-  "updatedAt": "2026-10-31T19:50:02.131Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:24.955Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/animated-list/animated-list.jsx",
+    "metaKey": "components/ui-elements/animated-list/animated-list.json",
+    "codeSha256": "7a3ddf90ae03c383cd76dae60aeba5a7e94ea2b1d4956f21febe5ce1d40a5bed",
+    "publishedAt": "2026-11-07T17:22:44.026Z",
+    "codeFile": "animated-list.jsx",
+    "metaHash": "aec940a505095b96e9b1810bb28a55ff12f60594d1e237fae8e48a299a250723"
+  }
 }

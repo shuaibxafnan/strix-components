@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "shoe-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Gates passed. Only change: added className prop on both roots. Category cards-galleries. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:52:09.534Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T16:49:09.533Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/shoe-grid/shoe-grid.jsx",
+    "metaKey": "components/cards-galleries/shoe-grid/shoe-grid.json",
+    "codeSha256": "86cc5fa7aec385db8f647a521c9f13b85e9d96dd6947068455ed7bc4283c9476",
+    "codeFile": "shoe-grid.jsx",
+    "publishedAt": "2026-11-15T16:49:08.361Z",
+    "metaHash": "27dd4f6b5d55cc3ea3aa89d443988140de7974e985a966c251db5a21651f67e0"
+  }
 }

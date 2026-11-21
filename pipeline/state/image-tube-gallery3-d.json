@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "image-tube-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "image-tube-gallery3-d -> image-tube-gallery; no frame (fixed full-viewport); no variants; responsive: already ok; added fallbackLabel and className props",
-  "updatedAt": "2026-11-01T08:40:32.402Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.129Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/image-tube-gallery/image-tube-gallery.jsx",
+    "metaKey": "components/cards-galleries/image-tube-gallery/image-tube-gallery.json",
+    "codeSha256": "4de26e05039f7e0ccc2da2ea2bf875924083ae7d83627ce96f4bda72e461a622",
+    "codeFile": "image-tube-gallery.jsx",
+    "publishedAt": "2026-11-10T18:02:29.673Z",
+    "metaHash": "e1b9b2e07bd51bd3fa3a852c47835f0c999351952b23716b83272132d2b733a5"
+  }
 }

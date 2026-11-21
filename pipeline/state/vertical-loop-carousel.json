@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "vertical-loop-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed comments only. Added bgColor, textColor props, aria-labels on mobile arrows. No frame, no variants. Kept pre-mount blank placeholder.",
-  "updatedAt": "2026-11-01T15:19:08.862Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:20.044Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/vertical-loop-carousel/vertical-loop-carousel.jsx",
+    "metaKey": "components/sliders-carousels/vertical-loop-carousel/vertical-loop-carousel.json",
+    "codeSha256": "407da09c70d2c0d8cf4ad3d3cca01d8f694a3604d7e833b7f65feaa1e8cc5678",
+    "codeFile": "vertical-loop-carousel.jsx",
+    "publishedAt": "2026-11-14T10:37:46.529Z",
+    "metaHash": "4fc3a4b6ef06b05160e6599bd5fcdb3f759c392ee5cdd43dfc8d46483ab2936b"
+  }
 }

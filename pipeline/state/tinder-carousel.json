@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "swipe-image-deck",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed tinder-carousel -> swipe-image-deck. Frame: none (full-width h-screen board). Variants: none. Responsive: cards capped at 85% of board. Changed: CDN hammer script replaced by dynamic import of hammerjs; className prop added; stable default for initialImages.",
-  "updatedAt": "2026-11-01T14:20:23.442Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T13:06:48.643Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/swipe-image-deck/swipe-image-deck.jsx",
+    "metaKey": "components/sliders-carousels/swipe-image-deck/swipe-image-deck.json",
+    "codeSha256": "b8371a6d4b41ac79029180a02ad5ce4a6e7be42c10a374db112460789be271a3",
+    "codeFile": "swipe-image-deck.jsx",
+    "publishedAt": "2026-11-15T10:46:24.338Z",
+    "metaHash": "5f9a2b96085aecbc4a5fbc16d27985647397b1513a2a298f224d802d50ddc585"
+  }
 }

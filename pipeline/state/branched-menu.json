@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "branched-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category navigation-menus. No variants. One nesting level; needs @hugeicons packages. Gates passed.",
-  "updatedAt": "2026-11-01T04:53:10.759Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.209Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/branched-menu/branched-menu.jsx",
+    "metaKey": "components/navigation-menus/branched-menu/branched-menu.json",
+    "codeSha256": "26726dd87b4c0218fdff74a7532452689346822a1611e089107a560327761b23",
+    "publishedAt": "2026-11-07T17:25:23.814Z",
+    "codeFile": "branched-menu.jsx",
+    "metaHash": "dbba9975ea4f56859d3d6ed5828bbdb0301c8b26fff33182411a836e1c8b0929"
+  }
 }

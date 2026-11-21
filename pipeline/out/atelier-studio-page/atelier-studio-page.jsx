@@ -269,8 +269,6 @@ export default function AtelierStudioPage({
     ],
     contactTag = "[CONTACT]",
     contactText = "Thank you for taking the time to explore our studio. No matter how small your project or inquiry may be, we'd love to hear from you. Let's start with a conversation.",
-    officeLabel = "OUR OFFICE",
-    officeAddressLines = ["2F, 3-12-8 Aoyama", "Minato-ku, Tokyo 107-0062, Japan"],
     footerTitle = "GET IN TOUCH",
     footerLinks = [
         { label: "TERMS OF USE", href: "#" },
@@ -1021,14 +1019,6 @@ export default function AtelierStudioPage({
                                     anton
                                 }
                             >
-                                <p>{officeLabel}</p>
-                                <p>
-                                    {officeAddressLines.map((l, i) => (
-                                        <span key={i} className="block">
-                                            {l}
-                                        </span>
-                                    ))}
-                                </p>
                             </div>
                         </div>
                         <h2

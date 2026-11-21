@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "lightning",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2; parent needs defined height; window pointer listeners; heavy shader on low-end phones, pixel ratio capped at 2; bolts and click strikes capped at 4.",
-  "updatedAt": "2026-11-01T09:20:45.104Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.353Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/lightning/lightning.jsx",
+    "metaKey": "components/backgrounds-3d/lightning/lightning.json",
+    "codeSha256": "d399d1a496bfc7f85d6e8eba0eed2001c3d9762305c3bbdc4668b87710c3af09",
+    "publishedAt": "2026-11-07T18:06:06.590Z",
+    "codeFile": "lightning.jsx",
+    "metaHash": "beba2771f7635e11f46b3d7c753100a596bb237e4fa9923b99e3315c3c211f4b"
+  }
 }

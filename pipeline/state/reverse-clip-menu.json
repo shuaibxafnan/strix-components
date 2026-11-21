@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "reverse-clip-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. GSAP CDN loader replaced by dynamic import, gsap added to dependencies (untested). Unbounded font loader kept. Added className. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:10:37.491Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T14:13:35.801Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/reverse-clip-menu/reverse-clip-menu.jsx",
+    "metaKey": "components/navigation-menus/reverse-clip-menu/reverse-clip-menu.json",
+    "codeSha256": "6b2fa545b81913757dd703a26bd6e7272076c47d5a504116ec0b4e9e8370f3b4",
+    "codeFile": "reverse-clip-menu.jsx",
+    "publishedAt": "2026-11-10T14:13:34.689Z",
+    "metaHash": "a015cbeb0228158c8809d11db3ca99a3f1952e1b1c56c5559a7b43fc9b862a18"
+  }
 }

@@ -3,84 +3,77 @@
 import { useEffect, useId, useRef } from "react";
 
 const DEFAULT_IMAGES = [
-  "https://images.unsplash.com/photo-1781798715946-2e198afc29a7?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1725161834547-ba8a90bf5a15?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1782806007529-90a2ab4b98d9?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1779877716206-f441d5d384d4?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1779862946918-a129ac57c60e?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1780580940878-248a6ad4b626?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1781513747645-757fb2619e57?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1780163930838-1502715c3bc1?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1611419010196-a360856fc42f?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1777902609361-a8b8b7a697fb?auto=format&fit=crop&w=720&q=80",
-  "https://images.unsplash.com/photo-1777947085284-d454d1aa2f40?auto=format&fit=crop&w=720&q=80",
-];
-
-const DEFAULT_GALLERY_LAYOUT = [
-  { width: "20%", left: "15%", top: "8%", endScale: 2.5, aspect: "3/4" },
-  { width: "20.8%", right: "14%", top: "35%", endScale: 2.5, aspect: "3/4" },
-  { width: "20%", left: "20%", top: "69%", endScale: 2.8, aspect: "4/3" },
-  { width: "20%", right: "37.5%", top: "69%", endScale: 2.6, aspect: "3/4" },
-  { width: "25%", left: "50%", top: "50%", endScale: 2, aspect: "4/3" },
-  { width: "34%", left: "37.5%", top: "8%", endScale: 2.3, aspect: "16/9" },
+  "https://images.unsplash.com/photo-1780163930838-1502715c3bc1?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=1200&q=80",
+  "https://images.unsplash.com/photo-1611419010196-a360856fc42f?auto=format&fit=crop&w=1200&q=80",
 ];
 
 const DEFAULT_SLIDES = [
   {
-    title: "Teodor Kuduschiev",
-    meta: ["Osaka, Japan", "Published 7 days ago", "FUJIFILM, X-T1"],
-    imageIndex: 6,
+    kicker: "Reykjavik, Iceland",
+    title: "Northern Quiet",
+    meta: ["Shot over 12 days", "Leica, Q2"],
+    imageIndex: 0,
   },
   {
-    title: "Vadim Berg",
-    meta: ["Warsaw, Poland", "Published 3 days ago", "Canon, EOS 6D Mark II"],
-    imageIndex: 7,
+    kicker: "Marrakesh, Morocco",
+    title: "Salt and Terracotta",
+    meta: ["Shot over 8 days", "Nikon, Z6 II"],
+    imageIndex: 1,
   },
   {
-    title: "Tiago Ferreira",
-    meta: ["Lisboa, Portugal", "Published 18 days ago", "SONY, ILCE-7M3"],
-    imageIndex: 8,
+    kicker: "Hokkaido, Japan",
+    title: "Winter Ledger",
+    meta: ["Shot over 15 days", "Ricoh, GR III"],
+    imageIndex: 2,
   },
 ];
 
 const OPEN_CLIP = "polygon(0 0, 0 100%, 100% 100%, 100% 0)";
 const CLOSED_CLIP = "polygon(0 0, 0 0%, 100% 0%, 100% 0)";
 
+const loadFont = (href) => {
+  if (document.querySelector(`link[data-id="${href}"]`)) return;
+  const link = document.createElement("link");
+  link.rel = "stylesheet";
+  link.href = href;
+  link.setAttribute("data-id", href);
+  document.head.appendChild(link);
+};
+
 export default function ClippedScrollGallery({
   images = DEFAULT_IMAGES,
+  imageAlts = [],
+  slides = DEFAULT_SLIDES,
   bgColor = "#0a0a0a",
   textColor = "#f5f5f5",
-  headerLabel = "scroll down",
-  footerLabel = "scroll up",
-  showBookends = true,
-  spacerCount = 2,
-  perspective = "100dvh",
-  galleryScrollLength = 3,
-  galleryEndZ = "50dvh",
-  galleryLayout = DEFAULT_GALLERY_LAYOUT,
-  galleryCenterIndex = 4,
-  slides = DEFAULT_SLIDES,
-  parallaxScrollLength = 3,
-  parallaxScrub = 1,
+  showIntro = true,
+  introTitle = "Qorvex",
+  introHint = "Scroll down",
+  showOutro = true,
+  outroText = "End of transition",
+  outroLabel = "FIN",
+  scrollLength = 3,
+  scrub = 1,
   blurAmount = 12,
   blurScale = 1.1,
-  thumbWidth = "35%",
-  thumbLeft = "7.5%",
   thumbAspect = "1/1",
-  imageAlts = [],
+  titleFontFamily = "'Playfair Display', serif",
+  bodyFontFamily = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
+  labelFontFamily = "'Space Mono', monospace",
   className = "",
 }) {
   const uid = useId().replace(/[:]/g, "");
 
   const rootRef = useRef(null);
-  const galleryOuterRef = useRef(null);
-  const galleryStageRef = useRef(null);
-  const galleryWrapperRef = useRef(null);
-  const parallaxOuterRef = useRef(null);
-  const parallaxStageRef = useRef(null);
+  const outerRef = useRef(null);
+  const stageRef = useRef(null);
 
   useEffect(() => {
+    loadFont(
+      "https://fonts.googleapis.com/css2?family=Playfair+Display:ital@0;1&family=Space+Mono:wght@400;700&display=swap",
+    );
+
     let ctx;
     let cancelled = false;
 
@@ -92,42 +85,10 @@ export default function ClippedScrollGallery({
       gsap.registerPlugin(ScrollTrigger);
 
       ctx = gsap.context(() => {
-        const medias = gsap.utils.toArray(`.pg-media-${uid}`);
-
-        if (galleryStageRef.current && medias.length) {
-          const galleryTl = gsap.timeline({
-            scrollTrigger: {
-              trigger: galleryOuterRef.current,
-              start: "top top",
-              end: () => "+=" + window.innerHeight * galleryScrollLength,
-              scrub: true,
-              pin: galleryStageRef.current,
-              anticipatePin: 1,
-              invalidateOnRefresh: true,
-            },
-          });
-
-          galleryTl.to(galleryWrapperRef.current, {
-            z: galleryEndZ,
-            ease: "none",
-          });
-
-          medias.forEach((media, index) => {
-            galleryTl.to(
-              media,
-              {
-                scale: galleryLayout[index]?.endScale ?? 2,
-                ease: "none",
-              },
-              "<=",
-            );
-          });
-        }
-
         const sections = gsap.utils.toArray(`.pg-section-${uid}`);
         const thumbs = gsap.utils.toArray(`.pg-thumb-${uid}`);
 
-        if (parallaxStageRef.current && sections.length > 1) {
+        if (stageRef.current && sections.length > 1) {
           sections.slice(0, -1).forEach((section) => {
             gsap.set(section, { clipPath: OPEN_CLIP });
           });
@@ -137,11 +98,11 @@ export default function ClippedScrollGallery({
 
           const sectionTl = gsap.timeline({
             scrollTrigger: {
-              trigger: parallaxOuterRef.current,
+              trigger: outerRef.current,
               start: "top top",
-              end: () => "+=" + window.innerHeight * parallaxScrollLength,
+              end: () => "+=" + window.innerHeight * scrollLength,
               scrub: true,
-              pin: parallaxStageRef.current,
+              pin: stageRef.current,
               anticipatePin: 1,
               invalidateOnRefresh: true,
             },
@@ -153,10 +114,10 @@ export default function ClippedScrollGallery({
 
           const thumbTl = gsap.timeline({
             scrollTrigger: {
-              trigger: parallaxOuterRef.current,
+              trigger: outerRef.current,
               start: "top top",
-              end: () => "+=" + window.innerHeight * parallaxScrollLength,
-              scrub: parallaxScrub,
+              end: () => "+=" + window.innerHeight * scrollLength,
+              scrub,
               invalidateOnRefresh: true,
             },
           });
@@ -174,89 +135,61 @@ export default function ClippedScrollGallery({
       cancelled = true;
       if (ctx) ctx.revert();
     };
-  }, [
-    uid,
-    galleryScrollLength,
-    galleryEndZ,
-    galleryLayout,
-    parallaxScrollLength,
-    parallaxScrub,
-    slides,
-  ]);
+  }, [uid, scrollLength, scrub, slides]);
 
-  const galleryOuterHeight = `${(galleryScrollLength + 1) * 100}vh`;
-  const parallaxOuterHeight = `${(parallaxScrollLength + 1) * 100}vh`;
+  const outerHeight = `${(scrollLength + 1) * 100}vh`;
 
   return (
     <div
       ref={rootRef}
-      className={`relative z-[1] flex w-full flex-col font-[Helvetica,Arial,sans-serif] ${className}`}
+      className={`relative z-[1] flex w-full flex-col ${className}`}
       style={{ backgroundColor: bgColor, color: textColor }}
     >
-      {showBookends && (
-        <header className="flex h-[100dvh] items-center justify-center text-[2vmax] tracking-tight">
-          {headerLabel}
-        </header>
-      )}
-
-      <div ref={galleryOuterRef} style={{ height: galleryOuterHeight }}>
-        <div
-          ref={galleryStageRef}
-          className="relative box-border h-[100dvh] w-full overflow-hidden"
-          style={{ perspective }}
-        >
-          <div
-            ref={galleryWrapperRef}
-            className="absolute inset-0 h-[100dvh] w-full [transform-style:preserve-3d]"
-          >
-            {galleryLayout.map((item, i) => (
-              <div
-                key={i}
-                className={`pg-media-${uid} absolute inset-0 h-[100dvh] w-full will-change-transform`}
+      {showIntro && (
+        <div className="grid h-dvh place-items-center px-6 text-center">
+          <div className="flex flex-col items-center gap-6">
+            <h1
+              className="leading-[0.9] tracking-tight"
+              style={{
+                fontFamily: titleFontFamily,
+                fontSize: "clamp(2rem, 5vw, 3.5rem)",
+              }}
+            >
+              {introTitle}
+            </h1>
+            <div className="flex flex-col items-center gap-3">
+              <span
+                className="text-sm uppercase tracking-[0.2em] opacity-60"
+                style={{ fontFamily: bodyFontFamily }}
               >
-                <div
-                  className="absolute overflow-hidden"
-                  style={{
-                    width: item.width,
-                    left: item.left,
-                    right: item.right,
-                    top: item.top,
-                    aspectRatio: item.aspect || "3/4",
-                    transform:
-                      i === galleryCenterIndex
-                        ? "translate(-50%, -50%)"
-                        : undefined,
-                  }}
-                >
-                  <img
-                    src={images[i % images.length]}
-                    alt={imageAlts[i % images.length] ?? ""}
-                    draggable={false}
-                    className="block h-full w-full select-none object-cover"
-                  />
-                </div>
-              </div>
-            ))}
+                {introHint}
+              </span>
+              <svg
+                viewBox="0 0 16 9"
+                className={`${uid}-chevron h-2.5 w-4 opacity-60`}
+                fill="none"
+              >
+                <path
+                  d="M1 1l7 7 7-7"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </div>
           </div>
         </div>
-      </div>
+      )}
 
-      {Array.from({ length: spacerCount }).map((_, i) => (
-        <div key={i} className="h-screen" />
-      ))}
-
-      <div ref={parallaxOuterRef} style={{ height: parallaxOuterHeight }}>
+      <div ref={outerRef} style={{ height: outerHeight }}>
         <div
-          ref={parallaxStageRef}
-          className="relative h-[100dvh] w-full overflow-hidden"
+          ref={stageRef}
+          className="relative h-dvh w-full overflow-hidden"
         >
           <div
-            className="absolute top-1/2 z-10 -translate-y-1/2 overflow-hidden"
-            style={{
-              width: thumbWidth,
-              left: thumbLeft,
-              aspectRatio: thumbAspect,
-            }}
+            className="absolute left-6 top-20 z-10 w-[55%] overflow-hidden sm:left-12 sm:w-[40%] lg:left-[7.5%] lg:top-1/2 lg:w-[35%] lg:-translate-y-1/2"
+            style={{ aspectRatio: thumbAspect }}
           >
             {slides.map((slide, i) => (
               <div
@@ -277,7 +210,7 @@ export default function ClippedScrollGallery({
           {slides.map((slide, i) => (
             <section
               key={i}
-              className={`pg-section-${uid} absolute inset-0 flex h-[100dvh] max-w-full overflow-hidden`}
+              className={`pg-section-${uid} absolute inset-0 h-dvh max-w-full overflow-hidden`}
               style={{ zIndex: slides.length - i }}
             >
               <div className="absolute inset-0 z-0 overflow-hidden">
@@ -287,17 +220,54 @@ export default function ClippedScrollGallery({
                   draggable={false}
                   className="block h-full w-full select-none object-cover"
                   style={{
-                    filter: `blur(${blurAmount}px)`,
+                    filter: `blur(${blurAmount}px) brightness(0.6)`,
                     transform: `scale(${blurScale})`,
                   }}
                 />
               </div>
 
-              <div className="relative z-[1] ml-[50%] flex w-1/2 flex-col justify-center gap-[6vmax]">
-                <h3 className="text-[3vmax] leading-none">{slide.title}</h3>
-                <ul className="flex flex-col gap-[0.75vmax] text-[1.1vmax] uppercase tracking-[0.08em]">
+              <div className="relative z-[1] flex h-full flex-col justify-end gap-8 px-6 pb-[max(2.5rem,env(safe-area-inset-bottom))] normal-case sm:px-12 lg:ml-[50%] lg:w-1/2 lg:justify-center lg:gap-12 lg:px-16 lg:pb-0">
+                <div className="flex items-center justify-between">
+                  <span
+                    className="text-xs tracking-[0.15em] opacity-50"
+                    style={{ fontFamily: labelFontFamily }}
+                  >
+                    {String(i + 1).padStart(2, "0")} /{" "}
+                    {String(slides.length).padStart(2, "0")}
+                  </span>
+                  <span
+                    className="rounded-full border px-4 py-1.5 text-[0.65rem] uppercase tracking-[0.2em] sm:text-xs"
+                    style={{
+                      fontFamily: labelFontFamily,
+                      borderColor: `${textColor}4d`,
+                    }}
+                  >
+                    {slide.kicker}
+                  </span>
+                </div>
+
+                <h3
+                  className="max-w-3xl leading-[0.9] tracking-tight"
+                  style={{
+                    fontFamily: titleFontFamily,
+                    fontSize: "clamp(2.5rem, 6vw, 6rem)",
+                  }}
+                >
+                  {slide.title}
+                </h3>
+
+                <ul className="flex flex-col">
                   {slide.meta.map((line, j) => (
-                    <li key={j}>{line}</li>
+                    <li
+                      key={j}
+                      className="border-t py-3 text-xs uppercase tracking-[0.15em] opacity-70 sm:text-sm"
+                      style={{
+                        fontFamily: bodyFontFamily,
+                        borderColor: `${textColor}33`,
+                      }}
+                    >
+                      {line}
+                    </li>
                   ))}
                 </ul>
               </div>
@@ -306,11 +276,41 @@ export default function ClippedScrollGallery({
         </div>
       </div>
 
-      {showBookends && (
-        <footer className="flex h-[100dvh] items-center justify-center text-[2vmax] tracking-tight">
-          {footerLabel}
-        </footer>
+      {showOutro && (
+        <div className="grid h-dvh place-items-center px-6 text-center">
+          <div className="flex flex-col items-center gap-4">
+            <span
+              className="text-xs tracking-[0.3em] opacity-40"
+              style={{ fontFamily: labelFontFamily }}
+            >
+              {outroLabel}
+            </span>
+            <h1
+              className="leading-[0.9] tracking-tight opacity-70"
+              style={{
+                fontFamily: titleFontFamily,
+                fontSize: "clamp(1.75rem, 4vw, 3rem)",
+              }}
+            >
+              {outroText}
+            </h1>
+          </div>
+        </div>
       )}
+
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `
+            .${uid}-chevron {
+              animation: ${uid}-bounce 1.6s ease-in-out infinite;
+            }
+            @keyframes ${uid}-bounce {
+              0%, 100% { transform: translateY(0); opacity: 0.6; }
+              50% { transform: translateY(4px); opacity: 0.3; }
+            }
+          `,
+        }}
+      />
     </div>
   );
 }

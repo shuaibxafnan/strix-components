@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "bento-unfold-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed bento-unflod -> bento-unfold-grid. Removed JSX comment placeholders. Hardcoded labels (Active, Explore, close aria, View details) moved to props. No frame (full-bleed section root). No variants. Header kept as showHeader prop.",
-  "updatedAt": "2026-10-31T20:00:35.177Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:09:01.225Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bento-unfold-grid/bento-unfold-grid.jsx",
+    "metaKey": "components/cards-galleries/bento-unfold-grid/bento-unfold-grid.json",
+    "codeSha256": "492a385d7143a45b43a77b146b8bc30f07818e37cafee99490caf340023601a5",
+    "publishedAt": "2026-11-08T14:43:48.219Z",
+    "codeFile": "bento-unfold-grid.jsx",
+    "metaHash": "073e18660f304700076de51d27d0494fe51d2bc37534ca8487abd5c34bad0981"
+  }
 }

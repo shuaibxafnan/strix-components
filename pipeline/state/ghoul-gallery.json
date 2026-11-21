@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "trading-card-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to trading-card-gallery. gsap CDN replaced with import, dependency gsap. Listener, ticker, tween cleanup on unmount. modalRef replaces getElementById. Added label/color props and className. Responsive wrap and sizing. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:28:52.561Z",
+  "updatedAt": "2026-11-10T17:56:15.864Z",
   "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed"
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "grainient",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Described only; variants linear/radial. Needs WebGL2. Agent gates not run (missing ajv).",
-  "updatedAt": "2026-10-31T19:24:31.972Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.447Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/grainient/grainient.jsx",
+    "metaKey": "components/backgrounds-3d/grainient/grainient.json",
+    "codeSha256": "4d45583026de0865d077c5856d73a092d307e61b6ec8ff1fc1f3ea67ca3a852f",
+    "publishedAt": "2026-11-07T18:02:16.485Z",
+    "codeFile": "grainient.jsx",
+    "metaHash": "6761f40e26497bd14a5ba357fb4c92721e2540fde3d689825f6b56d7af0ccd68"
+  }
 }

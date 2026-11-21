@@ -758,7 +758,7 @@ export default function CoverflowCarousel({
   return (
     <div
       ref={rootRef}
-      className={"mzaCarousel" + (className ? " " + className : "")}
+      className={"w-full mzaCarousel" + (className ? " " + className : "")}
       style={rootStyle}
       aria-roledescription="carousel"
       aria-label={ariaLabel}

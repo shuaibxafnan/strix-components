@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "coin-tip-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "x",
-  "updatedAt": "2026-11-01T14:21:10.266Z",
+  "updatedAt": "2026-11-10T15:02:27.283Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

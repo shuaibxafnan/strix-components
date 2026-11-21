@@ -4,12 +4,21 @@
   "sourceHash": "fca04895bd43da4ed1ae7237c4b9f0dc8c6b15d91052c9236f32e8ca6269fb4d",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "cursor-trail-hero",
+  "slug": "mouse-trail-stick",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed header logo and nav (ambiguous, treated as demo branding); nav became variant prop (flame, venetian, curtain, hexagon, liquid, zoomsplit). w-screen to w-full. Added unmount cleanup of trail elements. Noise overlay z-9999 and JetBrains Mono links kept (fixed). No frame.",
-  "updatedAt": "2026-11-01T06:05:51.960Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T16:32:30.882Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/mouse-trail-stick/mouse-trail-stick.jsx",
+    "metaKey": "components/cursor-effects/mouse-trail-stick/mouse-trail-stick.json",
+    "codeSha256": "80451142e9deb8345d8b766eca78b70f7aec00debb5a2335f6a28c9f10553836",
+    "codeFile": "mouse-trail-stick.jsx",
+    "publishedAt": "2026-11-11T16:31:49.034Z",
+    "metaHash": "3f8d2bee7511797e7f67184a01011bcb47fae897e11e78b4f7a8b199a020869d"
+  }
 }

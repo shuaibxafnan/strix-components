@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "column-grid-transition",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed demo intro and outro blocks and props showIntro/introTitle/introHint/showOutro/outroText plus chevron-bounce style (ambiguous). CDN gsap/ScrollTrigger/lenis -> npm dynamic imports; className prop. Google Fonts loadFont kept (template 1.5 vs no-font-imports rule, reviewer to decide). Lenis takes over page scroll. Gates passed.",
-  "updatedAt": "2026-11-01T05:12:27.370Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:29:59.280Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/column-grid-transition/column-grid-transition.jsx",
+    "metaKey": "components/scroll-section-layouts/column-grid-transition/column-grid-transition.json",
+    "codeSha256": "3f94296bfaebf8e1a4e0ed03f7e1b478b23a64bdcd3119b4e8170733d02d6045",
+    "codeFile": "column-grid-transition.jsx",
+    "publishedAt": "2026-11-13T18:29:13.164Z",
+    "metaHash": "1163b34df27dca6b34e3d57ceb72c0e200f3dc272fdef76162789391a4ca7dfc"
+  }
 }

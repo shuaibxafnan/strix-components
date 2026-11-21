@@ -32,8 +32,8 @@ const distance = (x1, y1, x2, y2) => Math.hypot(x2 - x1, y2 - y1);
 
 export default function DragTrailScatter({
   items = DEFAULT_ITEMS,
-  bgColor = "#bc3d3d",
-  title = "Marlow Vance",
+  bgColor = "#1a1a1a",
+  title = "Qorvex",
   showTitle = true,
   titleColor = "#ffffff",
   titleSize = "10vw",

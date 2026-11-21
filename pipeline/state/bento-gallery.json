@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "bento-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed Gallery heading and photographs counter; dropped h-screen; className prop; bgColor now color string (default #111416); window.innerWidth guarded. Gates passed.",
-  "updatedAt": "2026-10-31T20:00:01.090Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:09:01.226Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bento-gallery/bento-gallery.jsx",
+    "metaKey": "components/cards-galleries/bento-gallery/bento-gallery.json",
+    "codeSha256": "3d68cdea521daf4e3c855893641152897916968d00693e6246bcd0f2f7bb4ac5",
+    "publishedAt": "2026-11-08T15:33:17.366Z",
+    "codeFile": "bento-gallery.jsx",
+    "metaHash": "4b8255c046a2fe1394e3df72d16e84eae3faded9ac73f9a3b87970150a1a9c38"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-zoom-fade",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. className added, mobile nav offsets, trialWarn removed. Init failure still logs console error. No variants.",
-  "updatedAt": "2026-11-01T12:52:14.564Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.769Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-zoom-fade/slideshow-zoom-fade.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-zoom-fade/slideshow-zoom-fade.json",
+    "codeSha256": "3da08201ea682663a17474413fc00287553513c0e625b068e2c6142546ffb45e",
+    "publishedAt": "2026-11-08T19:04:32.148Z",
+    "codeFile": "slideshow-zoom-fade.jsx",
+    "metaHash": "5fbe2a7c20d79da007046dd063e60233b3e4fd029a8400a2810595cfa96b7312"
+  }
 }

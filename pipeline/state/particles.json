@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "particles",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs WebGL2 and parent with defined height. Pointer listeners on window/document. Caps: 20000 particles, 4 bursts, pixel ratio 2. Reduced motion skips intro and bursts. Heavy with connections at high counts. No deps, no variants.",
-  "updatedAt": "2026-11-01T10:26:59.726Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.236Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/particles/particles.jsx",
+    "metaKey": "components/backgrounds-3d/particles/particles.json",
+    "codeSha256": "c173ea01d5d2a520b46f1b931c5affb4aafa990047a77a29d74bf32ea323c8b9",
+    "publishedAt": "2026-11-07T18:12:44.031Z",
+    "codeFile": "particles.jsx",
+    "metaHash": "255a68fd66db913a304a5e0de8eef39c92f3d4e6576efc8b47d254bbc8ef1415"
+  }
 }

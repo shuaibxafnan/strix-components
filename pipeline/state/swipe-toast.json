@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "swipe-toast",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category ui-elements. Single toast only; downward swipe dismisses; needs motion and @hugeicons. Gates passed.",
-  "updatedAt": "2026-11-01T14:06:05.348Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.645Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/swipe-toast/swipe-toast.jsx",
+    "metaKey": "components/ui-elements/swipe-toast/swipe-toast.json",
+    "codeSha256": "a4cb6fa98f5f35e1f117442f2c6ecaee0d5b8c5bc0248c81ce43edb9bc8b05fd",
+    "publishedAt": "2026-11-07T18:29:57.022Z",
+    "codeFile": "swipe-toast.jsx",
+    "metaHash": "d984fff6da237d7758d85dc5e0f5da1037f73bc4b834b238c99d034dd9dba6c5"
+  }
 }

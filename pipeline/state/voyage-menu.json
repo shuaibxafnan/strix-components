@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "voyage-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. CDN loader replaced by import('gsap'). Removed next/font Anton and Inter_Tight (look changes, in fixed). Added className. Kept sample hero/closing sections (ambiguous). No frame, no variants.",
-  "updatedAt": "2026-11-01T15:25:17.064Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.997Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/voyage-menu/voyage-menu.jsx",
+    "metaKey": "components/navigation-menus/voyage-menu/voyage-menu.json",
+    "codeSha256": "b90d5046c51c09c73b897d925f64f8d1c19fc45bde1f8189f6321e62fa95ce49",
+    "codeFile": "voyage-menu.jsx",
+    "publishedAt": "2026-11-14T09:08:51.376Z",
+    "metaHash": "cf17426acee8f79808cad902f1bcb24d31eff02d20c0d52aaea17bdb8355cfd0"
+  }
 }

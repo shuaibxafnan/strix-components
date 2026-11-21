@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "book-block-calendar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed dark: classes per no dark/light rule; colors now props (pageColor, textColor, mutedColor, lineColor, buttonColor, buttonTextColor, captionColor). Empty placeholders removed. Gates passed.",
-  "updatedAt": "2026-10-31T20:05:40.891Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T07:41:26.133Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/book-block-calendar/book-block-calendar.jsx",
+    "metaKey": "components/ui-elements/book-block-calendar/book-block-calendar.json",
+    "codeSha256": "7706acad9e9815b12c0e3ad170ae71c4d3efcb11254577856f68d05cae228800",
+    "codeFile": "book-block-calendar.jsx",
+    "publishedAt": "2026-11-15T07:41:25.093Z",
+    "metaHash": "8260edb80556f0b6541cd3c4ead2d848fd11bb980759929140496680971ddd02"
+  }
 }

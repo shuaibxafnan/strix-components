@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "voice-pill",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. No variants block. Expands left only; mic mode needs HTTPS and permission; Cancel label hardcoded; needs @hugeicons.",
-  "updatedAt": "2026-11-01T15:22:53.652Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.614Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/voice-pill/voice-pill.jsx",
+    "metaKey": "components/ui-elements/voice-pill/voice-pill.json",
+    "codeSha256": "40c5e32878f614a6aad9249d5302dcd0bea3864c128aa21a189b0bd31607d8cf",
+    "publishedAt": "2026-11-07T18:26:10.839Z",
+    "codeFile": "voice-pill.jsx",
+    "metaHash": "3bde645bf9edcab9f4c6343ead4f3a0a97e90302e50509e986ecc3df0820a4b2"
+  }
 }

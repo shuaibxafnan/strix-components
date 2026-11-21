@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "tube-light-tab-bar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename of slug. Removed containerBgColor prop and grey demo bg (judgement call), stray {} and invalid width-[160%]. Frame kept. Added className, icons prop, interval cleanup. No variants. max-w-full on bar.",
-  "updatedAt": "2026-11-01T15:15:44.817Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:53:05.518Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/tube-light-tab-bar/tube-light-tab-bar.jsx",
+    "metaKey": "components/navigation-menus/tube-light-tab-bar/tube-light-tab-bar.json",
+    "codeSha256": "10f938ab515cd00400faafbc9bf2dada589e9ae2289e82f974a859acd7f420bd",
+    "codeFile": "tube-light-tab-bar.jsx",
+    "publishedAt": "2026-11-14T09:13:15.048Z",
+    "metaHash": "61b4c163d4ad600d13f3bbc4c93d4d5d649cee30532816baf338464ec2b669e8"
+  }
 }

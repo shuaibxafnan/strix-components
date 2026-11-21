@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "stagger-cursor-portal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Root w-full h-screen, className merged. mousemove -> pointermove. Removed empty comments, mounted gate, styled-jsx global. CDN gsap -> npm dynamic import. Selection color scoped via CSS var. Native cursor hidden on all devices. No variants.",
-  "updatedAt": "2026-11-01T13:20:04.429Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.886Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/stagger-cursor-portal/stagger-cursor-portal.jsx",
+    "metaKey": "components/cursor-effects/stagger-cursor-portal/stagger-cursor-portal.json",
+    "codeSha256": "675547e26eee8047e33917eb23d6a53496d6269dfc2bf1711eecbe6cb670666d",
+    "codeFile": "stagger-cursor-portal.jsx",
+    "publishedAt": "2026-11-14T11:55:07.649Z",
+    "metaHash": "4ad585914420a260554f87dae4b9573d9144d1112094bcf599762713eaf370eb"
+  }
 }

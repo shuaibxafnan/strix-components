@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "bento-story-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed OpenPropBento->BentoStoryGrid. Removed comments. Added bgColor, textColor, cardColor, className props and per-card href. Observer scoped to root ref. animate-fade-in and bare cubic-bezier class undefined in Tailwind, kept.",
-  "updatedAt": "2026-11-01T10:17:32.867Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:09:01.211Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bento-story-grid/bento-story-grid.jsx",
+    "metaKey": "components/cards-galleries/bento-story-grid/bento-story-grid.json",
+    "codeSha256": "7306f6862d2bde5e68291b7afe597678794a234b1b8a699775ebddebad6a441b",
+    "publishedAt": "2026-11-08T14:37:22.462Z",
+    "codeFile": "bento-story-grid.jsx",
+    "metaHash": "72fe220a74f5169b6c1d480c050b423a614adda54448bd2233f1ae7746f612b2"
+  }
 }

@@ -4,12 +4,21 @@
   "sourceHash": "ca14c515d651d56cf08888ed8c4848a8e446897d973d1547dfd89e83b1e01bd8",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "mouse-flair-trail",
+  "slug": "mouse-trail-flair",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. gsap via dynamic import in gsap.context; trialWarn and console.error removed; mousemove -> pointermove for touch; className merged on root frame. No variants.",
-  "updatedAt": "2026-11-01T09:57:52.733Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T16:32:31.086Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/mouse-trail-flair/mouse-trail-flair.jsx",
+    "metaKey": "components/cursor-effects/mouse-trail-flair/mouse-trail-flair.json",
+    "codeSha256": "72f99ad0b9646439ba32dd35ca3e0f6e1a80f5be4cb782a33228a0c1afddc941",
+    "codeFile": "mouse-trail-flair.jsx",
+    "publishedAt": "2026-11-11T16:31:27.843Z",
+    "metaHash": "81fbb8b7f557feda78affa68c3bb0653414b5b8f70bc83b580dbb2d2103d5a8c"
+  }
 }

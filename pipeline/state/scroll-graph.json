@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "scroll-graph",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Gates passed, warning: style tag without template literal. CDN replaced with npm gsap dynamic imports. Added className, cancelled flag. svg w-screen to w-full. Hardcoded start dot in needsCodeEdit. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:26:52.665Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-11T14:52:08.990Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/scroll-graph/scroll-graph.jsx",
+    "metaKey": "components/scroll-section-layouts/scroll-graph/scroll-graph.json",
+    "codeSha256": "215ab59fce3b1e209e50230c5aa1969bef83bf4a4a75cecb883c34ac832a5dab",
+    "codeFile": "scroll-graph.jsx",
+    "publishedAt": "2026-11-11T14:52:07.907Z",
+    "metaHash": "05e2f613f9ec3b15d29026faa0d93a4f8096afd34981e1dde3f46310eee54cd0"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "black-hole-vortex",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN easing-utils import -> import('easing-utils'); removed easingUtilsCdnUrl prop and catch fallback; className prop. Gates passed.",
-  "updatedAt": "2026-10-31T20:02:54.479Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:06:59.928Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/black-hole-vortex/black-hole-vortex.jsx",
+    "metaKey": "components/backgrounds-3d/black-hole-vortex/black-hole-vortex.json",
+    "codeSha256": "ec7e22889620c634d1f0e4b3e3f4fd890eb9795c4e28e7de82d797fa71f857d2",
+    "publishedAt": "2026-11-08T15:29:03.630Z",
+    "codeFile": "black-hole-vortex.jsx",
+    "metaHash": "2b061a78453b58d4de398706d48bfce398a0383ea0251948227f8a8d90782a05"
+  }
 }

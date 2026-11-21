@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "theme-switch-hero",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed EaseMate -> ThemeSwitchHero. Replaced brand default headline 'easemate.' with 'make'. Frame: none added (already min-h-[100dvh] centered root). Variants: none. Kept next/font Instrument_Sans, light/dark logic. responsive: already ok",
-  "updatedAt": "2026-11-01T06:35:56.517Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:00:11.289Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/theme-switch-hero/theme-switch-hero.jsx",
+    "metaKey": "components/ui-elements/theme-switch-hero/theme-switch-hero.json",
+    "codeSha256": "08c840a2b2fc0371a91b4631851da550fcedc28b99ddeca1242450c5ef095b1b",
+    "codeFile": "theme-switch-hero.jsx",
+    "publishedAt": "2026-11-15T09:18:02.045Z",
+    "metaHash": "064471be1dd4aa5c6fb7f9b548b47088fa79ec60ec24459d17dab9bfcce54f0e"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "glare-hover",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. Variants: streak, twin, sheen. No deps. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:30:33.198Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.741Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/glare-hover/glare-hover.jsx",
+    "metaKey": "components/ui-elements/glare-hover/glare-hover.json",
+    "codeSha256": "7b9ec3d42bc8072b979dc753da8e0d558985a12f83f5634e6efcaee65d6ff3c0",
+    "publishedAt": "2026-11-07T18:34:59.066Z",
+    "codeFile": "glare-hover.jsx",
+    "metaHash": "afe2b6bb788a3e6934c1cf17a69ea3eb2b4b100b23c6c45d2ab0b9c2d9223bfc"
+  }
 }

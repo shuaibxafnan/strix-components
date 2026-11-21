@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "fold-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category text-effects. Variants on foldStyle: paper, blinds, flip. Needs gsap and ScrollTrigger. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:16:05.574Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.183Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/fold-text/fold-text.jsx",
+    "metaKey": "components/text-effects/fold-text/fold-text.json",
+    "codeSha256": "3ef36c029965dad31a1206c135579e3a00459d92e26f61863740938355a353bb",
+    "publishedAt": "2026-11-07T17:56:53.949Z",
+    "codeFile": "fold-text.jsx",
+    "metaHash": "4d47438bd033962b9e88175ed69ef8a2bf36c167da69fd38de47a52a9c918e1f"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "book-shelf",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed theme toggle, localStorage theme logic, isDark/darkMode props; colors now props (light defaults) - ambiguous vs template keep-dark/light. CDN gsap -> import('gsap'); tween cleanup. Google Fonts links kept. Gates passed.",
-  "updatedAt": "2026-10-31T20:07:01.512Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T07:52:28.726Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/book-shelf/book-shelf.jsx",
+    "metaKey": "components/cards-galleries/book-shelf/book-shelf.json",
+    "codeSha256": "33d1ce6b78b108b85b052b487e5f779eddc9b44e655d228f72de0add80855d54",
+    "codeFile": "book-shelf.jsx",
+    "publishedAt": "2026-11-15T07:52:27.734Z",
+    "metaHash": "bf2e77e8fe8cccf2355497b551e0420a769c54808f2cf248953ff52475ce68df"
+  }
 }

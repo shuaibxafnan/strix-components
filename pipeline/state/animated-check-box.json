@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "animated-check-box",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added; eyebrow/clearLabel/checkAllLabel/className props; h1->h2; comments removed. Not rendered. Gates passed.",
-  "updatedAt": "2026-10-31T19:48:56.030Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:57.791Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/animated-check-box/animated-check-box.jsx",
+    "metaKey": "components/ui-elements/animated-check-box/animated-check-box.json",
+    "codeSha256": "07aee981946db2ec8ceebf6c051478f4ea7fca496482c71668b9b7702449a2f5",
+    "publishedAt": "2026-11-08T08:51:35.136Z",
+    "codeFile": "animated-check-box.jsx",
+    "metaHash": "c7c835f09c03e8c568ab1dac7b77fcba44be98fe82459aecb24fd51215401173"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "sling-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Drag-based, keyboard sends via click. Needs motion and @hugeicons. No variants.",
-  "updatedAt": "2026-11-01T12:55:00.061Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:40.935Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/sling-button/sling-button.jsx",
+    "metaKey": "components/ui-elements/sling-button/sling-button.json",
+    "codeSha256": "c29d14df7b04560a43938f6061c8b2b28ada018fc8e7e3487266c58145a51ca9",
+    "publishedAt": "2026-11-07T18:22:03.544Z",
+    "codeFile": "sling-button.jsx",
+    "metaHash": "c6344de42189a9860c2bd6e6e6fc6430b9ee97e9323faf33377824e688cf4b7e"
+  }
 }

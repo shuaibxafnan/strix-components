@@ -30,18 +30,10 @@ const DEFAULT_IMAGES = [
   "1777902609361-a8b8b7a697fb",
 ].map((id, i) => ({ src: photo(id), alt: `Frame ${i + 1} of the roll` }));
 
-const DEFAULT_PARAGRAPHS = [
-  "The camera was heavier than it needed to be and slower than I was used to, which turned out to be the point. Each frame asked for a decision before the shutter did.",
-  "I developed the film at home the same night, in a bathroom with the door taped shut, and hung the strip over the tub to dry. By morning the negatives had curled like a sleeping animal.",
-  "What follows is the roll in the order it was shot. Nothing was cropped and nothing was rescued. The frames that failed are the ones that showed me where the light actually was.",
-  "Scroll back up and the grid comes apart again, eight small windows onto one very long weekend.",
-];
-
 const DEFAULT_DETAILS = [
   { label: "Camera", value: "Pentax 67" },
-  { label: "Film", value: "Ilford HP5 Plus, pushed to 1600" },
-  { label: "Developed", value: "At home, stand development" },
-  { label: "Kept", value: "8 of 10 frames" },
+  { label: "Film", value: "Ilford HP5" },
+  { label: "Kept", value: "8 of 10" },
 ];
 
 export default function BentoFlipGallery({
@@ -52,10 +44,7 @@ export default function BentoFlipGallery({
   displayFont = "Bodoni Moda",
   bodyFont = "Newsreader",
   heading = "One roll, eight frames",
-  leadParagraph = "I shot this roll over a single weekend in late autumn, mostly at dusk, when the light was too thin for anything but a wide aperture and a steady breath. Ten exposures went in. Eight came out the other side.",
-  paragraphs = DEFAULT_PARAGRAPHS,
-  pullQuote = "Most of what I keep is what I almost missed.",
-  pullQuoteCredit = "From the darkroom notebook",
+  text = "Shot over a single weekend in late autumn, mostly at dusk. Ten exposures went in, eight came out. Nothing was cropped and nothing was rescued.",
   details = DEFAULT_DETAILS,
   itemGap = 1,
   colWidth = 32.5,
@@ -195,50 +184,29 @@ export default function BentoFlipGallery({
         </div>
       </div>
 
-      <section className="mx-auto grid max-w-7xl gap-x-16 gap-y-20 px-6 py-24 md:grid-cols-12 md:px-12 md:py-40">
-        <header className="md:sticky md:top-20 md:col-span-5 md:self-start">
-          <h2 className="font-[family-name:var(--display)] text-[clamp(3rem,8.5vw,7rem)] font-medium italic leading-[0.92] tracking-[-0.02em] text-balance">
-            {heading}
-          </h2>
+      <section className="mx-auto flex max-w-3xl flex-col items-center px-6 py-32 text-center md:py-48">
+        <h2 className="font-[family-name:var(--display)] text-[clamp(2.75rem,7vw,5.5rem)] font-medium italic leading-[0.95] tracking-[-0.02em] text-balance">
+          {heading}
+        </h2>
 
-          {details.length > 0 && (
-            <dl className="mt-14 grid max-w-sm grid-cols-[auto_1fr] gap-x-8 gap-y-3 border-t border-[var(--paper)]/20 pt-6 text-[0.95rem] leading-snug">
-              {details.map((d) => (
-                <div key={d.label} className="contents">
-                  <dt className="text-[var(--paper)]/50">{d.label}</dt>
-                  <dd>{d.value}</dd>
-                </div>
-              ))}
-            </dl>
-          )}
-        </header>
-
-        <div className="md:col-span-7">
-          <p className="text-[clamp(1.5rem,2.5vw,2.15rem)] font-light leading-[1.28] first-letter:float-left first-letter:mr-3 first-letter:mt-1 first-letter:font-[family-name:var(--display)] first-letter:text-[4.4em] first-letter:font-medium first-letter:italic first-letter:leading-[0.78] first-letter:text-[var(--safe)]">
-            {leadParagraph}
+        {text && (
+          <p className="mt-20 max-w-xl text-[clamp(1.125rem,1.6vw,1.375rem)] font-light leading-[1.6] opacity-70 text-pretty">
+            {text}
           </p>
+        )}
 
-          {pullQuote && (
-            <figure className="my-16 border-l-2 border-[var(--safe)] pl-6 md:pl-8">
-              <blockquote className="font-[family-name:var(--display)] text-[clamp(1.75rem,3.2vw,2.75rem)] italic leading-[1.1]">
-                {pullQuote}
-              </blockquote>
-              {pullQuoteCredit && (
-                <figcaption className="mt-4 text-sm text-[var(--paper)]/50">
-                  {pullQuoteCredit}
-                </figcaption>
-              )}
-            </figure>
-          )}
-
-          <div className="columns-1 gap-12 text-[1.075rem] leading-[1.7] text-[var(--paper)]/80 md:columns-2">
-            {paragraphs.map((p, i) => (
-              <p key={i} className="mb-6 break-inside-avoid-column hyphens-auto">
-                {p}
-              </p>
+        {details.length > 0 && (
+          <dl className="mt-16 flex flex-wrap justify-center gap-x-12 gap-y-6">
+            {details.map((d) => (
+              <div key={d.label} className="flex flex-col items-center gap-1">
+                <dt className="text-xs uppercase tracking-[0.2em] opacity-50">
+                  {d.label}
+                </dt>
+                <dd className="text-base">{d.value}</dd>
+              </div>
             ))}
-          </div>
-        </div>
+          </dl>
+        )}
       </section>
     </div>
   );

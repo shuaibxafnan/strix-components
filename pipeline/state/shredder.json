@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "shredder",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Strip physics and autoAnimate timings hardcoded. Logic not read in detail.",
-  "updatedAt": "2026-11-01T12:30:09.970Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.926Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/shredder/shredder.jsx",
+    "metaKey": "components/ui-elements/shredder/shredder.json",
+    "codeSha256": "ee6435a0801afe4ed6da9563af77b2bb02748a1901a8e1591e20901fbb6c2f29",
+    "publishedAt": "2026-11-07T18:20:40.440Z",
+    "codeFile": "shredder.jsx",
+    "metaHash": "f56735430cb18cc84cf92372f9176ac560e6cb127528cd8ebcc2af04a91199ee"
+  }
 }

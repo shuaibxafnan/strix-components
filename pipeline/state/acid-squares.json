@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "acid-squares",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category backgrounds-3d. Needs WebGL2; fills parent. className/rest not listed as props. Gates passed.",
-  "updatedAt": "2026-10-31T19:44:31.228Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:24.192Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/acid-squares/acid-squares.jsx",
+    "metaKey": "components/backgrounds-3d/acid-squares/acid-squares.json",
+    "codeSha256": "c238dc325a71d642c9762fc1fc1d1d17a51a9431b5966afc3bc6686a9b12c8b4",
+    "publishedAt": "2026-11-07T17:22:21.382Z",
+    "codeFile": "acid-squares.jsx",
+    "metaHash": "2e13324f6bb07fb84a355130907c2969da5ac16c00b2d3e5fc2678e85116c645"
+  }
 }

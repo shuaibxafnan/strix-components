@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "glide-select",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. No variants. Deps @hugeicons/react, @hugeicons/core-free-icons. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:32:54.342Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.841Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/glide-select/glide-select.jsx",
+    "metaKey": "components/ui-elements/glide-select/glide-select.json",
+    "codeSha256": "0cbdf294cf05a7ddcffd147cdba0001910d6ff1a237e1a2056f18a8b6f5d24e7",
+    "publishedAt": "2026-11-07T18:34:44.563Z",
+    "codeFile": "glide-select.jsx",
+    "metaHash": "4dd040d431f1f8276f4a0c0895dd3468b53b53050c0ade9cabb976da4e04e375"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "deep-space-milky-way",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed unused containerRef, isClient state/effect. Added className, shootingStarColors prop. Absolute inset-0 background; window-sized canvases in fixed. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:12:08.209Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:06:59.904Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/deep-space-milky-way/deep-space-milky-way.jsx",
+    "metaKey": "components/backgrounds-3d/deep-space-milky-way/deep-space-milky-way.json",
+    "codeSha256": "740a0c5acab9d6bc34c4c21656d047940d42fd1193476c61786da19cdf1af896",
+    "codeFile": "deep-space-milky-way.jsx",
+    "publishedAt": "2026-11-13T18:54:31.024Z",
+    "metaHash": "d0e9bf182f468d28be9019754ed603748c55651b83d7783681a1cb8d07f4c58c"
+  }
 }

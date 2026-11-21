@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const DEFAULT_IMAGES = [
   {
@@ -29,8 +29,6 @@ const DEFAULT_IMAGES = [
     offsetY: -15,
   },
 ];
-
-const DOT_STEP_MS = 20;
 
 export default function MomentumDistortionSlider({
   bgColor = "#000000",
@@ -66,7 +64,6 @@ export default function MomentumDistortionSlider({
   accentColor = "#ffe600",
   particleCount = 80,
   preloaderBg = "#000000",
-  preloaderRings = 5,
   preloaderDuration = 5000,
   preloaderLabel = "Initializing",
   hintText = "Drag to explore",
@@ -76,46 +73,11 @@ export default function MomentumDistortionSlider({
 }) {
   const canvasRef = useRef(null);
   const titleRefs = useRef([]);
-  const [mounted, setMounted] = useState(false);
   const [ready, setReady] = useState(false);
   const [showPreloader, setShowPreloader] = useState(true);
-  const [dotStage, setDotStage] = useState("idle");
-  const [barFull, setBarFull] = useState(false);
   const [particles, setParticles] = useState([]);
 
-  const dots = useMemo(() => {
-    const list = [];
-    for (let r = 0; r < preloaderRings; r++) {
-      const radius = 15 + r * 20;
-      const total = 6 + r * 6;
-      const yellow = Math.max(0, 1 - r / Math.max(1, preloaderRings - 1));
-      const g = Math.floor(230 + 25 * (1 - yellow));
-      const b = Math.floor(255 * (1 - yellow));
-      const size = 3 + r * 0.8;
-      for (let i = 0; i < total; i++) {
-        const angle = (i / total) * Math.PI * 2;
-        list.push({
-          ring: r,
-          index: i,
-          size,
-          x: Math.cos(angle) * radius,
-          y: Math.sin(angle) * radius,
-          color: `rgb(255,${g},${b})`,
-        });
-      }
-    }
-    const reversed = [...list].sort((a, b) =>
-      a.ring !== b.ring ? b.ring - a.ring : a.index - b.index,
-    );
-    return list.map((dot, order) => ({
-      ...dot,
-      inDelay: order * DOT_STEP_MS,
-      outDelay: 200 + reversed.indexOf(dot) * DOT_STEP_MS,
-    }));
-  }, [preloaderRings]);
-
   useEffect(() => {
-    setMounted(true);
     setParticles(
       Array.from({ length: particleCount }, () => ({
         size: Math.random() * 5 + 2,
@@ -127,18 +89,12 @@ export default function MomentumDistortionSlider({
   }, [particleCount]);
 
   useEffect(() => {
-    const n = dots.length;
-    const tOut = 750 + n * DOT_STEP_MS + 750;
-    const tReady = tOut + 200 + n * DOT_STEP_MS + 250;
     const timers = [
-      setTimeout(() => setBarFull(true), 50),
-      setTimeout(() => setDotStage("in"), 750),
-      setTimeout(() => setDotStage("out"), tOut),
-      setTimeout(() => setReady(true), tReady),
-      setTimeout(() => setShowPreloader(false), tReady + 800),
+      setTimeout(() => setReady(true), preloaderDuration),
+      setTimeout(() => setShowPreloader(false), preloaderDuration + 800),
     ];
     return () => timers.forEach(clearTimeout);
-  }, [dots.length]);
+  }, [preloaderDuration]);
 
   useEffect(() => {
     let disposed = false;
@@ -607,58 +563,20 @@ export default function MomentumDistortionSlider({
     >
       {showPreloader ? (
         <div
-          className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center transition-opacity duration-[800ms] ease-[cubic-bezier(0.65,0,0.35,1)] ${ready ? "opacity-0 pointer-events-none" : "opacity-100"
+          className={`fixed inset-0 z-[9999] flex flex-col items-center justify-center gap-6 transition-opacity duration-[800ms] ease-[cubic-bezier(0.65,0,0.35,1)] ${ready ? "opacity-0 pointer-events-none" : "opacity-100"
             }`}
           style={{ backgroundColor: preloaderBg }}
         >
-          <div className="relative mb-8 w-[200px] h-[200px]">
-            <div
-              className={`absolute w-2 h-2 rounded-full left-[calc(50%-4px)] top-[calc(50%-4px)] transition-all duration-[400ms] ${dotStage === "out"
-                  ? "opacity-0 scale-0 ease-in"
-                  : "animate-pulse"
-                }`}
-              style={{ backgroundColor: accentColor }}
-            />
-            {(mounted ? dots : []).map((dot, i) => (
-              <div
-                key={i}
-                className={`absolute rounded-full transition-[opacity,transform] duration-[400ms] ${dotStage === "in"
-                    ? "opacity-100 scale-100 ease-out"
-                    : "opacity-0 scale-0 ease-in"
-                  }`}
-                style={{
-                  width: dot.size,
-                  height: dot.size,
-                  left: `calc(50% + ${dot.x}px - ${dot.size / 2}px)`,
-                  top: `calc(50% + ${dot.y}px - ${dot.size / 2}px)`,
-                  backgroundColor: dot.color,
-                  transitionDelay: `${dotStage === "in"
-                      ? dot.inDelay
-                      : dotStage === "out"
-                        ? dot.outDelay
-                        : 0
-                    }ms`,
-                }}
-              />
-            ))}
-          </div>
-
-          <div className="relative mt-8 overflow-hidden">
-            <div
-              className="absolute top-0 left-0 h-full transition-[width] ease-linear"
-              style={{
-                width: barFull ? "100%" : "0%",
-                transitionDuration: `${preloaderDuration}ms`,
-                backgroundColor: accentColor,
-              }}
-            />
-            <p
-              className="relative z-[2] text-white text-[12px] tracking-[3px] uppercase mix-blend-difference"
-              style={{ fontFamily: monoFont }}
-            >
-              {preloaderLabel}
-            </p>
-          </div>
+          <div
+            className="h-12 w-12 animate-spin rounded-full border-2 border-white/15"
+            style={{ borderTopColor: accentColor }}
+          />
+          <p
+            className="text-[12px] uppercase tracking-[3px] text-white/70"
+            style={{ fontFamily: monoFont }}
+          >
+            {preloaderLabel}
+          </p>
         </div>
       ) : null}
 

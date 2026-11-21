@@ -3,33 +3,111 @@
   "name": "Horizontal Blinds Transition",
   "category": "scroll-section-layouts",
   "isReactBits": false,
-  "description": "Pinned full-screen scroll sequence where each image is revealed through rows of horizontal blinds that open in sequence, with animated captions and a segmented progress bar.",
+  "description": "Full-screen intro, then a pinned scroll sequence where each image is revealed through rows of horizontal blinds that open in sequence, with animated captions and a segmented progress bar, then a closing outro.",
   "contents": [
+    "Intro section with title and animated scroll hint",
     "Full-screen image slides with index counter, kicker pill, title and description",
-    "Segmented progress bar at the bottom"
+    "Segmented progress bar at the bottom",
+    "Outro section with label and closing text"
   ],
   "behavior": [
     "Section is pinned with a sticky stage and its height is 100vh per slide",
     "SVG mask strips open in a staggered sequence driven by scroll scrub",
     "Captions wipe in with clip-path and out upward between slides",
     "Blinds rebuild on window resize",
-    "Smooth scrolling through Lenis"
+    "Smooth scrolling through Lenis",
+    "Intro hint chevron bounces continuously"
   ],
   "props": [
-    { "name": "bgColor", "type": "string", "default": "#000000" },
-    { "name": "textColor", "type": "string", "default": "#ffffff" },
-    { "name": "slides", "type": "{image,kicker,title,description}[]", "default": "3 sample slides" },
-    { "name": "blindCount", "type": "number", "default": 30 },
-    { "name": "scrubAmount", "type": "number", "default": 2.5 },
-    { "name": "lerp", "type": "number", "default": 0.15 },
-    { "name": "showProgressBar", "type": "boolean", "default": true },
-    { "name": "titleFontFamily", "type": "string", "default": "'Playfair Display', serif" },
-    { "name": "bodyFontFamily", "type": "string", "default": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" },
-    { "name": "labelFontFamily", "type": "string", "default": "'Space Mono', monospace" },
-    { "name": "className", "type": "string", "default": "" }
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#000000"
+    },
+    {
+      "name": "textColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "slides",
+      "type": "{image,kicker,title,description}[]",
+      "default": "3 sample slides"
+    },
+    {
+      "name": "blindCount",
+      "type": "number",
+      "default": 30
+    },
+    {
+      "name": "scrubAmount",
+      "type": "number",
+      "default": 2.5
+    },
+    {
+      "name": "lerp",
+      "type": "number",
+      "default": 0.15
+    },
+    {
+      "name": "showIntro",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "introTitle",
+      "type": "string",
+      "default": "Qorvex"
+    },
+    {
+      "name": "introHint",
+      "type": "string",
+      "default": "Scroll down"
+    },
+    {
+      "name": "showOutro",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "outroText",
+      "type": "string",
+      "default": "End of transition"
+    },
+    {
+      "name": "showProgressBar",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "titleFontFamily",
+      "type": "string",
+      "default": "'Playfair Display', serif"
+    },
+    {
+      "name": "bodyFontFamily",
+      "type": "string",
+      "default": "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif"
+    },
+    {
+      "name": "labelFontFamily",
+      "type": "string",
+      "default": "'Space Mono', monospace"
+    },
+    {
+      "name": "outroLabel",
+      "type": "string",
+      "default": "FIN"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
     "Number of slides, images, kickers, titles and descriptions",
+    "Intro and outro: visibility, title, hint, label, closing text",
     "Background and text colors, fonts",
     "Number of blinds, scroll smoothing and scrub amount",
     "Progress bar visibility"
@@ -46,16 +124,36 @@
     {
       "change": "Change caption animation",
       "where": "textIn and textOut functions"
+    },
+    {
+      "change": "Change the intro hint chevron animation",
+      "where": "style block keyframes at the end of the component"
     }
   ],
   "fixed": [
     "Takes over page scrolling with Lenis, so it should be the only smooth scroll on the page",
     "Registers a GSAP ScrollTrigger and ticker callback, removed on unmount",
     "Loads Playfair Display and Space Mono from Google Fonts through a link added to document head",
-    "Stage height is 100vh per slide to give the pin scroll room"
+    "Pinned stage height is 100vh per slide to give the pin scroll room, intro and outro are 100dvh each"
   ],
-  "mood": ["cinematic", "editorial", "elegant"],
-  "industries": ["photography", "film", "fashion", "travel", "art"],
-  "sections": ["hero", "portfolio"],
-  "dependencies": ["gsap", "lenis"]
+  "mood": [
+    "cinematic",
+    "editorial",
+    "elegant"
+  ],
+  "industries": [
+    "photography",
+    "film",
+    "fashion",
+    "travel",
+    "art"
+  ],
+  "sections": [
+    "hero",
+    "portfolio"
+  ],
+  "dependencies": [
+    "gsap",
+    "lenis"
+  ]
 }

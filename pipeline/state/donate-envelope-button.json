@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "donate-envelope-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Component renamed DonateEnvelopeButton. Frame added: root w-full h-screen flex center, className merged. Added className, max-w-full guard. Removed empty comment placeholders and unused arg. style jsx global keyframes kept; --input-line undefined in original. No variants.",
-  "updatedAt": "2026-11-01T06:19:48.531Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.271Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/donate-envelope-button/donate-envelope-button.jsx",
+    "metaKey": "components/ui-elements/donate-envelope-button/donate-envelope-button.json",
+    "codeSha256": "1442274116904cc0211d3cba8382464cb06149385e84f3be8737ca2eb1686339",
+    "codeFile": "donate-envelope-button.jsx",
+    "publishedAt": "2026-11-10T17:37:50.579Z",
+    "metaHash": "320a2ab92a201aec82505ffc8d0eb2b56739de6743277ad4881df9a768d8bb12"
+  }
 }

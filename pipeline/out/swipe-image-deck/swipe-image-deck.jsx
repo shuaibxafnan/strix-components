@@ -4,6 +4,24 @@ import { useEffect, useRef, useState } from "react";
 
 const NO_IMAGES = [];
 
+const UNSPLASH_IDS = [
+  "1506744038136-46273834b3fb",
+  "1469474968028-56623f02e42e",
+  "1441974231531-c6227db76b6e",
+  "1470071459604-3b5ec3a7fe05",
+  "1501785888041-af3ef285b470",
+  "1472214103451-9374bd1c798e",
+  "1507525428034-b723cf961d3e",
+  "1518837695005-2083093ee35b",
+  "1465146344425-f00d5f5c8f07",
+  "1426604966848-d7adac402bff",
+];
+
+const DEFAULT_IMAGES = UNSPLASH_IDS.map(
+  (id) =>
+    `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=640&h=640&q=80`,
+);
+
 export default function SwipeImageDeck({
   boardBg = "bg-[#f5f7fa]",
   cardWidth = "320px",
@@ -19,17 +37,9 @@ export default function SwipeImageDeck({
   const boardRef = useRef(null);
   const hammerInstanceRef = useRef(null);
   const [mounted, setMounted] = useState(false);
-
-  const [imagePool, setImagePool] = useState(() => {
-    if (initialImages.length > 0) return initialImages;
-    return Array.from(
-      { length: 10 },
-      () =>
-        `https://picsum.photos/320/320/?random=${Math.round(Math.random() * 1000000)}`,
-    );
-  });
-
   const [currentIndex, setCurrentIndex] = useState(0);
+
+  const images = initialImages.length > 0 ? initialImages : DEFAULT_IMAGES;
 
   useEffect(() => {
     setMounted(true);
@@ -157,15 +167,6 @@ export default function SwipeImageDeck({
 
                 setTimeout(() => {
                   setCurrentIndex((prev) => prev + 1);
-                  setImagePool((prevPool) => {
-                    if (initialImages.length === 0) {
-                      return [
-                        ...prevPool,
-                        `https://picsum.photos/320/320/?random=${Math.round(Math.random() * 1000000)}`,
-                      ];
-                    }
-                    return prevPool;
-                  });
                 }, transitionDuration);
               } else {
                 topCard.style.transform =
@@ -193,7 +194,7 @@ export default function SwipeImageDeck({
   }, [
     mounted,
     currentIndex,
-    initialImages,
+    images,
     swipeThreshold,
     transitionDuration,
     onSwipeRight,
@@ -205,16 +206,21 @@ export default function SwipeImageDeck({
     return <div className={`w-full h-screen ${boardBg} ${className}`} />;
   }
 
-  const activeCards = imagePool.slice(currentIndex, currentIndex + 2).reverse();
+  const activeCards = [0, 1]
+    .map((offset) => ({
+      key: currentIndex + offset,
+      url: images[(currentIndex + offset) % images.length],
+    }))
+    .reverse();
 
   return (
     <div
       ref={boardRef}
       className={`w-full h-screen relative overflow-hidden select-none touch-none ${boardBg} ${className}`}
     >
-      {activeCards.map((url, idx) => (
+      {activeCards.map(({ key, url }) => (
         <div
-          key={url}
+          key={key}
           className="card-item absolute top-1/2 left-1/2 bg-white rounded-lg shadow-[0px_4px_4px_0px_rgba(0,0,0,0.1)] bg-cover bg-center origin-center"
           style={{
             width: cardWidth,

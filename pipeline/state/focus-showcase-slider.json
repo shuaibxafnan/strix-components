@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "focus-showcase-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop and unmount cleanup for transition-lock timeout. Category sliders-carousels. No frame change, no variants.",
-  "updatedAt": "2026-11-01T07:15:29.225Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.226Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/focus-showcase-slider/focus-showcase-slider.jsx",
+    "metaKey": "components/sliders-carousels/focus-showcase-slider/focus-showcase-slider.json",
+    "codeSha256": "8b18e8375ab93c7fd6494131fea37fee5535959c223e617f514f08e8d76d0d54",
+    "codeFile": "focus-showcase-slider.jsx",
+    "publishedAt": "2026-11-11T17:15:23.503Z",
+    "metaHash": "bfceb90ac895b2d9146b279f2b6a248aea74eb48a2d7724c3bc474adf4839ca5"
+  }
 }

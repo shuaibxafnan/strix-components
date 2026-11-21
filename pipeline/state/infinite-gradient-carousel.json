@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "infinite-gradient-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. GSAP CDN loader and gsapVersion prop replaced by import(gsap), added to dependencies. Unmount now kills timeline and tween, removes preload links and stage classes. className added, w-screen -> w-full. Removed header pointer-down guard. Wheel preventDefault captures scroll; image color extraction needs CORS, both in fixed.",
-  "updatedAt": "2026-11-01T08:46:55.978Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.905Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/infinite-gradient-carousel/infinite-gradient-carousel.jsx",
+    "metaKey": "components/sliders-carousels/infinite-gradient-carousel/infinite-gradient-carousel.json",
+    "codeSha256": "70bfbc2d128f31534ea38033884a8afe96f9dea4867ea1d6a8b8bd4f34e40825",
+    "codeFile": "infinite-gradient-carousel.jsx",
+    "publishedAt": "2026-11-14T10:18:14.392Z",
+    "metaHash": "bef60e50b03d0554c72464c24b9a426f3c7f8cbf156df9389b4700daebbe0983"
+  }
 }

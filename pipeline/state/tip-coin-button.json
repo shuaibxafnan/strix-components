@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "tip-coin-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. bgColor prop and demo background removed; head style injection moved into root style tag; frame h-screen; className merged. Gates passed; warning setTimeout without clearTimeout, timers cleared on unmount.",
-  "updatedAt": "2026-11-01T14:22:40.717Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T09:23:54.895Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/tip-coin-button/tip-coin-button.jsx",
+    "metaKey": "components/ui-elements/tip-coin-button/tip-coin-button.json",
+    "codeSha256": "d66db460c8cd709a784db3d034af1339c7ecaa930a34ddcf20aee3d1f2c221a7",
+    "codeFile": "tip-coin-button.jsx",
+    "publishedAt": "2026-11-10T17:43:52.141Z",
+    "metaHash": "4a8c5f805d6d7b7f6414a93bbba638faea27420f925b508251dc4d0333c0c07c"
+  }
 }

@@ -7,31 +7,19 @@
   "contents": [
     "Full-viewport WebGL canvas with image planes stacked in depth",
     "Animated gradient background with blobs and grain",
-    "Glowing ribbon trail",
-    "Overlay with index, tone name, color chip and CMYK/RGB/HEX/PMS specs"
+    "Glowing ribbon trail"
   ],
   "behavior": [
     "Wheel and touch scroll fly the camera through the planes with smoothing",
     "Planes cross-fade and background colors blend based on camera depth",
     "Pointer parallax, tilt and scale pulse driven by scroll velocity",
-    "Trail grows with scroll progress",
-    "Overlay labels update to the active plane"
+    "Trail grows with scroll progress"
   ],
   "props": [
     {
       "name": "planes",
       "type": "array of { textureSrc, position:{x,y}, fallbackColor, accentColor, backgroundColor, blob1Color, blob2Color, label:{word,pms,color} }",
       "default": "DEFAULT_PLANES (8 planes)"
-    },
-    {
-      "name": "showLabels",
-      "type": "boolean",
-      "default": true
-    },
-    {
-      "name": "labelColor",
-      "type": "string",
-      "default": "rgba(244,244,244,0.92)"
     },
     {
       "name": "fontFamily",

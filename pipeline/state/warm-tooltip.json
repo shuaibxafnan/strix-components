@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "warm-tooltip",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. Dep motion. No variants. Nowrap tooltip can overflow narrow screens; touch via long press; travel/lean only on WarmTooltipGroup.",
-  "updatedAt": "2026-11-01T15:27:30.897Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.962Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/warm-tooltip/warm-tooltip.jsx",
+    "metaKey": "components/ui-elements/warm-tooltip/warm-tooltip.json",
+    "codeSha256": "d2f45af0c607a22648d7b3aeb2f508ef6cc5eae3f026d9311091088f955d58ba",
+    "publishedAt": "2026-11-07T18:25:49.214Z",
+    "codeFile": "warm-tooltip.jsx",
+    "metaHash": "6d227db36ba906c9cf0087314aba3a7c49b7e6e7baf863802f5c911bab488f4b"
+  }
 }

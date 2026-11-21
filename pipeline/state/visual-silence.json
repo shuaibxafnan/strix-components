@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "expanding-photo-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed visual-silence -> expanding-photo-grid. GSAP/CustomEase via dynamic import (deps gsap, next). Added className. Kept next/font/google Inter_Tight; possible conflict with no-font-imports rule, reviewer to check. No frame change, no variants. Gate warning rAF without cancel, single call.",
-  "updatedAt": "2026-11-01T15:22:15.767Z",
-  "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed"
+  "updatedAt": "2026-11-15T12:05:16.371Z",
+  "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/expanding-photo-grid/expanding-photo-grid.jsx",
+    "metaKey": "components/cards-galleries/expanding-photo-grid/expanding-photo-grid.json",
+    "codeSha256": "d4c6f5c08e634e4effcb37769b566c8c3e5ef5758fdb07db673b66b391307377",
+    "codeFile": "expanding-photo-grid.jsx",
+    "publishedAt": "2026-11-12T16:31:15.192Z",
+    "metaHash": "9cb62876f90574b0fd39e8983d02e5459495b6c7fad3b7629c84dd1cf3ed2086"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "destination-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed navbar, logo, nav links, mobile menu (ambiguous, demo page), Barlow font class, min-h-screen. Added label, textColor, mutedColor, backgroundColor, per-slide href, className. Arrow hover invert to opacity. Keydown listener kept. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:12:57.241Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:18.825Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/destination-slider/destination-slider.jsx",
+    "metaKey": "components/sliders-carousels/destination-slider/destination-slider.json",
+    "codeSha256": "f792e977fde9f21c5c3fc0a896a9a5e8003f14a68d66cf6bb462251f2256406c",
+    "codeFile": "destination-slider.jsx",
+    "publishedAt": "2026-11-11T17:21:31.547Z",
+    "metaHash": "448995953a98d7d00ccdb3e172e877ce7fe88c8b63d7c9d09819bebd7176f0ee"
+  }
 }

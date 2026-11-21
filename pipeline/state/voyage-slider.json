@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "voyage-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed empty {} remnants. imagesloaded via import() (dep). Added backgroundColor, textColor, loadingLabel, prevLabel, nextLabel, className. Cleanup for cancel, timeout, RAF. slideWidth default now clamp(120px,25vw,300px). No frame change, no variants.",
-  "updatedAt": "2026-11-01T15:26:20.848Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:20.410Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/voyage-slider/voyage-slider.jsx",
+    "metaKey": "components/sliders-carousels/voyage-slider/voyage-slider.json",
+    "codeSha256": "3ae676941a8c776b3c84fbf5537e7d35ff00bdfb626679dd93cd21352f2519a8",
+    "codeFile": "voyage-slider.jsx",
+    "publishedAt": "2026-11-15T08:20:23.383Z",
+    "metaHash": "9e45f5d5c133c4ffc539057558b3f8fda28057080571eb697ccd672699670926"
+  }
 }

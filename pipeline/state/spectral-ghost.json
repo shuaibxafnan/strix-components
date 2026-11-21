@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "spectral-ghost",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Esm.sh imports replaced with dynamic three npm imports. Props added: backgroundColor, textColor. Added touchmove listener and timer cleanup. Kept font import, preloader delay, 20 fireflies.",
-  "updatedAt": "2026-11-01T13:07:05.760Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:42.189Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/spectral-ghost/spectral-ghost.jsx",
+    "metaKey": "components/backgrounds-3d/spectral-ghost/spectral-ghost.json",
+    "codeSha256": "d3ff7247c905226b70a2c104e7922f34b89fff8a044467db562f7ef32f1f6e72",
+    "codeFile": "spectral-ghost.jsx",
+    "publishedAt": "2026-11-14T11:59:19.497Z",
+    "metaHash": "0410385e9555cc54987b65b30040f264b3f3f21acd430c087db62108f6c841ca"
+  }
 }

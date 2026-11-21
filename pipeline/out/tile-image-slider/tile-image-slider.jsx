@@ -115,24 +115,6 @@ export default function TileImageSlider({
     }
   }, [total]);
 
-  const fitImages = useCallback(() => {
-    if (!rootRef.current) return;
-    const W = rootRef.current.clientWidth;
-    const H = rootRef.current.clientHeight;
-    const ratio = W / H;
-    const imgRatio = 3000 / 2000;
-    [imgFirstRef.current, imgLastRef.current].forEach((img) => {
-      if (!img) return;
-      if (ratio < imgRatio) {
-        img.style.width = "auto";
-        img.style.height = "100%";
-      } else {
-        img.style.width = "100%";
-        img.style.height = "auto";
-      }
-    });
-  }, []);
-
   const resetProgress = useCallback(() => {
     const el = progressRef.current;
     if (!el) return;
@@ -171,27 +153,10 @@ export default function TileImageSlider({
         pillThumbLastRef.current.src = tiles[ni1].thumb;
 
         updateCounter();
-        fitImages();
         resetProgress();
 
-        gsap.set(imgFirstRef.current, {
-          position: "absolute",
-          top: "50%",
-          left: "50%",
-          x: "-50%",
-          y: "-50%",
-          opacity: 1,
-          scale: 1,
-        });
-        gsap.set(imgLastRef.current, {
-          position: "absolute",
-          top: "50%",
-          left: "50%",
-          x: "-50%",
-          y: "-50%",
-          opacity: 0.001,
-          scale: 1.08,
-        });
+        gsap.set(imgFirstRef.current, { opacity: 1, scale: 1 });
+        gsap.set(imgLastRef.current, { opacity: 0.001, scale: 1.08 });
         gsap.set(pillThumbFirstRef.current, {
           position: "absolute",
           top: "50%",
@@ -219,13 +184,10 @@ export default function TileImageSlider({
         gsap.set(pillTitleFirstRef.current, { opacity: 1 });
         gsap.set(pillTitleLastRef.current, { opacity: 0 });
       })
-      .catch(() => {});
+      .catch(() => { });
 
-    const onResize = () => fitImages();
-    window.addEventListener("resize", onResize);
     return () => {
       cancelled = true;
-      window.removeEventListener("resize", onResize);
       const gsap = gsapRef.current;
       if (gsap) {
         timelinesRef.current.forEach((tl) => tl.kill());
@@ -245,7 +207,7 @@ export default function TileImageSlider({
       }
       busyRef.current = false;
     };
-  }, [tiles, getNext, fitImages, updateCounter, resetProgress]);
+  }, [tiles, getNext, updateCounter, resetProgress]);
 
   const handleNext = useCallback(() => {
     const gsap = gsapRef.current;
@@ -346,8 +308,8 @@ export default function TileImageSlider({
     >
       <style>{STYLES}</style>
 
-      <img ref={imgFirstRef} alt="" className="absolute" />
-      <img ref={imgLastRef} alt="" className="absolute" />
+      <img ref={imgFirstRef} alt="" className="absolute inset-0 h-full w-full object-cover" />
+      <img ref={imgLastRef} alt="" className="absolute inset-0 h-full w-full object-cover" />
 
       <div
         className="absolute inset-0 pointer-events-none"

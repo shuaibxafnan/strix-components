@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "theme-picker",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added; added themes, className props. First-click off-by-one kept from source. Agent gates not run (missing ajv, @babel/parser).",
-  "updatedAt": "2026-10-31T19:15:55.576Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:57.743Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/theme-picker/theme-picker.jsx",
+    "metaKey": "components/ui-elements/theme-picker/theme-picker.json",
+    "codeSha256": "6c7e2a1e00b04dbee641d31685b08d0bf06c4e4d5d7dc09483e27c65cf8f3c92",
+    "codeFile": "theme-picker.jsx",
+    "publishedAt": "2026-11-15T09:22:01.972Z",
+    "metaHash": "76d0f785e137d0036f22b0379a070c97f0d3d0f5f0f724fb1442933b19ebdf5b"
+  }
 }

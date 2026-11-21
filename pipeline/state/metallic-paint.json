@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "metallic-paint",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. backgrounds-3d. No deps, no variants. Needs WebGL2 and imageSrc or text; root h-full w-full; remote images need CORS; honors reduced motion.",
-  "updatedAt": "2026-11-01T09:45:10.150Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.120Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/metallic-paint/metallic-paint.jsx",
+    "metaKey": "components/backgrounds-3d/metallic-paint/metallic-paint.json",
+    "codeSha256": "78e595f9999b9e657c509a794a5f3b1207f1927bda43a645d2309c5cd78b302e",
+    "publishedAt": "2026-11-07T18:09:12.126Z",
+    "codeFile": "metallic-paint.jsx",
+    "metaHash": "aa8b8a4590a3310695af38f5f4cc11f2efa836134c7813b474d255eca47f697e"
+  }
 }

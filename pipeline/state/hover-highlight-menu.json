@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-highlight-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed empty comment blocks. Added className. Frame kept. Variants: none. Menu maxWidth 90%. Mounted gate kept. Cursor glow hover-only.",
-  "updatedAt": "2026-11-01T08:10:39.271Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T09:18:26.027Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/hover-highlight-menu/hover-highlight-menu.jsx",
+    "metaKey": "components/navigation-menus/hover-highlight-menu/hover-highlight-menu.json",
+    "codeSha256": "a063568109bf850d50ec0115b05dd01a28ce3bdd9927ee13fc0ee16a9a53f0f3",
+    "codeFile": "hover-highlight-menu.jsx",
+    "publishedAt": "2026-11-14T09:18:24.885Z",
+    "metaHash": "3a7ed12d088d42895d72cb19cc40504e7d8fc98b9cbab0454ce2dccc902f1fb6"
+  }
 }

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "synthwave-hero",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN loader replaced with dynamic import of gsap; default centerText changed from INDI to SYNTHWAVE; className added. Gates passed; warning: style tag without template literal, left as source.",
-  "updatedAt": "2026-11-01T14:06:40.141Z",
+  "updatedAt": "2026-11-14T11:50:50.621Z",
   "gateOutput": "WARN  style tag without template literal\ngates passed"
 }

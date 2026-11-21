@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "swing-light",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN loader replaced with dynamic import of gsap; trialWarn config removed; gsap context cleanup added; className added. Fixed element ids limit to one instance. Gates passed.",
-  "updatedAt": "2026-11-01T14:05:26.062Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.916Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/swing-light/swing-light.jsx",
+    "metaKey": "components/text-effects/swing-light/swing-light.json",
+    "codeSha256": "e5c09409c4801ba6bd8db680bdbb8543ffb8d4a955ab89fcf708afee9811b105",
+    "codeFile": "swing-light.jsx",
+    "publishedAt": "2026-11-14T11:52:26.387Z",
+    "metaHash": "c609d156800d808296013dba92bc7398b11d19dee0a9bef2bad6ac9c2f779654"
+  }
 }

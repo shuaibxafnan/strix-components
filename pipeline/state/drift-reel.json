@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drift-reel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop only; already to template. Lenis scroll takeover kept in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:30:51.639Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:19:05.806Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/drift-reel/drift-reel.jsx",
+    "metaKey": "components/cards-galleries/drift-reel/drift-reel.json",
+    "codeSha256": "0ef82c492f1c8f2b1486323350224b95fe5adef5354c306e113dfd7170ad0474",
+    "publishedAt": "2026-11-08T14:29:20.074Z",
+    "codeFile": "drift-reel.jsx",
+    "metaHash": "f31d9aa60a7565e80312de9ad7da895aff97e82b1e5feee58ac5599c1ed22acb"
+  }
 }

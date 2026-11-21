@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-fade-collapse",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline killed on unmount, className added, console.error replaced by silent catch. No variants.",
-  "updatedAt": "2026-11-01T12:44:11.152Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:54.749Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-fade-collapse/slideshow-fade-collapse.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-fade-collapse/slideshow-fade-collapse.json",
+    "codeSha256": "456447881f086dfda11520d2a66006139dc4809a1601bfe4c7034e593b148419",
+    "publishedAt": "2026-11-08T19:01:29.092Z",
+    "codeFile": "slideshow-fade-collapse.jsx",
+    "metaHash": "bfe7414f736872b9b4aace43cc5b350a93b8730480420f60df84c285f40865c1"
+  }
 }

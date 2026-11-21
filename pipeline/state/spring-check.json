@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "spring-check",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Needs motion and @hugeicons/core-free-icons. Client component. Single checkbox, no group handling. No variants.",
-  "updatedAt": "2026-11-01T13:14:34.923Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.679Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/spring-check/spring-check.jsx",
+    "metaKey": "components/ui-elements/spring-check/spring-check.json",
+    "codeSha256": "dc637b7a6399f958f574bff49f0b778de5f432dd0666e3f6a22f208980297ac8",
+    "publishedAt": "2026-11-07T18:23:46.382Z",
+    "codeFile": "spring-check.jsx",
+    "metaHash": "b7e680fc140449595389a99c0e1a7ff73c89034d39bc6bfb3793f7c5b44134f3"
+  }
 }

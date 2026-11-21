@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "text-resolver",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. backgroundColor prop added (default #111111); textColor now hex string; className added; heading clamp and responsive padding. Gates passed.",
-  "updatedAt": "2026-11-01T14:13:36.213Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.995Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/text-resolver/text-resolver.jsx",
+    "metaKey": "components/text-effects/text-resolver/text-resolver.json",
+    "codeSha256": "3ebb082dac2786e20fb96cedfbc2f31a09f2428ca3626c734e81d7283a030f19",
+    "codeFile": "text-resolver.jsx",
+    "publishedAt": "2026-11-15T09:32:52.407Z",
+    "metaHash": "95335797852e6278109af73dbc9c795ad78ccada11062e365eac395c25f1660b"
+  }
 }

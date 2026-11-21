@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "velocity-blur-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. CDN scripts replaced by dynamic imports of gsap, ScrollTrigger, lenis, imagesloaded. Keyframes as style tag. Added className. Ticker cleanup via ref. No frame, no variants. Kept Google Fonts link, page bg override, Lenis scroll, loader/vignette overlays.",
-  "updatedAt": "2026-11-01T15:18:25.146Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T18:09:12.380Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/velocity-blur-scroll-gallery/velocity-blur-scroll-gallery.jsx",
+    "metaKey": "components/cards-galleries/velocity-blur-scroll-gallery/velocity-blur-scroll-gallery.json",
+    "codeSha256": "68dbdd84d1544251c85ba002893ab903a6d540adf8dff051e1fd1ff091851d3d",
+    "codeFile": "velocity-blur-scroll-gallery.jsx",
+    "publishedAt": "2026-11-10T18:08:40.051Z",
+    "metaHash": "2278ac650c4b5e0067286f7f8c611218bc44dbc03f4a17f064651970d81b69b4"
+  }
 }

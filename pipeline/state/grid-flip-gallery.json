@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "grid-flip-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. GSAP CDN loader replaced with dynamic imports (gsap, gsap/Flip). Added className. Removed min-h-screen, console.error, trialWarn. Columns halved below 640px via matchMedia; buttons wrap. Variants: none.",
-  "updatedAt": "2026-11-01T07:53:04.053Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T14:40:32.219Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/grid-flip-gallery/grid-flip-gallery.jsx",
+    "metaKey": "components/cards-galleries/grid-flip-gallery/grid-flip-gallery.json",
+    "codeSha256": "d1beb3b718a2c293cdfadbff782370054286ac629ae6294ecde27ba093da3bab",
+    "codeFile": "grid-flip-gallery.jsx",
+    "publishedAt": "2026-11-11T14:40:31.135Z",
+    "metaHash": "4a73950feb7a306100cfccfb0a2cd279822895c191aef4b28f8707a07f54b8cf"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "magnifier-image-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed zoomable-image-stack -> magnifier-image-gallery. Removed demo header, {} remnants. Added catalogLabel, subtitle, creditLabel, color props, className. Dropped min-h-screen. Lens mouse-only (in fixed, needsCodeEdit). Kept mounted gate. No variants.",
-  "updatedAt": "2026-11-01T15:44:16.673Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:16.431Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/magnifier-image-gallery/magnifier-image-gallery.jsx",
+    "metaKey": "components/cards-galleries/magnifier-image-gallery/magnifier-image-gallery.json",
+    "codeSha256": "13ec2f683c69259422e789d88432f32e22b43b372e7984c1044aa038aa619ac0",
+    "codeFile": "magnifier-image-gallery.jsx",
+    "publishedAt": "2026-11-10T18:25:29.304Z",
+    "metaHash": "75aec58e16b09e9cb8db8796d7f10a9d5bdcace6ff5ce5abbdf3010ea2d5c941"
+  }
 }

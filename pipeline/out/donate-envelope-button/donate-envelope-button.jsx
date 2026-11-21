@@ -5,7 +5,9 @@ import { useEffect, useState, useRef } from "react";
 export default function DonateEnvelopeButton({
   defaultLabel = "Donate",
   thanksLabel = "Thank you!",
-  initialAmount = "$0,00",
+  initialAmount = "",
+  currencySymbol = "$",
+  thousandsSeparator = ",",
   containerWidth = "132px",
   themeInputBg = "#4171FE",
   themeInputColor = "#FFFFFF",
@@ -21,7 +23,9 @@ export default function DonateEnvelopeButton({
   const [isOpen, setIsOpen] = useState(false);
   const [isSubmitted, setIsSubmitted] = useState(false);
   const [isHovered, setIsHovered] = useState(false);
-  const [amount, setAmount] = useState(initialAmount);
+  const [amount, setAmount] = useState(
+    initialAmount || `${currencySymbol}0`,
+  );
 
   const containerRef = useRef(null);
   const inputRef = useRef(null);
@@ -49,18 +53,15 @@ export default function DonateEnvelopeButton({
   }, [isMounted, isSubmitted]);
 
   const handleInputChange = (e) => {
-    let val = e.target.value.replace(/[^0-9]/g, "");
-    if (!val) val = "000";
-
-    while (val.length < 3) {
-      val = "0" + val;
-    }
-
-    const integerPart = parseInt(val.slice(0, -2), 10).toString();
-    const fractionalPart = val.slice(-2);
-
-    const formattedInteger = integerPart.replace(/\B(?=(\d{3})+(?!\d))/g, ".");
-    setAmount(`$${formattedInteger},${fractionalPart}`);
+    const digits = e.target.value
+      .replace(/[^0-9]/g, "")
+      .replace(/^0+/, "")
+      .slice(0, 9);
+    const formatted = (digits || "0").replace(
+      /\B(?=(\d{3})+(?!\d))/g,
+      thousandsSeparator,
+    );
+    setAmount(`${currencySymbol}${formatted}`);
   };
 
   const handleActionTrigger = () => {
@@ -147,94 +148,93 @@ export default function DonateEnvelopeButton({
         ref={containerRef}
         onClick={handleActionTrigger}
         style={{ width: containerWidth }}
-        className={`relative max-w-full text-center select-none font-mono font-medium text-[14px] leading-[20px] transition-all ${
-        isOpen ? "open" : ""
-      } ${isSubmitted ? "submit" : ""}`}
+        className={`relative max-w-full text-center select-none font-mono font-medium text-[14px] leading-[20px] transition-all ${isOpen ? "open" : ""
+          } ${isSubmitted ? "submit" : ""}`}
       >
-      <div className="absolute left-0 right-0 top-[12px] z-0 font-medium text-[16px] text-[var(--thanks-color)] pointer-events-none">
-        {thanksLabel}
-      </div>
-      <button
-        type="button"
-        className={`relative block w-full m-0 border-none outline-none py-[12px] px-0 cursor-pointer text-[var(--button-color)] rounded-[var(--border-radius,6px)] [transform-style:preserve-3d] origin-left [-webkit-appearance:none] transition-[background,border-radius] duration-200 ease-linear ${
-          isSubmitted ? "animate-[move_0.4s_linear_1.1s_forwards]" : ""
-        }`}
-        style={{
-          background: "var(--background, var(--button-background))",
-          transitionDelay: "0s, var(--border-radius-delay, 1.15s)",
-        }}
-      >
-        <div
-          className="absolute left-[2px] bottom-0 w-0 h-0 border-solid border-t-0 border-x-[64px] border-b-[32px] border-x-transparent border-b-[var(--button-background)] opacity-[var(--letter-opacity,0)] transition-opacity duration-200 [filter:drop-shadow(0_-1px_0_var(--letter-border))] pointer-events-none"
-          style={{ transitionDelay: "var(--letter-opacity-delay, 1.15s)" }}
-        />
-        <div
-          className="absolute left-[-40px] right-[-40px] bottom-[16px] h-[120px] opacity-[var(--letter-inside-opacity,0)] transition-opacity duration-0 [clip-path:polygon(0_0,100%_0,100%_72px,50%_100%,0_72px)] pointer-events-auto"
+        <div className="absolute left-0 right-0 top-[12px] z-0 font-medium text-[16px] text-[var(--thanks-color)] pointer-events-none">
+          {thanksLabel}
+        </div>
+        <button
+          type="button"
+          className={`relative block w-full m-0 border-none outline-none py-[12px] px-0 cursor-pointer text-[var(--button-color)] rounded-[var(--border-radius,6px)] [transform-style:preserve-3d] origin-left [-webkit-appearance:none] transition-[background,border-radius] duration-200 ease-linear ${isSubmitted ? "animate-[move_0.4s_linear_1.1s_forwards]" : ""
+            }`}
           style={{
-            transitionDelay: "var(--letter-inside-opacity-delay, 1.15s)",
+            background: "var(--background, var(--button-background))",
+            transitionDelay: "0s, var(--border-radius-delay, 1.15s)",
           }}
         >
-          <div className="absolute left-0 right-0 bottom-0 h-[28px] bg-[var(--letter-inner)]" />
-          <form
-            onSubmit={handleSubmitForm}
-            onClick={(e) => e.stopPropagation()}
-            className="absolute left-1/2 bottom-[-12px] m-0 w-[200px] [transform-style:preserve-3d] transition-transform duration-300 ease-out"
+          <div
+            className="absolute left-[2px] bottom-0 w-0 h-0 border-solid border-t-0 border-x-[64px] border-b-[32px] border-x-transparent border-b-[var(--button-background)] opacity-[var(--letter-opacity,0)] transition-opacity duration-200 [filter:drop-shadow(0_-1px_0_var(--letter-border))] pointer-events-none"
+            style={{ transitionDelay: "var(--letter-opacity-delay, 1.15s)" }}
+          />
+          <div
+            className="absolute left-[-40px] right-[-40px] bottom-[16px] h-[120px] opacity-[var(--letter-inside-opacity,0)] transition-opacity duration-0 [clip-path:polygon(0_0,100%_0,100%_72px,50%_100%,0_72px)] pointer-events-auto"
             style={{
-              transform: "translate(-50%, var(--input-y, 0)) translateZ(0)",
-              transitionDelay: "var(--input-y-delay, .25s)",
+              transitionDelay: "var(--letter-inside-opacity-delay, 1.15s)",
             }}
           >
-            <div
-              className="absolute inset-0 z-0 bg-[var(--input-background)] [backface-visibility:hidden] transition-all duration-250 ease-linear"
+            <div className="absolute left-0 right-0 bottom-0 h-[28px] bg-[var(--letter-inner)]" />
+            <form
+              onSubmit={handleSubmitForm}
+              onClick={(e) => e.stopPropagation()}
+              className="absolute left-1/2 bottom-[-12px] m-0 w-[200px] [transform-style:preserve-3d] transition-transform duration-300 ease-out"
               style={{
-                transform:
-                  "scaleX(var(--input-scale-background, 0.6)) translateZ(0)",
-                transitionDelay: "var(--input-scale-background-delay, 0s)",
+                transform: "translate(-50%, var(--input-y, 0)) translateZ(0)",
+                transitionDelay: "var(--input-y-delay, .25s)",
               }}
-            />
-            <div
-              className="absolute left-0 right-0 bottom-0 h-[1px] bg-[var(--input-line)] opacity-50 [backface-visibility:hidden] transition-all duration-250 ease-linear"
-              style={{
-                transform: "scaleX(var(--input-scale-line, 0)) translateZ(0)",
-                transitionDelay: "var(--input-scale-line-delay, 0s)",
-              }}
-            />
+            >
+              <div
+                className="absolute inset-0 z-0 bg-[var(--input-background)] [backface-visibility:hidden] transition-all duration-250 ease-linear"
+                style={{
+                  transform:
+                    "scaleX(var(--input-scale-background, 0.6)) translateZ(0)",
+                  transitionDelay: "var(--input-scale-background-delay, 0s)",
+                }}
+              />
+              <div
+                className="absolute left-0 right-0 bottom-0 h-[1px] bg-[var(--input-line)] opacity-50 [backface-visibility:hidden] transition-all duration-250 ease-linear"
+                style={{
+                  transform: "scaleX(var(--input-scale-line, 0)) translateZ(0)",
+                  transitionDelay: "var(--input-scale-line-delay, 0s)",
+                }}
+              />
 
-            <input
-              ref={inputRef}
-              type="text"
-              value={amount}
-              onChange={handleInputChange}
-              disabled={!isOpen || isSubmitted}
-              className="relative z-10 block w-full m-0 p-[8px_0] border-none outline-none font-inherit text-center bg-transparent text-[var(--input-color)] [-webkit-appearance:none]"
-            />
-          </form>
-        </div>
-        <div
-          className="absolute left-[2px] top-0 z-[var(--letter-top-index,2)] w-0 h-0 border-solid border-x-[64px] border-b-0 border-t-[28px] border-x-transparent opacity-[var(--letter-opacity,0)] origin-top [filter:drop-shadow(0_var(--letter-blur,1px)_0_var(--letter-border))]"
-          style={{
-            borderTopColor:
-              "var(--letter-background, var(--button-background))",
-            transform:
-              "translateY(var(--letter-top-y, 0)) rotateX(var(--letter-top-rotate, 0deg)) translateZ(0)",
-            transition:
-              "z-index 0s linear var(--letter-top-index-delay, .6s), border-color .1s linear var(--letter-background-delay, .75s), opacity .2s linear var(--letter-opacity-delay, 1.15s), transform .3s linear var(--letter-top-rotate-delay, .6s)",
-          }}
-        />
-        <span
-          className="relative block opacity-[var(--span-opacity,1)] transition-opacity duration-150 ease-linear"
-          style={{ transitionDelay: "var(--span-opacity-delay, 1.25s)" }}
-        >
-          <svg
-            viewBox="0 0 24 24"
-            className="inline-block w-[16px] h-[16px] stroke-[var(--button-icon-color)] stroke-[2.5] fill-none -translate-x-[4px] mt-[2px] vertical-top [stroke-linecap:round] [stroke-linejoin:round]"
+              <input
+                ref={inputRef}
+                type="text"
+                value={amount}
+                onChange={handleInputChange}
+                disabled={!isOpen || isSubmitted}
+                className="relative z-10 block w-full m-0 p-[8px_0] border-none outline-none font-inherit text-center bg-transparent text-[var(--input-color)] [-webkit-appearance:none]"
+              />
+            </form>
+          </div>
+          <div
+            className="absolute left-[2px] top-0 z-[var(--letter-top-index,2)] w-0 h-0 border-solid border-x-[64px] border-b-0 border-t-[28px] border-x-transparent opacity-[var(--letter-opacity,0)] origin-top [filter:drop-shadow(0_var(--letter-blur,1px)_0_var(--letter-border))]"
+            style={{
+              borderTopColor:
+                "var(--letter-background, var(--button-background))",
+              transform:
+                "translateY(var(--letter-top-y, 0)) rotateX(var(--letter-top-rotate, 0deg)) translateZ(0)",
+              transition:
+                "z-index 0s linear var(--letter-top-index-delay, .6s), border-color .1s linear var(--letter-background-delay, .75s), opacity .2s linear var(--letter-opacity-delay, 1.15s), transform .3s linear var(--letter-top-rotate-delay, .6s)",
+            }}
+          />
+          <span
+            className="relative flex items-center justify-center gap-[6px] opacity-[var(--span-opacity,1)] transition-opacity duration-150 ease-linear"
+            style={{ transitionDelay: "var(--span-opacity-delay, 1.25s)" }}
           >
-            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
-          </svg>
-          {defaultLabel}
-        </span>
-      </button>
-      <style jsx global>{`
+            <svg
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+              className="block h-[16px] w-[16px] shrink-0 stroke-[var(--button-icon-color)] stroke-[2.5] fill-none [stroke-linecap:round] [stroke-linejoin:round]"
+            >
+              <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+            </svg>
+            {defaultLabel}
+          </span>
+        </button>
+        <style jsx global>{`
         @keyframes move {
           20% {
             transform: translateX(-2px);

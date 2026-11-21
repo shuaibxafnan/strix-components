@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "team-member-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed Team3DCarousel to TeamMemberCarousel. Props eyebrow, headingLead, headingEmphasis, className added; caption timeouts cleared on unmount. Category sliders-carousels.",
-  "updatedAt": "2026-11-01T14:08:21.303Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T13:32:20.067Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/team-member-carousel/team-member-carousel.jsx",
+    "metaKey": "components/sliders-carousels/team-member-carousel/team-member-carousel.json",
+    "codeSha256": "53fffe9fa679ecee47d5000b21cf0019671b3ab469a2f6ce85b7b129acf63498",
+    "codeFile": "team-member-carousel.jsx",
+    "publishedAt": "2026-11-14T10:23:11.444Z",
+    "metaHash": "82e0a58e73475886c7457ea887a2b54c037c1ad558b593cb8e773d4fb2a7d590"
+  }
 }

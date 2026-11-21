@@ -52,10 +52,16 @@ export default function ColumnGridTransition({
   cellStagger = 0.02,
   scrubAmount = 2.5,
   lerp = 0.15,
+  showIntro = true,
+  introTitle = "Qorvex",
+  introHint = "Scroll down",
+  showOutro = true,
+  outroText = "End of transition",
   showProgressBar = true,
   titleFontFamily = "'Playfair Display', serif",
   bodyFontFamily = "system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif",
   labelFontFamily = "'Space Mono', monospace",
+  outroLabel = "FIN",
   className = "",
 }) {
   const uid = useId().replace(/:/g, "");
@@ -304,12 +310,49 @@ export default function ColumnGridTransition({
       className={className}
       style={{ backgroundColor: bgColor, color: textColor }}
     >
+      {showIntro && (
+        <div className="grid h-screen place-items-center px-6 text-center">
+          <div className="flex flex-col items-center gap-6">
+            <h1
+              className="leading-[0.9] tracking-tight"
+              style={{
+                fontFamily: titleFontFamily,
+                fontSize: "clamp(2rem, 5vw, 3.5rem)",
+              }}
+            >
+              {introTitle}
+            </h1>
+            <div className="flex flex-col items-center gap-3">
+              <span
+                className="text-sm uppercase tracking-[0.2em] opacity-60"
+                style={{ fontFamily: bodyFontFamily }}
+              >
+                {introHint}
+              </span>
+              <svg
+                viewBox="0 0 16 9"
+                className={`${uid}-chevron h-2.5 w-4 opacity-60`}
+                fill="none"
+              >
+                <path
+                  d="M1 1l7 7 7-7"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+      )}
+
       <section
         ref={stageRef}
         className="relative"
         style={{ height: `${slides.length * 100}vh` }}
       >
-        <div className="sticky top-0 h-screen w-screen overflow-hidden">
+        <div className="sticky top-0 h-dvh w-screen overflow-hidden">
           {slides.map((slide, i) => (
             <svg
               key={i}
@@ -349,7 +392,7 @@ export default function ColumnGridTransition({
             <div
               key={i}
               ref={(el) => (textRefs.current[i] = el)}
-              className="absolute inset-0 flex flex-col justify-between p-6 normal-case sm:p-12 lg:p-16"
+              className="absolute inset-0 flex flex-col justify-between p-6 pb-20 normal-case sm:p-12 sm:pb-24 lg:p-16 lg:pb-28"
               style={{
                 clipPath: "inset(100% 0 0 0)",
                 transform: "translateY(40px)",
@@ -397,7 +440,7 @@ export default function ColumnGridTransition({
           ))}
 
           {showProgressBar && (
-            <div className="absolute bottom-0 z-20 flex w-full gap-4 p-8">
+            <div className="absolute bottom-0 z-20 flex w-full gap-4 p-8 pb-[max(2rem,env(safe-area-inset-bottom))]">
               {slides.map((_, i) => (
                 <div
                   key={i}
@@ -416,6 +459,41 @@ export default function ColumnGridTransition({
         </div>
       </section>
 
+      {showOutro && (
+        <div className="grid h-dvh place-items-center px-6 text-center">
+          <div className="flex flex-col items-center gap-4">
+            <span
+              className="text-xs tracking-[0.3em] opacity-40"
+              style={{ fontFamily: labelFontFamily }}
+            >
+              {outroLabel}
+            </span>
+            <h1
+              className="leading-[0.9] tracking-tight opacity-70"
+              style={{
+                fontFamily: titleFontFamily,
+                fontSize: "clamp(1.75rem, 4vw, 3rem)",
+              }}
+            >
+              {outroText}
+            </h1>
+          </div>
+        </div>
+      )}
+
+      <style
+        dangerouslySetInnerHTML={{
+          __html: `
+            .${uid}-chevron {
+              animation: ${uid}-bounce 1.6s ease-in-out infinite;
+            }
+            @keyframes ${uid}-bounce {
+              0%, 100% { transform: translateY(0); opacity: 0.6; }
+              50% { transform: translateY(4px); opacity: 0.3; }
+            }
+          `,
+        }}
+      />
     </div>
   );
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "scroll-expand",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSON only. Gates passed. Category scroll-section-layouts. Parent needs defined height in default mode. No variants.",
-  "updatedAt": "2026-11-01T11:25:16.517Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.173Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/scroll-expand/scroll-expand.jsx",
+    "metaKey": "components/scroll-section-layouts/scroll-expand/scroll-expand.json",
+    "codeSha256": "5e35e7bb79a2959e7469e4b2a4a5a784cb511ed83205017fd9c6fca6a2380187",
+    "publishedAt": "2026-11-07T18:19:02.365Z",
+    "codeFile": "scroll-expand.jsx",
+    "metaHash": "74f85e18dd0cd2e99a7e65bf82c72346bdd081411b700707d68f151b36b504c7"
+  }
 }

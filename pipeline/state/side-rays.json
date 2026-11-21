@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "side-rays",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Needs WebGL2, fills parent, decorative. No variants.",
-  "updatedAt": "2026-11-01T12:32:08.620Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:39.092Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/side-rays/side-rays.jsx",
+    "metaKey": "components/backgrounds-3d/side-rays/side-rays.json",
+    "codeSha256": "5a343ee53642e2f0cb8d8c89074c8a63d6fb146bde6c6d0e58b243b1cafb2947",
+    "publishedAt": "2026-11-07T18:32:28.384Z",
+    "codeFile": "side-rays.jsx",
+    "metaHash": "306fb358275fb606aafc2c9ddec4a0ffa4969fe507afab86f7776e15137490df"
+  }
 }

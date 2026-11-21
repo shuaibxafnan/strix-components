@@ -12,6 +12,9 @@ const DEFAULT_DAYS = [
   "Sunday",
 ];
 
+const SERIF = "font-['Cormorant_Garamond',Georgia,serif]";
+const SANS = "font-['DM_Sans',system-ui,sans-serif]";
+
 function randomTime(startHour = 6, endHour = 18) {
   const h = Math.floor(Math.random() * (endHour - startHour) + startHour);
   const m = Math.floor(Math.random() * 4) * 15;
@@ -24,69 +27,36 @@ function makeSlot() {
   return { id: crypto.randomUUID(), from, to };
 }
 
-function TimeBox({
-  label,
-  value,
-  onChange,
-  inputBg,
-  inputBorder,
-  bodyFont,
-  accentColor,
-}) {
+function TimeBox({ label, value, onChange }) {
   return (
-    <div
-      className="flex items-center gap-2 rounded-[10px] px-3 py-2 flex-1 min-w-[120px]"
-      style={{ background: inputBg, border: `1px solid ${inputBorder}` }}
-    >
+    <label className="flex min-w-[8.5rem] flex-1 cursor-pointer items-center gap-3 rounded-xl border border-white/10 bg-black px-3.5 py-2.5 transition-colors duration-200 focus-within:border-white/50 hover:border-white/25">
       <span
-        className="text-[0.6rem] tracking-[0.15em] uppercase font-normal flex-shrink-0 opacity-55"
-        style={{ fontFamily: bodyFont, color: accentColor }}
+        className={`${SANS} flex-shrink-0 text-[0.6rem] font-normal uppercase tracking-[0.18em] text-white/40`}
       >
         {label}
       </span>
       <input
         type="time"
-        className="ws-time-input"
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        style={{ fontFamily: bodyFont }}
+        className={`${SANS} w-full cursor-pointer bg-transparent p-0 text-sm font-light text-white outline-none [color-scheme:dark] [&::-webkit-calendar-picker-indicator]:hidden [&::-webkit-inner-spin-button]:hidden`}
       />
-    </div>
+    </label>
   );
 }
 
 export default function WeekScheduler({
   days = DEFAULT_DAYS,
-
-  cardWidth = "min(480px, 94vw)",
-  cardBorderRadius = "16px",
-  cardGap = "10px",
-
-  backgroundColor = "#0c0c0c",
-  cardBackground = "#141414",
-  cardBorder = "rgba(255,255,255,0.07)",
-  cardExpandedBg = "#161616",
-  accentColor = "#c9a96e",
-  toggleOnColor = "#c9a96e",
-  toggleOffColor = "rgba(255,255,255,0.1)",
-  inputBackground = "#1c1c1c",
-  inputBorder = "rgba(255,255,255,0.08)",
-  addBtnBg = "rgba(255,255,255,0.04)",
-  addBtnBorder = "rgba(255,255,255,0.08)",
-  removeColor = "rgba(255,255,255,0.2)",
-
-  bodyFont = "'DM Sans', system-ui, sans-serif",
-  dayFont = "'Cormorant Garamond', Georgia, serif",
-  daySize = "1.4rem",
-  titleColor = "#f0ece4",
-  dayColor = "#f0ece4",
-  title = "Schedule",
   dayInitials = ["M", "T", "W", "T", "F", "S", "S"],
+  title = "Schedule",
+  subtitle = "Set the hours you are available each day",
+  closedLabel = "Closed",
+  slotSingular = "slot",
+  slotPlural = "slots",
   fromLabel = "From",
   toLabel = "To",
   addLabel = "Add slot",
   removeLabel = "Remove slot",
-
   className = "",
 }) {
   const [schedule, setSchedule] = useState(() =>
@@ -159,253 +129,203 @@ export default function WeekScheduler({
 
   return (
     <>
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=DM+Sans:wght@300;400&display=swap');
-
-        .ws-card { transition: background 0.25s ease, box-shadow 0.25s ease; }
-        .ws-container {
-          max-height: 0;
-          overflow: hidden;
-          opacity: 0;
-          transition: max-height 0.35s cubic-bezier(0.4,0,0.2,1), opacity 0.25s ease, padding 0.3s ease;
-        }
-        .ws-container.open { max-height: 800px; opacity: 1; }
-        .ws-row { transition: opacity 0.2s ease, transform 0.2s ease; }
-        .ws-row.removing { opacity: 0; transform: translateX(-8px); }
-        .ws-toggle {
-          appearance: none;
-          width: 44px; height: 24px;
-          border-radius: 24px;
-          position: relative;
-          cursor: pointer;
-          transition: background 0.2s ease;
-          flex-shrink: 0;
-          border: none; outline: none;
-        }
-        .ws-toggle::before {
-          content: '';
-          position: absolute;
-          width: 18px; height: 18px;
-          border-radius: 50%;
-          background: #fff;
-          top: 3px; left: 3px;
-          transition: transform 0.22s cubic-bezier(0.4,0,0.2,1);
-        }
-        .ws-toggle:checked::before { transform: translateX(20px); }
-        .ws-time-input {
-          background: transparent;
-          border: none; outline: none;
-          color: rgba(240,236,228,0.85);
-          font-size: 0.9rem; font-weight: 300;
-          width: 100%; cursor: pointer; padding: 0;
-        }
-        .ws-time-input::-webkit-calendar-picker-indicator { display: none; }
-        .ws-time-input::-webkit-inner-spin-button { display: none; }
-        .ws-add-btn:hover { border-color: rgba(255,255,255,0.18) !important; color: rgba(255,255,255,0.7) !important; }
-        .ws-remove-btn:hover svg path { stroke: rgba(255,255,255,0.6) !important; }
-      `}</style>
+      <style>{`@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400&family=DM+Sans:wght@300;400&display=swap');`}</style>
 
       <div
-        className={`w-full min-h-screen flex flex-col items-center justify-start pt-10 px-4 pb-10 ${className}`}
-        style={{ background: backgroundColor }}
+        className={`flex min-h-dvh w-full items-center justify-center bg-black px-4 py-10 sm:px-6 sm:py-16 ${className}`}
       >
-        {}
-        <div className="w-full mb-9" style={{ maxWidth: cardWidth }}>
-          {}
-          <div className="flex gap-1 mb-4">
-            {dayInitials.map((d, i) => (
-              <div
-                key={i}
-                className="w-6 h-6 rounded-full border border-white/[0.07] flex items-center justify-center text-[0.5rem]"
-                style={{
-                  fontFamily: bodyFont,
-                  color:
-                    i < 5 ? "rgba(255,255,255,0.3)" : "rgba(255,255,255,0.1)",
-                }}
-              >
-                {d}
-              </div>
-            ))}
-          </div>
-
-          {}
-          <h2
-            className="m-0 font-light leading-[0.95] tracking-[-0.025em]"
-            style={{
-              color: titleColor,
-              fontFamily: dayFont,
-              fontSize: "clamp(2.2rem, 6vw, 3.5rem)",
-            }}
-          >
-            {title}
-          </h2>
-        </div>
-
-        {}
-        <div
-          className="w-full flex flex-col"
-          style={{ maxWidth: cardWidth, gap: cardGap }}
-        >
-          {days.map((day, di) => {
-            const { enabled, slots } = schedule[day];
-            return (
-              <div
-                key={day}
-                className="ws-card overflow-hidden"
-                style={{
-                  background: enabled ? cardExpandedBg : cardBackground,
-                  border: `1px solid ${enabled ? "rgba(255,255,255,0.1)" : cardBorder}`,
-                  borderRadius: cardBorderRadius,
-                  boxShadow: enabled
-                    ? "0 8px 32px rgba(0,0,0,0.4)"
-                    : "0 2px 8px rgba(0,0,0,0.3)",
-                }}
-              >
-                {}
-                <div
-                  className="flex items-center justify-between px-[22px] py-[18px] cursor-pointer"
-                  onClick={() => toggleDay(day)}
-                >
-                  <div className="flex items-center gap-3">
-                    {}
-                    <span
-                      className="text-[0.55rem] tracking-[0.15em] min-w-[18px] opacity-70 transition-colors duration-200"
-                      style={{
-                        fontFamily: bodyFont,
-                        color: enabled ? accentColor : "rgba(255,255,255,0.18)",
-                      }}
-                    >
-                      {String(di + 1).padStart(2, "0")}
-                    </span>
-
-                    {}
-                    <h3
-                      className="m-0 font-light tracking-[-0.01em] transition-colors duration-[250ms]"
-                      style={{
-                        fontFamily: dayFont,
-                        fontSize: daySize,
-                        color: enabled ? dayColor : "rgba(240,236,228,0.45)",
-                      }}
-                    >
-                      {day}
-                    </h3>
+        <div className="w-full max-w-[34rem]">
+          <header className="mb-10 sm:mb-14">
+            <div className="mb-6 flex flex-wrap gap-1.5">
+              {dayInitials.map((d, i) => {
+                const on = schedule[days[i]]?.enabled;
+                return (
+                  <div
+                    key={i}
+                    className={`${SANS} flex h-6 w-6 items-center justify-center rounded-full border text-[0.55rem] transition-colors duration-300 ${on
+                        ? "border-white bg-white text-black"
+                        : "border-white/15 text-white/30"
+                      }`}
+                  >
+                    {d}
                   </div>
+                );
+              })}
+            </div>
+            <h2
+              className={`${SERIF} m-0 text-5xl font-light leading-[0.95] tracking-tight text-white sm:text-6xl`}
+            >
+              {title}
+            </h2>
+            <p
+              className={`${SANS} mt-4 text-sm font-light tracking-wide text-white/40`}
+            >
+              {subtitle}
+            </p>
+          </header>
 
-                  {}
-                  <input
-                    type="checkbox"
-                    className="ws-toggle"
-                    checked={enabled}
-                    style={{
-                      background: enabled ? toggleOnColor : toggleOffColor,
-                    }}
-                    onChange={() => toggleDay(day)}
-                    onClick={(e) => e.stopPropagation()}
-                  />
-                </div>
-
-                {}
-                <div className={`ws-container${enabled ? " open" : ""}`}>
-                  <div className="flex flex-col gap-2.5 px-[22px] pb-5">
-                    {}
-                    <div className="h-px bg-white/[0.05] mb-1" />
-
-                    {}
-                    {slots.map((slot) => (
-                      <div
-                        key={slot.id}
-                        className={`ws-row flex flex-wrap items-center gap-2${removing[slot.id] ? " removing" : ""}`}
-                      >
-                        <TimeBox
-                          label={fromLabel}
-                          value={slot.from}
-                          onChange={(v) => updateSlot(day, slot.id, "from", v)}
-                          inputBg={inputBackground}
-                          inputBorder={inputBorder}
-                          bodyFont={bodyFont}
-                          accentColor={accentColor}
-                        />
-
-                        {}
-                        <svg
-                          width="14"
-                          height="14"
-                          viewBox="0 0 14 14"
-                          fill="none"
-                          className="flex-shrink-0 opacity-20"
+          <div className="flex flex-col gap-2.5">
+            {days.map((day, di) => {
+              const { enabled, slots } = schedule[day];
+              return (
+                <div
+                  key={day}
+                  className={`overflow-hidden rounded-2xl border transition-colors duration-300 ${enabled
+                      ? "border-white/30 bg-white/[0.04]"
+                      : "border-white/10 bg-white/[0.015] hover:border-white/20"
+                    }`}
+                >
+                  <h3 className="m-0 font-normal">
+                    <button
+                      type="button"
+                      aria-expanded={enabled}
+                      onClick={() => toggleDay(day)}
+                      className="flex w-full cursor-pointer items-center justify-between gap-4 px-5 py-4 text-left outline-none focus-visible:ring-1 focus-visible:ring-inset focus-visible:ring-white/60 sm:px-6 sm:py-5"
+                    >
+                      <span className="flex items-baseline gap-3 sm:gap-4">
+                        <span
+                          className={`${SANS} min-w-[1.25rem] text-[0.6rem] tracking-[0.18em] transition-colors duration-300 ${enabled ? "text-white/80" : "text-white/20"
+                            }`}
                         >
-                          <path
-                            d="M2 7h10M8 3l4 4-4 4"
-                            stroke="#fff"
-                            strokeWidth="1.2"
-                            strokeLinecap="round"
-                            strokeLinejoin="round"
+                          {String(di + 1).padStart(2, "0")}
+                        </span>
+                        <span
+                          className={`${SERIF} text-2xl font-light tracking-tight transition-colors duration-300 sm:text-[1.7rem] ${enabled ? "text-white" : "text-white/45"
+                            }`}
+                        >
+                          {day}
+                        </span>
+                      </span>
+
+                      <span className="flex items-center gap-4">
+                        <span
+                          className={`${SANS} hidden text-[0.6rem] uppercase tracking-[0.18em] transition-colors duration-300 sm:block ${enabled ? "text-white/60" : "text-white/25"
+                            }`}
+                        >
+                          {enabled
+                            ? `${slots.length} ${slots.length === 1 ? slotSingular : slotPlural}`
+                            : closedLabel}
+                        </span>
+                        <span
+                          aria-hidden="true"
+                          className={`relative h-6 w-11 flex-shrink-0 rounded-full transition-colors duration-300 ${enabled ? "bg-white" : "bg-white/10"
+                            }`}
+                        >
+                          <span
+                            className={`absolute left-[3px] top-[3px] h-[18px] w-[18px] rounded-full transition-all duration-300 ${enabled
+                                ? "translate-x-5 bg-black"
+                                : "translate-x-0 bg-white"
+                              }`}
                           />
-                        </svg>
+                        </span>
+                      </span>
+                    </button>
+                  </h3>
 
-                        <TimeBox
-                          label={toLabel}
-                          value={slot.to}
-                          onChange={(v) => updateSlot(day, slot.id, "to", v)}
-                          inputBg={inputBackground}
-                          inputBorder={inputBorder}
-                          bodyFont={bodyFont}
-                          accentColor={accentColor}
-                        />
+                  <div
+                    className={`grid transition-[grid-template-rows,opacity,visibility] duration-300 ease-out ${enabled
+                        ? "visible grid-rows-[1fr] opacity-100"
+                        : "invisible grid-rows-[0fr] opacity-0"
+                      }`}
+                  >
+                    <div className="min-h-0 overflow-hidden">
+                      <div className="flex flex-col gap-2.5 px-5 pb-5 sm:px-6">
+                        <div className="mb-1 h-px bg-white/10" />
 
-                        {}
+                        {slots.map((slot) => (
+                          <div
+                            key={slot.id}
+                            className={`flex flex-wrap items-center gap-2 transition-all duration-200 ${removing[slot.id]
+                                ? "-translate-x-2 opacity-0"
+                                : "translate-x-0 opacity-100"
+                              }`}
+                          >
+                            <TimeBox
+                              label={fromLabel}
+                              value={slot.from}
+                              onChange={(v) =>
+                                updateSlot(day, slot.id, "from", v)
+                              }
+                            />
+
+                            <svg
+                              width="14"
+                              height="14"
+                              viewBox="0 0 14 14"
+                              fill="none"
+                              className="hidden flex-shrink-0 text-white/30 min-[420px]:block"
+                              aria-hidden="true"
+                            >
+                              <path
+                                d="M2 7h10M8 3l4 4-4 4"
+                                stroke="currentColor"
+                                strokeWidth="1.2"
+                                strokeLinecap="round"
+                                strokeLinejoin="round"
+                              />
+                            </svg>
+
+                            <TimeBox
+                              label={toLabel}
+                              value={slot.to}
+                              onChange={(v) =>
+                                updateSlot(day, slot.id, "to", v)
+                              }
+                            />
+
+                            <button
+                              type="button"
+                              onClick={() => removeSlot(day, slot.id)}
+                              aria-label={removeLabel}
+                              className="group ml-auto flex-shrink-0 cursor-pointer rounded-lg border-none bg-transparent p-2 outline-none focus-visible:ring-1 focus-visible:ring-white/60"
+                            >
+                              <svg
+                                width="14"
+                                height="14"
+                                viewBox="0 0 14 14"
+                                fill="none"
+                                className="text-white/30 transition-colors duration-200 group-hover:text-white"
+                                aria-hidden="true"
+                              >
+                                <path
+                                  d="M2 2l10 10M12 2L2 12"
+                                  stroke="currentColor"
+                                  strokeWidth="1.5"
+                                  strokeLinecap="round"
+                                />
+                              </svg>
+                            </button>
+                          </div>
+                        ))}
+
                         <button
-                          className="ws-remove-btn bg-transparent border-none p-1.5 cursor-pointer ml-auto flex-shrink-0"
-                          onClick={() => removeSlot(day, slot.id)}
-                          aria-label={removeLabel}
+                          type="button"
+                          onClick={() => addSlot(day)}
+                          className={`${SANS} mt-1 inline-flex cursor-pointer items-center gap-2 self-start rounded-xl border border-white/10 bg-transparent px-4 py-2.5 text-xs font-light tracking-wide text-white/50 outline-none transition-colors duration-200 hover:border-white/40 hover:text-white focus-visible:border-white/60 focus-visible:text-white`}
                         >
                           <svg
-                            width="14"
-                            height="14"
-                            viewBox="0 0 14 14"
+                            width="12"
+                            height="12"
+                            viewBox="0 0 12 12"
                             fill="none"
+                            aria-hidden="true"
                           >
                             <path
-                              d="M2 2l10 10M12 2L2 12"
-                              stroke={removeColor}
+                              d="M6 1v10M1 6h10"
+                              stroke="currentColor"
                               strokeWidth="1.5"
                               strokeLinecap="round"
                             />
                           </svg>
+                          {addLabel}
                         </button>
                       </div>
-                    ))}
-
-                    {}
-                    <button
-                      className="ws-add-btn flex items-center gap-1.5 self-start mt-1 px-4 py-2.5 rounded-[10px] text-[0.75rem] font-light tracking-[0.05em] cursor-pointer transition-[border-color,color] duration-200 text-white/30"
-                      onClick={() => addSlot(day)}
-                      style={{
-                        background: addBtnBg,
-                        border: `1px solid ${addBtnBorder}`,
-                        fontFamily: bodyFont,
-                      }}
-                    >
-                      <svg
-                        width="12"
-                        height="12"
-                        viewBox="0 0 12 12"
-                        fill="none"
-                      >
-                        <path
-                          d="M6 1v10M1 6h10"
-                          stroke="currentColor"
-                          strokeWidth="1.5"
-                          strokeLinecap="round"
-                        />
-                      </svg>
-                      {addLabel}
-                    </button>
+                    </div>
                   </div>
                 </div>
-              </div>
-            );
-          })}
+              );
+            })}
+          </div>
         </div>
       </div>
     </>

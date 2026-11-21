@@ -4,12 +4,21 @@
   "sourceHash": "582ac4e691e1256bfd402d89b30f0479fb5144063f60fe50d5f50dc50de2402e",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "accordion-slider",
+  "slug": "accordion-showcase",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders. Google Fonts @import kept in style block (flag: hard rule says no font imports vs template 1.5). Gates passed.",
-  "updatedAt": "2026-10-31T19:43:51.516Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:15:17.806Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/accordion-showcase/accordion-showcase.jsx",
+    "metaKey": "components/sliders-carousels/accordion-showcase/accordion-showcase.json",
+    "codeSha256": "42bf157bf9f9dae84c911af767f417bcf6fa3a9435f94487f782d464f3113d7c",
+    "codeFile": "accordion-showcase.jsx",
+    "publishedAt": "2026-11-15T14:06:10.612Z",
+    "metaHash": "9ab4513d54613e98602a43ee63af7a52c6552c006e5059529c7f05455fcfedda"
+  }
 }

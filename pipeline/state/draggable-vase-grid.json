@@ -4,12 +4,21 @@
   "sourceHash": "ef6ac6f77e7108e3889e15f7c13dfff83b85709b251a6a72ae14350f2f398e26",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "draggable-vase-grid",
+  "slug": "vase-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gsap and plugins via dynamic import from npm; removed CDN loader, gsapVersion prop, fallback paths; added className; cleared drag timeout on unmount. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:29:45.020Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T16:49:10.142Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/vase-grid/vase-grid.jsx",
+    "metaKey": "components/cards-galleries/vase-grid/vase-grid.json",
+    "codeSha256": "4c96082e98b6334589cf5bfafb3d10f54a29b2437fe7ecc370833d63f341a889",
+    "codeFile": "vase-grid.jsx",
+    "publishedAt": "2026-11-15T16:40:00.177Z",
+    "metaHash": "0a5357653e050a3321ba84ceb1e9dc755b8e8909ab25510e28658c2d09996b17"
+  }
 }

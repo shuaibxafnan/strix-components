@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "zoom-blur-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed zoom-blur-slidershow -> zoom-blur-slideshow (typo). Removed unused params/getWorldSize call, {} remnants. Added prevLabel, nextLabel. Root h-full to h-screen. Kept wheel preventDefault and window keyup. Dep three. No variants.",
-  "updatedAt": "2026-11-01T15:41:44.745Z",
+  "updatedAt": "2026-11-10T12:30:16.013Z",
   "gateOutput": "gates passed"
 }

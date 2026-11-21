@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "curve-wipe-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "x",
-  "updatedAt": "2026-11-01T08:50:01.942Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-14T10:14:24.065Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/curve-wipe-menu/curve-wipe-menu.jsx",
+    "metaKey": "components/navigation-menus/curve-wipe-menu/curve-wipe-menu.json",
+    "codeSha256": "be132899d1ed543ac48ee3a733e8ac0ba727a8653f282f5140047ee08f2528bf",
+    "codeFile": "curve-wipe-menu.jsx",
+    "publishedAt": "2026-11-12T06:47:35.362Z",
+    "metaHash": "f2291e3d953e251d8c3ab6c5a672b1c14ce67dc6202aef962aa9cb85b9c3fa43"
+  }
 }

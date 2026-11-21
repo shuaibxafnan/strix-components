@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "flying-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. No variants, no deps. Needs WebGL2 and parent size. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:14:55.792Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.042Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/flying-button/flying-button.jsx",
+    "metaKey": "components/ui-elements/flying-button/flying-button.json",
+    "codeSha256": "98ed82f33a0c338e1a57ab7d7e154382d2e9f12006e2d2be9290288b881eea3f",
+    "publishedAt": "2026-11-07T17:56:30.651Z",
+    "codeFile": "flying-button.jsx",
+    "metaHash": "4b6bb6b6a0ab488c7f357562e06e529cc53aa70eb2f2310fc609d2ee991ce85f"
+  }
 }

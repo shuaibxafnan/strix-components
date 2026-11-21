@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ember-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by dynamic imports (gsap, ScrollTrigger, lenis, imagesloaded); head style injection replaced by in-component style element; removed unused rootRef; added className. Lenis takeover and fixed overlays in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:43:12.019Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T18:09:12.381Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/ember-scroll-gallery/ember-scroll-gallery.jsx",
+    "metaKey": "components/cards-galleries/ember-scroll-gallery/ember-scroll-gallery.json",
+    "codeSha256": "5da2f46b78cf42b2d58e4b4188b29e37a0a04e01748291c32d269a9787b9108c",
+    "codeFile": "ember-scroll-gallery.jsx",
+    "publishedAt": "2026-11-10T18:08:02.573Z",
+    "metaHash": "eca59b87b06c1a52f73699747fe7a0b1489322a236c7ef711f8a807eff1b2336"
+  }
 }

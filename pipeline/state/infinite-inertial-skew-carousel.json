@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "infinite-inertial-skew-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept (inertial-skew-carousel already exists). Gates passed. className added to root and placeholder. altPrefix prop and optional item.alt added. Empty JSX comments removed. Playball import and window wheel listener kept, latter in fixed.",
-  "updatedAt": "2026-11-01T08:48:00.850Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.751Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/infinite-inertial-skew-carousel/infinite-inertial-skew-carousel.jsx",
+    "metaKey": "components/sliders-carousels/infinite-inertial-skew-carousel/infinite-inertial-skew-carousel.json",
+    "codeSha256": "53a34a9bc503ac4a141765850e6b6d012b1c8f87cd6ef9dda4b8f75c02ab95a2",
+    "codeFile": "infinite-inertial-skew-carousel.jsx",
+    "publishedAt": "2026-11-14T10:19:37.426Z",
+    "metaHash": "415ad5ad9111c9a8f10c34d863561b7d921d194d177df83df04bff164c598d5a"
+  }
 }

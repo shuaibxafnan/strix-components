@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "shiny-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Gates passed. Added frame wrapper div with className. Dynamic group-hover class kept from source; Tailwind likely cannot detect it. No variants.",
-  "updatedAt": "2026-11-01T11:51:22.787Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.569Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/shiny-button/shiny-button.jsx",
+    "metaKey": "components/ui-elements/shiny-button/shiny-button.json",
+    "codeSha256": "15c0416b09f796575b36a8b3723e234dd0b8aaba06eebeec5651f905619ff04a",
+    "codeFile": "shiny-button.jsx",
+    "publishedAt": "2026-11-10T17:42:29.012Z",
+    "metaHash": "17a864baf73b9dfe5b844d913509bd8a6d0bd342bb84a3a664055a0ab82429ad"
+  }
 }

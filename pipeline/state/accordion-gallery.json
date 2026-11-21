@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "accordion-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop and alt text; stripped comments. Gates passed.",
-  "updatedAt": "2026-10-31T19:43:20.936Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:15:17.726Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/accordion-gallery/accordion-gallery.jsx",
+    "metaKey": "components/cards-galleries/accordion-gallery/accordion-gallery.json",
+    "codeSha256": "73c8db1482727a5fa1d493ccf15d02c2e51c278ce74d60dcaddba137e3330904",
+    "codeFile": "accordion-gallery.jsx",
+    "publishedAt": "2026-11-15T13:52:07.138Z",
+    "metaHash": "1900e63e45a5b41828b37bc7322f9f9c37f539c02ff7333ceefb3deee24ee19f"
+  }
 }

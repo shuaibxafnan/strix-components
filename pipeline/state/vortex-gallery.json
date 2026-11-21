@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cylinder-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed vortex-gallery -> cylinder-gallery. three.js loader replaced by import('three') (dep three). Nothing removed. No frame, no variants. Kept window wheel listener (preventPageScroll). Category backgrounds-3d.",
-  "updatedAt": "2026-11-01T15:24:20.047Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.552Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/cylinder-gallery/cylinder-gallery.jsx",
+    "metaKey": "components/backgrounds-3d/cylinder-gallery/cylinder-gallery.json",
+    "codeSha256": "ae9c804bbe4445bb79cda23bdccc9bc5f1dd9e0f8dd7e50b6b9f2dd48d57feb0",
+    "codeFile": "cylinder-gallery.jsx",
+    "publishedAt": "2026-11-10T17:50:51.208Z",
+    "metaHash": "df8287ca8c2f2dd1e8a5f4fd5c4894eca4b5fe518991c2983fa9b2f9ed66c0c0"
+  }
 }

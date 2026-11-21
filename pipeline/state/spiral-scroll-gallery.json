@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "spiral-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN scripts replaced by npm dynamic imports: gsap, ScrollTrigger, lenis, imagesloaded. Style injection -> style element. className added. Fixed overlays and Lenis scroll takeover kept. Sway may clip at 360px.",
-  "updatedAt": "2026-11-01T13:09:04.878Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T18:09:11.869Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/spiral-scroll-gallery/spiral-scroll-gallery.jsx",
+    "metaKey": "components/cards-galleries/spiral-scroll-gallery/spiral-scroll-gallery.json",
+    "codeSha256": "168c13b89911a9c31216101322cbdd471d727f81e5e134a2bba58cdd6f30dd6d",
+    "codeFile": "spiral-scroll-gallery.jsx",
+    "publishedAt": "2026-11-10T18:09:10.847Z",
+    "metaHash": "0c812de3af141e44721c58e0f4d190e65b88954410d45cb430efa098dd53be9e"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "layered-parallax-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from osmo-parallax-reveal. CDN loader replaced with dynamic imports; added className, spacerColor; removed decorative icon/showIcon. Agent gates not run (missing ajv, @babel/parser).",
-  "updatedAt": "2026-10-31T19:15:54.879Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-13T18:55:52.178Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/layered-parallax-reveal/layered-parallax-reveal.jsx",
+    "metaKey": "components/scroll-section-layouts/layered-parallax-reveal/layered-parallax-reveal.json",
+    "codeSha256": "74f653dd2dbcb5f3468a71dd41b87b38b294e9808a3402f279e319046968337b",
+    "codeFile": "layered-parallax-reveal.jsx",
+    "publishedAt": "2026-11-13T18:55:51.147Z",
+    "metaHash": "e3dc93cd25c025faae886f8e96125546873434e4dfbc9086325004507ea2935b"
+  }
 }

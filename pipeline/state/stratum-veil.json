@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "stratum-veil",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN Lenis loader replaced with dynamic import of lenis; smoothScrollSources prop removed; disposed guard added. Gates passed; warning: style tag without template literal, left as source.",
-  "updatedAt": "2026-11-01T13:57:56.467Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-09T17:53:43.038Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/stratum-veil/stratum-veil.jsx",
+    "metaKey": "components/scroll-section-layouts/stratum-veil/stratum-veil.json",
+    "codeSha256": "e770358527e1f8daf67fd88d51fe1126fe780925277b870436c1398ecd59f5b0",
+    "publishedAt": "2026-11-08T19:13:12.783Z",
+    "codeFile": "stratum-veil.jsx",
+    "metaHash": "25a95c9cffa1a343cab548548567145f6c25561fd7da491641970f9c81b1c6a9"
+  }
 }

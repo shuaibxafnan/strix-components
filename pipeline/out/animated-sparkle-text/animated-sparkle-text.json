@@ -7,7 +7,7 @@
   "contents": ["Headline text split into per-letter spans", "Lottie sparkle canvas centered over the text", "Optional hint line below"],
   "behavior": ["Hovering the headline staggers each letter with translate, rotate and scale", "Lottie sparkle fades in and plays on hover, pauses on leave", "Text glow switches to the accent color on hover"],
   "props": [
-    {"name": "text", "type": "string", "default": "Animation"},
+    {"name": "text", "type": "string", "default": "Sparkles"},
     {"name": "fontSize", "type": "string", "default": "clamp(3rem, 8vw, 6rem)"},
     {"name": "speed", "type": "number", "default": 1},
     {"name": "accentColor", "type": "string", "default": "#ffd36b"},

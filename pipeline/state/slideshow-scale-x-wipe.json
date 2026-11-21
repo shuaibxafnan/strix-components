@@ -4,12 +4,21 @@
   "sourceHash": "d82c6dcc12722713edb3429cea77dc09aa27244e424fe9e761418fdf5a44b653",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "scale-wipe-slideshow",
+  "slug": "slideshow-scale-wipe",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "slideshow-scale-x-wipe -> scale-wipe-slideshow. Frame: none (full-screen slider). Variants: none. Replaced CDN script loading with dynamic imports of gsap and gsap/Observer. Removed unused innerRef, console.error, gsap.config. Added className, kill tweens on unmount. Responsive: nav offsets and hint margin scaled for small screens.",
-  "updatedAt": "2026-11-01T12:48:22.299Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.410Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-scale-wipe/slideshow-scale-wipe.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-scale-wipe/slideshow-scale-wipe.json",
+    "codeSha256": "0fbd937f1bf2838b62e875a4ce050182a0a60e93b3575a6bd59c084a43a25910",
+    "codeFile": "slideshow-scale-wipe.jsx",
+    "publishedAt": "2026-11-11T15:47:58.326Z",
+    "metaHash": "2259e7ffdd44e70e24325d39f2f73ce7790002f19353905b69ba53dd6b874f70"
+  }
 }

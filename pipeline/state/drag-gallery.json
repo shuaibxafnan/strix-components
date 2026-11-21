@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drag-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed logo block and logoHref prop (ambiguous, brand chrome). Added className; w-screen to w-full; vignette fixed to absolute. Inter Tight font links kept per template; review. Fixed-pixel tiles wider than 360px, inside draggable canvas (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:23:11.876Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.045Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/drag-gallery/drag-gallery.jsx",
+    "metaKey": "components/cards-galleries/drag-gallery/drag-gallery.json",
+    "codeSha256": "39b27f234af2824af5ff4bf436365ef7b28d36fd7a814a339aadf93bb6a7a321",
+    "codeFile": "drag-gallery.jsx",
+    "publishedAt": "2026-11-12T14:59:22.208Z",
+    "metaHash": "33d2b845a6e1337e40d7d14c464118a6e8afa5799da32acfdd749e436c6f16ba"
+  }
 }

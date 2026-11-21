@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "lenticular-panels",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "CDN/ESM loading replaced with dynamic imports of three, OrbitControls, gsap (deps three, gsap). No frame change (root already w-full h-screen with className), no variants, responsive ok. Kept console.error in init catch.",
-  "updatedAt": "2026-11-01T09:17:37.876Z",
+  "updatedAt": "2026-11-14T11:25:22.188Z",
   "gateOutput": "gates passed"
 }

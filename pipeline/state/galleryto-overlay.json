@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "flip-overlay-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to flip-overlay-gallery. gsap, CustomEase, Flip now npm imports; gsap dependency. gsap.context killed on unmount, className added. Responsive: stacks below 768px, baseFontSize max(1vw,6px). No frame, no variants.",
-  "updatedAt": "2026-11-01T07:25:04.714Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:40:14.180Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/flip-overlay-gallery/flip-overlay-gallery.jsx",
+    "metaKey": "components/cards-galleries/flip-overlay-gallery/flip-overlay-gallery.json",
+    "codeSha256": "9da3b8c076e31a0d9d5b18389267c6cade4d8fcc34fe641680c71aa0a2667a4e",
+    "codeFile": "flip-overlay-gallery.jsx",
+    "publishedAt": "2026-11-12T16:40:11.891Z",
+    "metaHash": "9885ae5b747a4be402cd39b29d3eaf3f2f1fc2eb5d9be1e1b74ddb4666faa038"
+  }
 }

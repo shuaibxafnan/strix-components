@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "peek-rating",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs @hugeicons/react and @hugeicons/core-free-icons. shape prop documented as variants (star, heart, bolt). Inline, no frame. Touch targets 44px on coarse pointers; may overflow at 360px with large size. Pointer capture may conflict with parent handlers.",
-  "updatedAt": "2026-11-01T10:28:47.498Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.283Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/peek-rating/peek-rating.jsx",
+    "metaKey": "components/ui-elements/peek-rating/peek-rating.json",
+    "codeSha256": "1e9ce79538e6d8b98534f87fdf4d8c1e0231c4f9fd6fb15ab02efcc9b066de59",
+    "publishedAt": "2026-11-07T18:13:33.922Z",
+    "codeFile": "peek-rating.jsx",
+    "metaHash": "399f55bc9bcdf81ac4b01df58687b0c7319e8b156df774f14792429bfaf9f241"
+  }
 }

@@ -4,12 +4,21 @@
   "sourceHash": "515a564ae828e8e32235d5e20066bd6c11fcb360f7b7c35361c6fb8d921d351f",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "photo-card-stack",
+  "slug": "captioned-photo-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from activities-widget (vague). Frame added; style jsx global -> style; className prop; empty placeholders removed.",
-  "updatedAt": "2026-10-31T19:45:56.983Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:18.321Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/captioned-photo-stack/captioned-photo-stack.jsx",
+    "metaKey": "components/cards-galleries/captioned-photo-stack/captioned-photo-stack.json",
+    "codeSha256": "075705399ed67cb1e92aa79b104bbe54836d7a8d41bdce688d7c613738a23829",
+    "codeFile": "captioned-photo-stack.jsx",
+    "publishedAt": "2026-11-15T13:32:17.176Z",
+    "metaHash": "a0764024983c5b08ec16fa036abddb3d5709545e637d1d176d4fbc07156fd119"
+  }
 }

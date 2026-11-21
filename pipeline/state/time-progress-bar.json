@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "time-progress-bar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Theme toggle and dark-mode logic removed; backgroundColor, textColor, labels, className props added; period percentages computed from timestamps (display precision changed slightly); frame added. Gates passed.",
-  "updatedAt": "2026-11-01T14:19:50.883Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T09:14:28.847Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/time-progress-bar/time-progress-bar.jsx",
+    "metaKey": "components/ui-elements/time-progress-bar/time-progress-bar.json",
+    "codeSha256": "4a9ae901399365a6b6e85ca03d8512537bbf6adc5885990c907a3bb13dc35532",
+    "codeFile": "time-progress-bar.jsx",
+    "publishedAt": "2026-11-14T09:14:27.717Z",
+    "metaHash": "459e0e5c66a787938dd5611e62f0762d38266efcabb7c3d00f274d47e9c89e97"
+  }
 }

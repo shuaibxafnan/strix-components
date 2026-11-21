@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "falling-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, metadata only. Category text-effects. variant prop documented (text, tiles). Dependency matter-js. Fills parent (needs height); static with reduced motion; touch drag disables scroll on falling pieces.",
-  "updatedAt": "2026-11-01T06:49:09.096Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.489Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/falling-text/falling-text.jsx",
+    "metaKey": "components/text-effects/falling-text/falling-text.json",
+    "codeSha256": "928ef001c0bb936d4051c179bacf14ff40b609be3c74f88a97c946619d27c055",
+    "publishedAt": "2026-11-07T17:52:27.749Z",
+    "codeFile": "falling-text.jsx",
+    "metaHash": "dd650194b2edbd4174049fc0eaeec7671d159aee68890d9d284935382a879273"
+  }
 }

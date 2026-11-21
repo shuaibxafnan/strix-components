@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "clipped-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger -> npm dynamic imports; imageAlts prop (default [], alts still empty). Category scroll-section-layouts. Gates passed.",
-  "updatedAt": "2026-11-01T05:08:43.857Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:29:35.036Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/clipped-scroll-gallery/clipped-scroll-gallery.jsx",
+    "metaKey": "components/scroll-section-layouts/clipped-scroll-gallery/clipped-scroll-gallery.json",
+    "codeSha256": "de4f286f22f0fdeacaa289d3e321426404a3fb77516abb0fdf64ffe94c4cd066",
+    "codeFile": "clipped-scroll-gallery.jsx",
+    "publishedAt": "2026-11-13T18:52:08.735Z",
+    "metaHash": "7f0428a24881e6f13c014f365b87f16b636cb4bc53e6447cfaff6d03fbf48df2"
+  }
 }

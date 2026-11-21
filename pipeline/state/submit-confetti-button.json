@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "confetti-submit-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to confetti-submit-button. Props submitText, successText, confettiColors, className added; canvasBg and demo background removed; window.initBurst replaced with ref function; timeouts cleared on unmount. Frame kept.",
-  "updatedAt": "2026-11-01T14:00:16.119Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.756Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/confetti-submit-button/confetti-submit-button.jsx",
+    "metaKey": "components/ui-elements/confetti-submit-button/confetti-submit-button.json",
+    "codeSha256": "1f9fd0ea5ebe83a57c9f762317a44f2bc49eb45e218955b3fc83d374bacb4972",
+    "codeFile": "confetti-submit-button.jsx",
+    "publishedAt": "2026-11-10T17:37:33.117Z",
+    "metaHash": "e9b06da472069b00779e98103d8c6aa7357bb8cdb96593ebf33b620a55b60472"
+  }
 }

@@ -3,35 +3,90 @@
   "name": "Grid List Toggle",
   "category": "ui-elements",
   "isReactBits": false,
-  "description": "Pair of toggle buttons whose icon morphs between a four-dot grid and a list of lines on click, one icon-only and one with a sliding Grid/List label.",
+  "description": "Toggle button whose icon morphs between a four-dot grid and a list of lines on click. Shows the icon-only blue button by default and offers a dark button with a sliding Grid/List label, or both, through the variant prop.",
   "contents": [
-    "Icon-only blue toggle button",
-    "Dark toggle button with icon and Grid/List text label"
+    "Icon-only blue toggle button (default)",
+    "Dark toggle button with icon and Grid/List text label (variant label)"
   ],
   "behavior": [
-    "Click toggles each button independently",
+    "Click toggles the button",
     "Four dots shrink and shift while lines scale in to form a list icon, and reverse on second click",
-    "Label slides up and fades between the two words",
+    "In the label variant the text slides up and fades between the two words",
+    "The variant prop picks what is shown: icon (default, blue icon-only button), label (dark button with Grid/List text) or both (the two buttons side by side, each with its own state)",
     "Button background changes to a hover shade while active and scales down on press"
   ],
   "props": [
-    { "name": "darkBtnBg", "type": "string", "default": "#2B3044" },
-    { "name": "darkBtnHover", "type": "string", "default": "#1E2235" },
-    { "name": "lightBtnBg", "type": "string", "default": "#275EFE" },
-    { "name": "lightBtnHover", "type": "string", "default": "#1548DB" },
-    { "name": "activeTextColor", "type": "string", "default": "#F6F8FF" },
-    { "name": "iconColorDefault", "type": "string", "default": "#BBC1E1" },
-    { "name": "iconColorAlt", "type": "string", "default": "#FFFFFF" },
-    { "name": "dotsDuration", "type": "string", "default": "0.5s" },
-    { "name": "linesDuration", "type": "string", "default": "0.15s" },
-    { "name": "gridLabel", "type": "string", "default": "Grid" },
-    { "name": "listLabel", "type": "string", "default": "List" },
-    { "name": "className", "type": "string", "default": "" }
+    {
+      "name": "variant",
+      "type": "\"icon\" | \"label\" | \"both\"",
+      "default": "icon"
+    },
+    {
+      "name": "darkBtnBg",
+      "type": "string",
+      "default": "#2B3044"
+    },
+    {
+      "name": "darkBtnHover",
+      "type": "string",
+      "default": "#1E2235"
+    },
+    {
+      "name": "lightBtnBg",
+      "type": "string",
+      "default": "#275EFE"
+    },
+    {
+      "name": "lightBtnHover",
+      "type": "string",
+      "default": "#1548DB"
+    },
+    {
+      "name": "activeTextColor",
+      "type": "string",
+      "default": "#F6F8FF"
+    },
+    {
+      "name": "iconColorDefault",
+      "type": "string",
+      "default": "#BBC1E1"
+    },
+    {
+      "name": "iconColorAlt",
+      "type": "string",
+      "default": "#FFFFFF"
+    },
+    {
+      "name": "dotsDuration",
+      "type": "string",
+      "default": "0.5s"
+    },
+    {
+      "name": "linesDuration",
+      "type": "string",
+      "default": "0.15s"
+    },
+    {
+      "name": "gridLabel",
+      "type": "string",
+      "default": "Grid"
+    },
+    {
+      "name": "listLabel",
+      "type": "string",
+      "default": "List"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
-    "Button, hover, icon and label colors",
+    "Which button is shown through variant",
+    "Button, hover, icon and label colors (blue colors for the icon variant, dark colors for the label variant)",
     "Dot and line animation durations",
-    "Grid and list label text"
+    "Grid and list label text (label variant)"
   ],
   "needsCodeEdit": [
     {
@@ -44,11 +99,23 @@
     }
   ],
   "fixed": [
+    "Renders only the icon-only button unless variant is set to label or both",
     "Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.",
-    "Both buttons keep their own internal state and are not connected to any external layout"
+    "Buttons keep their own internal state and are not connected to any external layout"
   ],
-  "mood": ["playful", "minimal", "modern"],
-  "industries": ["saas", "e-commerce", "dashboards", "portfolio"],
-  "sections": ["other"],
+  "mood": [
+    "playful",
+    "minimal",
+    "modern"
+  ],
+  "industries": [
+    "saas",
+    "e-commerce",
+    "dashboards",
+    "portfolio"
+  ],
+  "sections": [
+    "other"
+  ],
   "dependencies": []
 }

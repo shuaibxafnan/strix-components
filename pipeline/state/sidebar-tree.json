@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sidebar-tree",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed logo header and follow link. Frame added. New text and color props. Responsive padding. Indentation of search and nav blocks off.",
-  "updatedAt": "2026-11-01T12:33:01.168Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T09:14:53.923Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/sidebar-tree/sidebar-tree.jsx",
+    "metaKey": "components/navigation-menus/sidebar-tree/sidebar-tree.json",
+    "codeSha256": "99cd4df6c1ec54144eeaad1f151eccf5f977eb36b3f2948647c39ed3b1a7b6ce",
+    "codeFile": "sidebar-tree.jsx",
+    "publishedAt": "2026-11-14T09:14:52.850Z",
+    "metaHash": "717e096c86108a54b4c9dfd8270a67a31053364459d79baba39427dcc38a2eba"
+  }
 }

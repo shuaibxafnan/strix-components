@@ -8,44 +8,44 @@ const IMG = (n) =>
 const DEFAULT_SECTIONS = [
   {
     image: IMG("blue"),
-    titleLead: "The",
-    title: "Algorithm",
-    text: "The algorithm's workings are shrouded in complexity.",
+    titleLead: "Visual",
+    title: "Identity",
+    text: "Brand systems.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("red"),
-    titleLead: "The",
-    title: "Dogma",
-    text: "Enshrining the principles of conformity and reinforcing the status quo.",
+    titleLead: "Digital",
+    title: "Products",
+    text: "Web and mobile.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("purple"),
-    titleLead: "The",
-    title: "Architects",
-    text: "The elusive entities, lacking human form, operate in the shadows.",
+    titleLead: "Motion",
+    title: "Design",
+    text: "Stories in movement.",
     cardColor: "bg-neutral-950",
   },
   {
     image: IMG("green"),
-    titleLead: "The",
-    title: "Wasteland",
-    text: "This overlooked realm, a consequence of algorithmic judgments.",
+    titleLead: "Editorial",
+    title: "Layouts",
+    text: "Print and screen.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("black"),
-    titleLead: "The",
-    title: "Narrative",
-    text: "The collective story sculpted by the architects.",
+    titleLead: "Spatial",
+    title: "Concepts",
+    text: "Ideas given form.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("dblue"),
-    titleLead: "The",
-    title: "Opulence",
-    text: "The cognitive elite's wealth in the algorithmic society.",
+    titleLead: "Creative",
+    title: "Direction",
+    text: "From vision to launch.",
     cardColor: "bg-neutral-950",
   },
 ];
@@ -69,15 +69,16 @@ const pad = (n) => String(n).padStart(2, "0");
 
 export default function StickySectionsSlide({
   sections = DEFAULT_SECTIONS,
-  heroTitleLead = "The",
-  heroTitle = "Escape",
-  heroDescription = "As data conglomerates reveled in the opulence of cognitive wealth, a silent underclass manifested, condemned to the digital periphery.",
-  outro = "Lost in perpetual dependency, inhabitants of the Synthetic Era found solace in cryptic simulations, where pain ebbed and cognitive loads momentarily lightened.",
+  heroTitleLead = "Selected",
+  heroTitle = "Work",
+  heroDescription = "Recent projects.",
+  outro = "Let's build something together.",
   fontFamily = "DM Sans",
   fontFaces = DEFAULT_FONT_FACES,
   backgroundColor = "bg-black",
   textColor = "text-white",
-  loaderColor = "bg-white/60",
+  loaderBackground = "bg-black",
+  loaderColor = "border-t-white",
   cardRadius = "rounded-md",
   imageSize = "h-[50%]",
   textMaxWidth = "max-w-[300px]",
@@ -260,11 +261,11 @@ export default function StickySectionsSlide({
       {showLoader ? (
         <div
           aria-hidden="true"
-          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${backgroundColor} ${ready ? "invisible opacity-0" : "visible opacity-100"
+          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${loaderBackground} ${ready ? "invisible opacity-0" : "visible opacity-100"
             }`}
         >
           <div
-            className={`h-[60px] w-[60px] animate-pulse rounded-full ${loaderColor}`}
+            className={`h-10 w-10 animate-spin rounded-full border-2 border-white/20 ${loaderColor}`}
           />
         </div>
       ) : null}
@@ -319,7 +320,7 @@ export default function StickySectionsSlide({
         ))}
       </div>
 
-      <section className="flex flex-col items-center justify-center px-6 pb-[30vh] pt-[50vh]">
+      <section className="flex min-h-screen flex-col items-center justify-center px-6">
         <p className="m-0 max-w-[900px] text-[clamp(1.5rem,5vw,3rem)] font-medium leading-[1.2] tracking-[-0.02em]">
           {outro}
         </p>

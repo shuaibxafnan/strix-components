@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "emoji-reaction-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders and CSS comments; added title, labels, className props; full-screen wrapper is root (fixed); p-4 sm:p-6 and gap-x-4 sm:gap-x-6 for 360px. Gate warning: setTimeout without clearTimeout (timers cleared via ref on unmount, likely false positive). Category ui-elements. No variants.",
-  "updatedAt": "2026-11-01T06:46:02.754Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T05:35:35.494Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/emoji-reaction-slider/emoji-reaction-slider.jsx",
+    "metaKey": "components/ui-elements/emoji-reaction-slider/emoji-reaction-slider.json",
+    "codeSha256": "9bff5892be5821b6aed0588351d67a53727fbd806146cf03792b58189d71e99a",
+    "codeFile": "emoji-reaction-slider.jsx",
+    "publishedAt": "2026-11-14T18:00:42.009Z",
+    "metaHash": "59c568d808fee0b469e6fc80ceb3c7fa93c2afd90639ce78b103fd1f525dc646"
+  }
 }

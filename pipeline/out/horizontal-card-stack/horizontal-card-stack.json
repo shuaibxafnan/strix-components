@@ -1,0 +1,120 @@
+{
+  "slug": "horizontal-card-stack",
+  "name": "Horizontal Card Stack",
+  "category": "sliders-carousels",
+  "isReactBits": false,
+  "description": "Monochrome draggable 3D stack of image cards. Swiping the top card past a threshold flings it aside and sends it to the back of the stack with a perspective flip. Images render in grayscale and cards behind the top one fall into shadow.",
+  "contents": [
+    "Stack of cards, each with tag pill, index number, grayscale image, title and subtitle",
+    "Progress line indicator showing the active card",
+    "Drag hint label with arrows below the stack"
+  ],
+  "behavior": [
+    "Pointer drag moves and tilts the top card and fades it slightly",
+    "Releasing past the threshold flings the card out, then returns it to the back of the stack",
+    "Releasing below the threshold snaps the card back",
+    "Cards behind are offset in depth and vertical position and darken the further back they sit",
+    "Progress lines below the stack lengthen for the card currently on top",
+    "Stack size adapts to the viewport width and height"
+  ],
+  "props": [
+    {
+      "name": "width",
+      "type": "string",
+      "default": "min(22rem, 82vw)"
+    },
+    {
+      "name": "height",
+      "type": "string",
+      "default": "min(30rem, 58dvh)"
+    },
+    {
+      "name": "perspective",
+      "type": "string",
+      "default": "1000px"
+    },
+    {
+      "name": "zOffset",
+      "type": "number",
+      "default": 16
+    },
+    {
+      "name": "yOffset",
+      "type": "number",
+      "default": 14
+    },
+    {
+      "name": "maxZIndex",
+      "type": "number",
+      "default": 100
+    },
+    {
+      "name": "swapDuration",
+      "type": "number",
+      "default": 400
+    },
+    {
+      "name": "threshold",
+      "type": "number",
+      "default": 60
+    },
+    {
+      "name": "cardsData",
+      "type": "{id,tag,title,subtitle,image}[]",
+      "default": "4 sample cards"
+    },
+    {
+      "name": "hintLabel",
+      "type": "string",
+      "default": "Drag to browse"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
+  ],
+  "editableByProps": [
+    "Number of cards and all card text and images",
+    "Hint label text",
+    "Card size, stack depth and offsets, swipe threshold and speed"
+  ],
+  "needsCodeEdit": [
+    {
+      "change": "Change colors, borders or card text styling",
+      "where": "Tailwind classes in the article element in the cards map"
+    },
+    {
+      "change": "Change fling distance and rotation",
+      "where": "isAnimating branch inside the cards map"
+    },
+    {
+      "change": "Show images in color",
+      "where": "grayscale class on the img element"
+    }
+  ],
+  "fixed": [
+    "Strictly black and white palette, with white at low opacity for borders and muted text",
+    "Images are shown in grayscale",
+    "Root fills the dynamic viewport height, centers the stack and paints a black background. Override with className using an important modifier such as !h-auto.",
+    "Imports Google Fonts Cormorant Garamond and DM Sans through a single style block, the only non-Tailwind CSS",
+    "Listens for pointerup and pointercancel on window while mounted and removes them on unmount"
+  ],
+  "mood": [
+    "elegant",
+    "dark",
+    "minimal",
+    "monochrome"
+  ],
+  "industries": [
+    "fashion",
+    "ecommerce",
+    "art",
+    "portfolio"
+  ],
+  "sections": [
+    "gallery",
+    "portfolio"
+  ],
+  "dependencies": []
+}

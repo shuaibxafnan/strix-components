@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "halloween-parallax",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Comments stripped only. Frame: none (full-bleed). Variants: none. Responsive ok. Container touch-none. Dep three (dynamic import).",
-  "updatedAt": "2026-11-01T08:04:44.650Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-13T19:35:15.402Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/halloween-parallax/halloween-parallax.jsx",
+    "metaKey": "components/backgrounds-3d/halloween-parallax/halloween-parallax.json",
+    "codeSha256": "231d60b095e9ff9099702c47f758192c8c81f83017fecd84aa2b24735c622448",
+    "codeFile": "halloween-parallax.jsx",
+    "publishedAt": "2026-11-12T17:11:27.070Z",
+    "metaHash": "556a9879b516dfd7b1783898cd293032f6ef4553ff65712a401c210bb925016c"
+  }
 }

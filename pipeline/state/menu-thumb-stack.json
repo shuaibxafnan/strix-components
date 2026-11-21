@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "menu-thumb-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "gates passed with warning: style tag without template literal (concatenated per-instance id kept). gsap via dynamic import; className prop added. Epilogue font loader and fixed grain overlay kept. No variants.",
-  "updatedAt": "2026-11-01T09:44:00.130Z",
+  "updatedAt": "2026-11-11T17:44:54.166Z",
   "gateOutput": "WARN  style tag without template literal\ngates passed"
 }

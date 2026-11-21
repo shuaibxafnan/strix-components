@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "inertial-skew-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. Removed blank lines and empty JSX comment placeholders. Added className and color props titleColor, frameBgColor, frameBorderColor, barTrackColor, barColor replacing zinc classes. Frame unchanged. Responsive not checked in browser; 28vw default slide width small on phones. Space Grotesk import kept.",
-  "updatedAt": "2026-11-01T08:44:47.124Z",
+  "updatedAt": "2026-11-14T10:18:43.243Z",
   "gateOutput": "gates passed"
 }

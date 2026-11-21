@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "web-threads",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category backgrounds-3d. WebGL2 only, renders nothing without. Parent needs height. No variants. Window pointer listeners; heavy on weak mobile; no touch focus.",
-  "updatedAt": "2026-11-01T15:36:40.564Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:45.259Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/web-threads/web-threads.jsx",
+    "metaKey": "components/backgrounds-3d/web-threads/web-threads.json",
+    "codeSha256": "e9a18d39f903cbb39d79ef9852f96de38eef3596da5a359783aa4ad0b0886575",
+    "publishedAt": "2026-11-07T18:24:30.078Z",
+    "codeFile": "web-threads.jsx",
+    "metaHash": "ed3c3a419623da1ec68c816a14951e2ae9966be7533af9d32db148c18fe3bdc6"
+  }
 }

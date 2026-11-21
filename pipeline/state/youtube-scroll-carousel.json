@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "arrow-scroll-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed youtube-scroll-carousel -> arrow-scroll-carousel (brand name). Root h-screen replaced by py-8. Removed {} remnants, mounted gate, item ids. Added className, per-item alt. Scrollbar-hiding style kept as plain style tag. No variants.",
-  "updatedAt": "2026-11-01T15:40:40.599Z",
+  "updatedAt": "2026-11-08T13:48:23.816Z",
   "gateOutput": "gates passed"
 }

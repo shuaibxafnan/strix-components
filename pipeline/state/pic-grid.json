@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "blob-photo-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed pic-grid -> blob-photo-grid; frame added (root h-screen centered, className merged); variants: none; responsive: already ok; no ambiguous removals",
-  "updatedAt": "2026-11-01T10:33:43.207Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.484Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/blob-photo-grid/blob-photo-grid.jsx",
+    "metaKey": "components/cards-galleries/blob-photo-grid/blob-photo-grid.json",
+    "codeSha256": "8f59bb6ad7bc8c4c11afc04c57c92277353e44106749e5849a519b95b9bffe64",
+    "publishedAt": "2026-11-08T15:28:30.329Z",
+    "codeFile": "blob-photo-grid.jsx",
+    "metaHash": "766d8ed2fe9990a3b519d4b01f1f537e5a05e5b4f782a572266cfa76930fbefb"
+  }
 }

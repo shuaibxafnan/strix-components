@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sticky-sections-collapse",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Lenis -> npm dynamic imports. Removed lenisUrl prop, loader, Lenis fallback. className added. No frame, no variants. Kept inline @font-face with fontFamily/fontFaces props (TEMPLATE 1.5), hero, outro, loader overlay.",
-  "updatedAt": "2026-11-01T13:29:19.452Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:37:03.617Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-collapse/sticky-sections-collapse.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-collapse/sticky-sections-collapse.json",
+    "codeSha256": "271411dd5bd3abb5e46cf72d87f6deee128be52488bcbf61e76635bb720e4fda",
+    "codeFile": "sticky-sections-collapse.jsx",
+    "publishedAt": "2026-11-14T11:20:29.960Z",
+    "metaHash": "9402b72c1e78fd3c0532dca0a76189c9531ff7c4e796715e1c38f785a1bafc0c"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "text-trail-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Unused navPosition prop, navOuter and navStyle maps removed. Category sliders-carousels. Gates passed; warning setTimeout without clearTimeout, timers cleared via clearTimers.",
-  "updatedAt": "2026-11-01T14:15:31.554Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T13:32:19.997Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/text-trail-slideshow/text-trail-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/text-trail-slideshow/text-trail-slideshow.json",
+    "codeSha256": "a06cf0ea8e98293b7c0e95cebb99cf8047712133c7ad03709ae0d73724148ea4",
+    "codeFile": "text-trail-slideshow.jsx",
+    "publishedAt": "2026-11-10T12:31:12.128Z",
+    "metaHash": "e4824dc07547f93fe275a12e7536f2c12ed8676ee5a15410f1efa16dfcbf4e48"
+  }
 }

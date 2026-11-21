@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "deconstructed-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed calculatequick.com credit link and dark: stroke class. Default card links changed to # (ambiguous). Added cards prop, linkLabel, color props, className. Keydown stale-closure pattern kept. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:10:57.248Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:22:10.696Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/deconstructed-carousel/deconstructed-carousel.jsx",
+    "metaKey": "components/sliders-carousels/deconstructed-carousel/deconstructed-carousel.json",
+    "codeSha256": "f7aa0b0fbf755c9e040103f59952febfc89ffe2687a8c5466d0a40f1b99b8e8c",
+    "codeFile": "deconstructed-carousel.jsx",
+    "publishedAt": "2026-11-12T16:22:09.257Z",
+    "metaHash": "15829b5ab03fce11e3fa9689157e75dc3ecc25b51fc45f595cbcf0ba1e64f7a1"
+  }
 }

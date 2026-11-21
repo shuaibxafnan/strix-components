@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-horizontal-stretch",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Tweens killed on unmount, className added. Slides are background images with no alt text. No variants.",
-  "updatedAt": "2026-11-01T12:45:34.312Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.114Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-horizontal-stretch/slideshow-horizontal-stretch.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-horizontal-stretch/slideshow-horizontal-stretch.json",
+    "codeSha256": "c7fd890ed67a8e86c84cbcc767edbe86a5a40ab82f04c08f4d648aeee9a61d7b",
+    "publishedAt": "2026-11-08T19:02:15.245Z",
+    "codeFile": "slideshow-horizontal-stretch.jsx",
+    "metaHash": "75752a9d309201d7f1b7a1311771c85a4936bb36ab8777fa8571bcdf7fed0cbf"
+  }
 }

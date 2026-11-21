@@ -175,8 +175,6 @@ const buildSpecs = (accentColor, pms) => {
 
 export default function AtmosphericDepthGallery({
   planes = DEFAULT_PLANES,
-  showLabels = true,
-  labelColor = "rgba(244,244,244,0.92)",
   fontFamily = "'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace",
   letterSpacing = "0.08em",
   className = "",
@@ -884,14 +882,6 @@ export default function AtmosphericDepthGallery({
     };
   }, []);
 
-  const activePlane = planes[activeIndex] || planes[0];
-  const activeLabel = (activePlane && activePlane.label) || {};
-  const specs = buildSpecs(
-    activePlane && activePlane.accentColor,
-    activeLabel.pms,
-  );
-  const overlayColor = activeLabel.color || labelColor;
-
   return (
     <div
       className={"relative w-full h-screen overflow-hidden " + className}
@@ -902,72 +892,6 @@ export default function AtmosphericDepthGallery({
         className="fixed top-0 left-0 w-full h-full z-0"
         style={{ touchAction: "none" }}
       />
-
-      {showLabels ? (
-        <div
-          className="fixed inset-0 z-20 pointer-events-none"
-          style={{
-            color: overlayColor,
-            opacity: ready ? 1 : 0,
-            transition: "opacity 260ms ease, color 520ms ease",
-          }}
-        >
-          <div
-            className="absolute top-1/2 grid gap-3"
-            style={{ left: "clamp(2.5rem, 8vw, 12rem)" }}
-          >
-            <p className="m-0" style={{ fontSize: "9px" }}>
-              {String(activeIndex + 1).padStart(2, "0")}
-            </p>
-            <p
-              className="m-0 whitespace-nowrap"
-              style={{ fontSize: "clamp(9px, 0.78vw, 11px)" }}
-            >
-              {activeLabel.word || "tone"}
-            </p>
-            <span
-              className="inline-block w-[18px] h-[18px] rounded-full"
-              style={{
-                backgroundColor: specs.chip,
-                boxShadow: "0 0 0 1px rgba(255,255,255,0.14)",
-              }}
-            />
-          </div>
-
-          <div
-            className="absolute top-1/2"
-            style={{
-              right: "clamp(2.5rem, 7vw, 10rem)",
-              width: "min(28vw, 360px)",
-            }}
-          >
-            <dl className="m-0 grid gap-1">
-              {[
-                ["CMYK", specs.cmyk],
-                ["RGB", specs.rgb],
-                ["HEX", specs.hex],
-                ["PMS", specs.pms],
-              ].map(([term, value]) => (
-                <div
-                  key={term}
-                  className="m-0 grid items-baseline"
-                  style={{ gridTemplateColumns: "3.5rem 1fr", gap: "0.8rem" }}
-                >
-                  <dt className="m-0" style={{ fontSize: "9px" }}>
-                    {term}
-                  </dt>
-                  <dd
-                    className="m-0"
-                    style={{ fontSize: "clamp(9px, 0.72vw, 11px)" }}
-                  >
-                    {value}
-                  </dd>
-                </div>
-              ))}
-            </dl>
-          </div>
-        </div>
-      ) : null}
     </div>
   );
 }

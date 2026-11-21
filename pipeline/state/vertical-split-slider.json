@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "vertical-split-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Comments removed (strip-comments failed, removed by script). Added className. No frame; w-screen to w-full. Responsive padding/clamp tweaks. 35% split stays side by side on mobile. Kept Google Font import. No variants.",
-  "updatedAt": "2026-11-01T15:20:29.559Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:20.085Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/vertical-split-slider/vertical-split-slider.jsx",
+    "metaKey": "components/sliders-carousels/vertical-split-slider/vertical-split-slider.json",
+    "codeSha256": "9cee8bd7891a65d601f2573f0af7caaa81972c1a94b7b8e447a98343f8298cdc",
+    "codeFile": "vertical-split-slider.jsx",
+    "publishedAt": "2026-11-15T08:24:25.567Z",
+    "metaHash": "621addb7a54a978a41f4738671426d30a306815de6a99349a941017020cd2c56"
+  }
 }

@@ -4,12 +4,21 @@
   "sourceHash": "f67478749b8aa214682371ac3f1057f7369d6815abb21706e7e4c6a208bb3881",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "magnet-cursor-grid",
+  "slug": "magnet-tab-bar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. gsap via dynamic import, listener cleanup fixed, items prop added, pre-mount placeholder removed. No variants.",
-  "updatedAt": "2026-11-01T09:38:29.483Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:53:05.519Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/magnet-tab-bar/magnet-tab-bar.jsx",
+    "metaKey": "components/cursor-effects/magnet-tab-bar/magnet-tab-bar.json",
+    "codeSha256": "b3c2e91959022fee768d631ac312cebe3d9c0f045aa8ca8ee75485819951b06b",
+    "codeFile": "magnet-tab-bar.jsx",
+    "publishedAt": "2026-11-14T11:02:06.326Z",
+    "metaHash": "6189cd61af4e0a8ed0246a414d56f531bcb67964faf600e686b8c248afcd8826"
+  }
 }

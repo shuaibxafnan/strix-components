@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "draggable-sort-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed modern-draggale-grid -> draggable-sort-grid. Header, dotted bg, demo backdrop, padding, unused isReady removed. items prop (was initialItems), color props, className added. Frame added. Responsive fix via ResizeObserver; touchAction none. Unmount kills Draggables and tweens. Items beyond cols*rows hidden; labels must be unique. No variants.",
-  "updatedAt": "2026-11-01T09:48:46.484Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:48.173Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/draggable-sort-grid/draggable-sort-grid.jsx",
+    "metaKey": "components/ui-elements/draggable-sort-grid/draggable-sort-grid.json",
+    "codeSha256": "6984ec8d6ca34c64e54a29ea633f524ce49ccff8878b9792beff24f55fcf8da2",
+    "codeFile": "draggable-sort-grid.jsx",
+    "publishedAt": "2026-11-12T15:42:15.381Z",
+    "metaHash": "1307e954c45ccc2e977c34231e7ef4ed57b7f4622c249b039cc9818aba15c70f"
+  }
 }

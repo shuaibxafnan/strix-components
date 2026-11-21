@@ -1,149 +1,114 @@
 "use client";
 
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useRef } from "react";
+
+const photo = (id) =>
+  `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&h=800&q=80`;
 
 const DEFAULT_SLIDES = [
   {
-    image:
-      "https://images.unsplash.com/photo-1725161834547-ba8a90bf5a15?auto=format&fit=crop&w=720&q=80",
-    side: "Memories & Thoughts",
-    title: "Automation",
-    subtitle: "Every layer is a decision you can still undo",
-    text: "Let this settle before you touch it again. The first pass is only a guess at the shape, and the shape is allowed to move. Work on one thing at a time, then step back far enough to lose the detail. What survives that distance is the part worth keeping.",
+    image: photo("1725161834547-ba8a90bf5a15"),
+    side: "Process",
+    title: "Draft",
+    subtitle: "The first version is only a guess",
+    text: "Start rough and leave it rough for a while. A first pass is there to find the shape, not to defend it. Come back after a break and keep only what still makes sense.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1782806007529-90a2ab4b98d9?auto=format&fit=crop&w=720&q=80",
-    side: "Random Roam",
-    title: "Machines",
-    subtitle: "Nothing here was planned, and that is the method",
-    text: "We are not teaching you a thing to copy. We are showing a technique and then getting out of the way. Use what you see rather than what you meant to see. The mistake you keep is usually the one that makes it yours.",
+    image: photo("1782806007529-90a2ab4b98d9"),
+    side: "Texture",
+    title: "Grain",
+    subtitle: "Surface tells you what it has been through",
+    text: "Look closely at the material before deciding what to do with it. Wear, scratches and uneven edges carry more detail than any clean finish. Work with them instead of covering them up.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1779877716206-f441d5d384d4?auto=format&fit=crop&w=720&q=80",
-    side: "Arbitrary Words",
-    title: "Coexistence",
-    subtitle: "Two things can hold the same frame",
-    text: "Contrast is not conflict. Put the heavy thing next to the quiet thing and let the eye decide where to rest. Do not get carried away; there is plenty of time and very little that needs deciding today.",
+    image: photo("1779877716206-f441d5d384d4"),
+    side: "Balance",
+    title: "Contrast",
+    subtitle: "One loud thing needs one quiet thing",
+    text: "Put a heavy shape beside an empty space and let the eye choose where to rest. Contrast is not conflict. It is how a frame gets a focal point without shouting.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1779862946918-a129ac57c60e?auto=format&fit=crop&w=720&q=80",
-    side: "Haunted Drift",
-    title: "Bellamio",
-    subtitle: "Take the corner of the brush and let it play",
-    text: "Back and forth, no pressure, no destination. Most of what reads as confidence is just repetition that stopped apologising. Keep going until the movement is boring, then look at what you made.",
+    image: photo("1779862946918-a129ac57c60e"),
+    side: "Tempo",
+    title: "Rhythm",
+    subtitle: "Repeat it until it becomes a pattern",
+    text: "A steady interval is the cheapest structure available. Set a beat, hold it for a while, then break it once so the break means something.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1780580940878-248a6ad4b626?auto=format&fit=crop&w=720&q=80",
-    side: "Fun Diverge",
-    title: "Pastures",
-    subtitle: "Running water is worth the trouble",
-    text: "We avoid the moving parts because they are harder to control, and then we miss the only thing that felt alive. A big shape needs a big root. Give it room before you give it detail.",
+    image: photo("1780580940878-248a6ad4b626"),
+    side: "Perspective",
+    title: "Distance",
+    subtitle: "Step back until the detail drops away",
+    text: "Stand far enough from the work to lose the small stuff. What still reads from across the room is the part worth keeping. The rest can be fixed later or left alone.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1781513747645-757fb2619e57?auto=format&fit=crop&w=720&q=80",
-    side: "Hopes & Dreams",
-    title: "Focus",
-    subtitle: "Narrow the frame until one thing is left",
-    text: "You are not there yet, so there is nothing to worry about. Mix the color, put it down, and judge it wet. Everything else is a rehearsal for a decision you will make in about four minutes.",
+    image: photo("1781513747645-757fb2619e57"),
+    side: "Space",
+    title: "Margin",
+    subtitle: "Empty space is part of the layout",
+    text: "Room around an object tells the viewer how much weight to give it. Crowding everything feels safe but flattens the page. Leave the gap and trust it.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1780163930838-1502715c3bc1?auto=format&fit=crop&w=720&q=80",
-    side: "Slow Signal",
-    title: "Latency",
-    subtitle: "Waiting is part of the composition",
-    text: "The pause between two states is where the reader catches up with you. Do not fill it. A held beat reads as intention; a rushed one reads as noise.",
+    image: photo("1780163930838-1502715c3bc1"),
+    side: "Calm",
+    title: "Stillness",
+    subtitle: "Not every frame needs movement",
+    text: "A held pause lets the viewer catch up. Fill it and the effect is gone. One quiet moment between two busy ones does more work than either of them.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=720&q=80",
-    side: "Quiet Field",
+    image: photo("1780269579991-79bc18ee6f56"),
+    side: "Repeat",
+    title: "Pattern",
+    subtitle: "Small variations keep it alive",
+    text: "Repeating a shape builds familiarity, and a slight change in each copy keeps it from going stale. Notice the one that is different and ask why it works.",
+  },
+  {
+    image: photo("1611419010196-a360856fc42f"),
+    side: "Edges",
     title: "Threshold",
-    subtitle: "Something changes when you cross it",
-    text: "Edges do the work that centres get credit for. Find the line where one material becomes another and spend your attention there. The middle can look after itself.",
+    subtitle: "Something changes at the boundary",
+    text: "Attention collects where one material meets another. Spend your effort on the line between two areas and let the middle take care of itself.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1611419010196-a360856fc42f?auto=format&fit=crop&w=720&q=80",
-    side: "Open Loop",
-    title: "Cadence",
-    subtitle: "Repeat it until it stops sounding like a trick",
-    text: "Rhythm is the cheapest structure available and almost nobody uses it deliberately. Set an interval, hold it, then break it exactly once so the break means something.",
-  },
-  {
-    image:
-      "https://images.unsplash.com/photo-1777902609361-a8b8b7a697fb?auto=format&fit=crop&w=720&q=80",
-    side: "Late Light",
+    image: photo("1777902609361-a8b8b7a697fb"),
+    side: "Subtract",
     title: "Residue",
-    subtitle: "What is left after the obvious is removed",
-    text: "Strip the parts that were only there to reassure you. Whatever still holds together afterwards is the actual idea, and it is usually smaller and better than the version you defended.",
+    subtitle: "What is left after the extras are gone",
+    text: "Remove everything that was only there for reassurance. If the idea still holds together it is the real one, and it is usually smaller than the version you started with.",
   },
   {
-    image:
-      "https://images.unsplash.com/photo-1777947085284-d454d1aa2f40?auto=format&fit=crop&w=720&q=80",
-    side: "Long Exposure",
+    image: photo("1777947085284-d454d1aa2f40"),
+    side: "Time",
     title: "Patience",
-    subtitle: "Leave the shutter open on purpose",
-    text: "Some things only appear if you refuse to hurry them. Let the movement accumulate, accept the blur, and read the result as a record of time rather than a failure of sharpness.",
+    subtitle: "Some things only show up if you wait",
+    text: "Leave the shutter open and let motion build up on its own. Accept the blur and read it as a record of time, not a mistake in sharpness.",
   },
 ];
 
-const DEFAULT_CHARS = [
-  "$",
-  "%",
-  "#",
-  "&",
-  "=",
-  "*",
-  "a",
-  "b",
-  "c",
-  "d",
-  "e",
-  "f",
-  "g",
-  "h",
-  "i",
-  "j",
-  "k",
-  "l",
-  "m",
-  "n",
-  "o",
-  "p",
-  "q",
-  "r",
-  "s",
-  "t",
-  "u",
-  "v",
-  "w",
-  "x",
-  "y",
-  "z",
-  ".",
-  ":",
-  ",",
-  "^",
-];
+const DEFAULT_CHARS = "$%#&=*abcdefghijklmnopqrstuvwxyz.:,^".split("");
+
+const FRAME =
+  "mx-auto w-full max-w-[max(10rem,calc((var(--h)_-_20rem)*var(--ar)))]";
+
+const NAV =
+  "absolute z-[1000] m-0 flex h-12 w-12 items-center justify-center rounded-full border border-[color-mix(in_srgb,var(--nav-fg)_25%,transparent)] bg-[color-mix(in_srgb,var(--nav-bg)_72%,transparent)] p-0 text-[color:var(--nav-fg)] shadow-[0_8px_24px_rgba(0,0,0,0.45)] backdrop-blur-md transition-all duration-700 ease-[cubic-bezier(0.7,0,0.3,1)] hover:bg-[color:var(--nav-fg)] hover:text-[color:var(--nav-bg)] motion-reduce:transition-none group-data-[preview=open]/stage:opacity-0 group-data-[preview=open]/stage:duration-[400ms]";
+
+const pad = (n) => String(n).padStart(2, "0");
 
 export default function DiagonalSlideshow({
   slides = DEFAULT_SLIDES,
   bgColor = "#0c0c0c",
   textColor = "#f1f1f1",
   decoColor = "#141414",
-  sideColor = "#353535",
-  fontFamily = 'Futura, "Futura PT", "Trebuchet MS", sans-serif',
+  sideColor = "#8a8a8a",
+  navBgColor = "#0c0c0c",
+  navColor = "#f1f1f1",
+  fontFamily = "Outfit",
   height = "100vh",
-  columnWidth = 27,
-  columnGap = 9.5,
-  imageHeight = 80,
-  slidePaddingTop = 10,
+  columnWidth = 30,
+  mobileColumnWidth = 72,
+  imageAspect = 1,
+  mobilePeek = 0.14,
   slidePaddingBottom = 7,
   offsetDivisor = 3,
   exitRotation = 30,
@@ -169,7 +134,8 @@ export default function DiagonalSlideshow({
   contentRight = 7.5,
   contentColumns = 2,
   contentTitleSize = "7vw",
-  slideTitleSize = "3.25rem",
+  slideTitleSize = "3rem",
+  slideTitleSizeMobile = "2rem",
   scrambleChars = DEFAULT_CHARS,
   scrambleMinDelay = 50,
   scrambleMaxDelay = 500,
@@ -181,7 +147,6 @@ export default function DiagonalSlideshow({
   closeLabel = "Close details",
   className = "",
 }) {
-  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
   const rootRef = useRef(null);
 
   useEffect(() => {
@@ -246,7 +211,7 @@ export default function DiagonalSlideshow({
           const out = [];
           for (const ch of raw) {
             const span = document.createElement("span");
-            span.className = "ds-letter";
+            span.className = "inline-block opacity-0";
             span.textContent = ch === " " ? "\u00A0" : ch;
             span.dataset.initial = span.textContent;
             el.appendChild(span);
@@ -317,35 +282,50 @@ export default function DiagonalSlideshow({
           }
           calcTransforms() {
             const d = offsetDivisor;
+            const w = this.width;
+            const h = this.height;
+            const mobile = winsize.width < 768;
+            const peekX = winsize.width / 2 + w / 2 - w * mobilePeek;
+            const peekY = h * 0.3;
             this.transforms = [
               {
-                x: -1 * (winsize.width / 2 + this.width),
-                y: -1 * (winsize.height / 2 + this.height),
+                x: -1 * (winsize.width / 2 + w),
+                y: -1 * (winsize.height / 2 + h),
                 rotation: -exitRotation,
               },
-              {
-                x: -1 * (winsize.width / 2 - this.width / d),
-                y: -1 * (winsize.height / 2 - this.height / d),
-                rotation: 0,
-              },
+              mobile
+                ? { x: -peekX, y: -peekY, rotation: 0 }
+                : {
+                  x: -1 * (winsize.width / 2 - w / d),
+                  y: -1 * (winsize.height / 2 - h / d),
+                  rotation: 0,
+                },
               { x: 0, y: 0, rotation: 0 },
+              mobile
+                ? { x: peekX, y: peekY, rotation: 0 }
+                : {
+                  x: winsize.width / 2 - w / d,
+                  y: winsize.height / 2 - h / d,
+                  rotation: 0,
+                },
               {
-                x: winsize.width / 2 - this.width / d,
-                y: winsize.height / 2 - this.height / d,
-                rotation: 0,
-              },
-              {
-                x: winsize.width / 2 + this.width,
-                y: winsize.height / 2 + this.height,
+                x: winsize.width / 2 + w,
+                y: winsize.height / 2 + h,
                 rotation: exitRotation,
               },
-              {
-                x:
-                  -1 *
-                  (winsize.width / 2 - this.width / 2 - winsize.width * 0.075),
-                y: 0,
-                rotation: 0,
-              },
+              mobile
+                ? {
+                  x: 0,
+                  y: -1 * (winsize.height / 2 - h / 2 - 64),
+                  rotation: 0,
+                }
+                : {
+                  x:
+                    -1 *
+                    (winsize.width / 2 - w / 2 - winsize.width * 0.075),
+                  y: 0,
+                  rotation: 0,
+                },
             ];
           }
           initEvents() {
@@ -473,12 +453,12 @@ export default function DiagonalSlideshow({
                 startAt:
                   settings.from !== undefined
                     ? {
-                        x: this.transforms[settings.from + 2].x,
-                        y: this.transforms[settings.from + 2].y,
-                        rotationX: 0,
-                        rotationY: 0,
-                        rotationZ: this.transforms[settings.from + 2].rotation,
-                      }
+                      x: this.transforms[settings.from + 2].x,
+                      y: this.transforms[settings.from + 2].y,
+                      rotationX: 0,
+                      rotationY: 0,
+                      rotationZ: this.transforms[settings.from + 2].rotation,
+                    }
                     : {},
                 x: this.transforms[settings.position + 2].x,
                 y: this.transforms[settings.position + 2].y,
@@ -807,7 +787,7 @@ export default function DiagonalSlideshow({
 
         gsap.set(root, { autoAlpha: 1 });
       })
-      .catch(() => {});
+      .catch(() => { });
 
     return () => {
       disposed = true;
@@ -846,73 +826,39 @@ export default function DiagonalSlideshow({
     disassembleStep,
     loop,
     initialSlide,
-    imageHeight,
+    imageAspect,
     columnWidth,
-    columnGap,
+    mobileColumnWidth,
+    mobilePeek,
   ]);
 
-  const scope = `ds-${uid}`;
+  const total = slides.length;
 
-  const css = `
-.${scope} { font-family: ${fontFamily}; color: ${textColor}; background-color: ${bgColor}; }
-.${scope} .ds-stage {
-  display: grid;
-  grid-template-rows: 100%;
-  grid-template-columns: ${columnWidth}% ${columnWidth}% ${columnWidth}%;
-  grid-column-gap: ${columnGap}%;
-  grid-template-areas: '... slide ...';
-  justify-content: center;
-}
-.${scope} .ds-slide { grid-area: slide; padding: ${slidePaddingTop}vh 0 ${slidePaddingBottom}vh; }
-.${scope} .ds-deco {
-  grid-area: slide;
-  background: ${decoColor};
-  height: ${imageHeight}%;
-  align-self: center;
-  margin: -40px 0 0 0;
-  right: -20px;
-}
-.${scope} .ds-img-wrap { height: ${imageHeight}%; top: ${(100 - imageHeight) / 2}%; opacity: 0; pointer-events: none; }
-.${scope} .ds-slide[data-state="current"] .ds-img-wrap,
-.${scope} .ds-slide[data-state="visible"] .ds-img-wrap { pointer-events: auto; }
-.${scope} .ds-slide[data-state="current"] { pointer-events: auto; }
-.${scope} .ds-title-wrap, .${scope} .ds-side { opacity: 0; pointer-events: none; }
-.${scope} .ds-title { font-size: ${slideTitleSize}; }
-.${scope} .ds-side {
-  color: ${sideColor};
-  writing-mode: vertical-rl;
-  transform: rotate(180deg);
-}
-.${scope} .ds-letter { display: inline-block; opacity: 0; }
-.${scope} .ds-stage[data-preview="open"] .ds-slide { cursor: default; }
-.${scope} .ds-stage[data-preview="open"] .ds-nav { opacity: 0; transition-duration: 0.4s; }
-.${scope} .ds-stage[data-preview="open"] .ds-nav--next { transform: translate3d(100%, 100%, 0); }
-.${scope} .ds-stage[data-preview="open"] .ds-nav--prev { transform: translate3d(-100%, -100%, 0); }
-.${scope} .ds-content-item { width: 100%; right: 0; padding: 10vh 5vw; overflow: auto; }
-.${scope} .ds-content-item[data-state="current"] { pointer-events: auto; }
-.${scope} .ds-content-item[data-state="current"] ~ .ds-close { pointer-events: auto; }
-.${scope} .ds-c-title, .${scope} .ds-c-subtitle, .${scope} .ds-c-number,
-.${scope} .ds-c-text, .${scope} .ds-close { opacity: 0; }
-@media screen and (min-width: 53em) {
-  .${scope} .ds-title-wrap, .${scope} .ds-side { margin-left: -1.85rem; }
-  .${scope} .ds-content-item {
-    width: ${contentWidth}%;
-    right: ${contentRight}%;
-    padding: calc(10vh + 5rem) 0 ${slidePaddingBottom}vh;
-    overflow: visible;
-  }
-  .${scope} .ds-close { left: ${100 - contentWidth - contentRight - 0.5}%; top: calc(10vh + 1rem); }
-  .${scope} .ds-c-number { position: absolute; bottom: ${slidePaddingBottom}vh; right: 0; font-size: 2rem; }
-  .${scope} .ds-c-title { font-size: ${contentTitleSize}; }
-  .${scope} .ds-c-text { column-count: ${contentColumns}; column-gap: 2rem; max-width: 600px; text-align: justify; }
-}
-@media (prefers-reduced-motion: reduce) {
-  .${scope} .ds-nav { transition: none; }
-}
-`;
+  const rootStyle = {
+    height,
+    color: textColor,
+    backgroundColor: bgColor,
+    fontFamily: `"${fontFamily}", sans-serif`,
+    "--h": height,
+    "--ar": imageAspect,
+    "--col-d": `${columnWidth}%`,
+    "--col-m": `${mobileColumnWidth}%`,
+    "--pb": `${slidePaddingBottom}vh`,
+    "--c-w": `${contentWidth}%`,
+    "--c-r": `${contentRight}%`,
+    "--c-cols": contentColumns,
+    "--c-ts": contentTitleSize,
+    "--c-pt": `calc(4rem + ${mobileColumnWidth}vw / ${imageAspect} + 1.5rem)`,
+    "--close-l": `${100 - contentWidth - contentRight - 0.5}%`,
+    "--st": slideTitleSize,
+    "--st-m": slideTitleSizeMobile,
+    "--side": sideColor,
+    "--nav-bg": navBgColor,
+    "--nav-fg": navColor,
+  };
 
   const navArrow = (
-    <svg viewBox="0 0 408 408" className="block w-6 h-6 fill-current">
+    <svg viewBox="0 0 408 408" className="block h-5 w-5 fill-current">
       <polygon points="204 0 168.3 35.7 311.1 178.5 0 178.5 0 229.5 311.1 229.5 168.3 372.3 204 408 408 204" />
     </svg>
   );
@@ -920,70 +866,74 @@ export default function DiagonalSlideshow({
   return (
     <div
       ref={rootRef}
-      className={`${scope} relative w-full overflow-hidden ${className}`}
-      style={{ height }}
+      className={`relative w-full overflow-hidden ${className}`}
+      style={rootStyle}
     >
-      <style dangerouslySetInnerHTML={{ __html: css }} />
+      <link
+        rel="stylesheet"
+        href={`https://fonts.googleapis.com/css2?family=${fontFamily.replace(/ /g, "+")}:wght@400;500;700&display=swap`}
+      />
 
       <div
         data-ds="stage"
         data-preview="closed"
-        className="ds-stage relative w-full h-full overflow-hidden"
+        className="group/stage relative grid h-full w-full grid-cols-[1fr_var(--col)_1fr] grid-rows-[100%] overflow-hidden [--col:var(--col-m)] md:[--col:var(--col-d)]"
       >
-        <div data-ds="deco" className="ds-deco relative w-full" />
+        <div
+          data-ds="deco"
+          className={`relative -right-5 col-start-2 row-start-1 -mt-10 self-center [aspect-ratio:var(--ar)] ${FRAME}`}
+          style={{ backgroundColor: decoColor }}
+        />
 
         {slides.map((slide, i) => (
           <div
             key={i}
             data-ds="slide"
             data-state="idle"
-            className="ds-slide relative flex h-full w-full cursor-pointer flex-col justify-between pointer-events-none"
+            className="group/slide pointer-events-none relative col-start-2 row-start-1 flex h-full w-full cursor-pointer items-center justify-center group-data-[preview=open]/stage:cursor-default"
           >
-            <div
-              data-ds="img-wrap"
-              className="ds-img-wrap absolute left-0 z-[100] w-full overflow-hidden"
-            >
+            <div className={`relative ${FRAME}`}>
               <div
-                data-ds="img"
-                className="absolute left-0 top-0 h-full w-full bg-cover bg-center pointer-events-none scale-[1.01]"
-                style={{ backgroundImage: `url(${slide.image})` }}
-                role="img"
-                aria-label={slide.title}
-              />
-            </div>
-
-            {showSideLabel ? (
-              <div
-                data-ds="side"
-                className="ds-side relative z-[1000] hidden md:block text-sm tracking-wide"
+                data-ds="img-wrap"
+                className="pointer-events-none relative z-[100] w-full overflow-hidden opacity-0 [aspect-ratio:var(--ar)] group-data-[state=current]/slide:pointer-events-auto group-data-[state=visible]/slide:pointer-events-auto"
               >
-                {slide.side}
+                <div
+                  data-ds="img"
+                  className="pointer-events-none absolute left-0 top-0 h-full w-full scale-[1.01] bg-cover bg-center"
+                  style={{ backgroundImage: `url(${slide.image})` }}
+                  role="img"
+                  aria-label={slide.title}
+                />
               </div>
-            ) : (
-              <div data-ds="side" className="ds-side hidden" />
-            )}
 
-            <div
-              data-ds="title-wrap"
-              className="ds-title-wrap relative z-[1000] w-full self-end"
-            >
-              {showNumbers && (
-                <span
-                  data-ds="number"
-                  className="block text-3xl font-bold before:mr-4 before:inline-block before:content-['—']"
+              <div className="pointer-events-none absolute left-0 top-full z-[1000] w-full pt-4 md:pt-6">
+                <div
+                  data-ds="side"
+                  className={`text-[0.7rem] font-medium uppercase tracking-[0.22em] text-[color:var(--side)] opacity-0 ${showSideLabel ? "block" : "hidden"}`}
                 >
-                  {i + 1}
-                </span>
-              )}
-              <h3
-                data-ds="title"
-                className="ds-title hidden md:block m-0 mb-1 leading-none"
-              >
-                {slide.title}
-              </h3>
-              <h4 className="hidden md:block m-0 min-h-[50px] text-base font-normal">
-                {slide.subtitle}
-              </h4>
+                  {slide.side}
+                </div>
+
+                <div data-ds="title-wrap" className="relative mt-2 opacity-0">
+                  {showNumbers && (
+                    <span
+                      data-ds="number"
+                      className="absolute right-0 top-1 text-xs tabular-nums tracking-[0.18em] text-[color:var(--side)]"
+                    >
+                      {pad(i + 1)} / {pad(total)}
+                    </span>
+                  )}
+                  <h3
+                    data-ds="title"
+                    className="m-0 pr-16 text-[length:var(--st-m)] font-medium leading-none md:text-[length:var(--st)]"
+                  >
+                    {slide.title}
+                  </h3>
+                  <h4 className="m-0 mt-2 text-sm font-normal leading-snug opacity-70 md:text-base">
+                    {slide.subtitle}
+                  </h4>
+                </div>
+              </div>
             </div>
           </div>
         ))}
@@ -995,7 +945,7 @@ export default function DiagonalSlideshow({
               data-ds="nav"
               data-dir="prev"
               aria-label={prevLabel}
-              className="ds-nav ds-nav--prev absolute left-4 top-4 z-[1000] m-0 flex h-12 w-12 items-center justify-center border-0 bg-transparent p-0 text-current transition-[transform,opacity] duration-700 [transition-timing-function:cubic-bezier(0.7,0,0.3,1)]"
+              className={`${NAV} left-4 top-4 md:left-8 md:top-8 group-data-[preview=open]/stage:-translate-x-full group-data-[preview=open]/stage:-translate-y-full`}
             >
               <span className="block -rotate-[135deg]">{navArrow}</span>
             </button>
@@ -1004,7 +954,7 @@ export default function DiagonalSlideshow({
               data-ds="nav"
               data-dir="next"
               aria-label={nextLabel}
-              className="ds-nav ds-nav--next absolute bottom-4 right-4 z-[1000] m-0 flex h-12 w-12 items-center justify-center border-0 bg-transparent p-0 text-current transition-[transform,opacity] duration-700 [transition-timing-function:cubic-bezier(0.7,0,0.3,1)]"
+              className={`${NAV} bottom-4 right-4 md:bottom-8 md:right-8 group-data-[preview=open]/stage:translate-x-full group-data-[preview=open]/stage:translate-y-full`}
             >
               <span className="block rotate-45">{navArrow}</span>
             </button>
@@ -1019,29 +969,29 @@ export default function DiagonalSlideshow({
               key={i}
               data-ds="content-item"
               data-state="idle"
-              className="ds-content-item pointer-events-none absolute top-0 h-full"
+              className="peer pointer-events-none absolute right-0 top-0 h-full w-full overflow-auto px-[5vw] pb-[10vh] pt-[var(--c-pt)] data-[state=current]:pointer-events-auto md:right-[var(--c-r)] md:w-[var(--c-w)] md:overflow-visible md:px-0 md:pb-[var(--pb)] md:pt-[calc(10vh_+_5rem)]"
             >
               <span
                 data-ds="c-number"
-                className="ds-c-number font-bold before:mr-4 before:inline-block before:content-['—']"
+                className="mb-2 block text-sm font-medium tabular-nums tracking-[0.18em] text-[color:var(--side)] opacity-0 md:absolute md:bottom-[var(--pb)] md:right-0 md:mb-0 md:text-[2rem]"
               >
-                {i + 1}
+                {pad(i + 1)} / {pad(total)}
               </span>
               <h3
                 data-ds="c-title"
-                className="ds-c-title my-2 text-3xl leading-none"
+                className="my-2 break-words text-3xl font-medium leading-none opacity-0 md:text-[length:var(--c-ts)]"
               >
                 {slide.title}
               </h3>
               <h4
                 data-ds="c-subtitle"
-                className="ds-c-subtitle mb-2 text-base font-normal md:mb-[7.5vh] md:text-lg"
+                className="mb-4 text-base font-normal text-[color:var(--side)] opacity-0 md:mb-[7.5vh] md:text-lg"
               >
                 {slide.subtitle}
               </h4>
               <div
                 data-ds="c-text"
-                className="ds-c-text text-sm leading-relaxed"
+                className="text-sm leading-relaxed opacity-0 md:max-w-[600px] md:gap-x-8 md:text-left md:[column-count:var(--c-cols)]"
               >
                 {slide.text}
               </div>
@@ -1051,7 +1001,7 @@ export default function DiagonalSlideshow({
             type="button"
             data-ds="close"
             aria-label={closeLabel}
-            className="ds-close pointer-events-none absolute left-4 top-4 m-0 border-0 bg-transparent p-0 text-current outline-none"
+            className="pointer-events-none absolute left-4 top-4 m-0 border-0 bg-transparent p-0 text-current opacity-0 outline-none peer-data-[state=current]:pointer-events-auto md:left-[var(--close-l)] md:top-[calc(10vh_+_1rem)]"
           >
             <svg viewBox="0 0 54 24" className="block w-8 fill-current">
               <path d="M.42 11.158L12.38.256c.333-.27.696-.322 1.09-.155.395.166.593.467.593.903v6.977h38.87c.29 0 .53.093.716.28.187.187.28.426.28.716v5.98c0 .29-.093.53-.28.716a.971.971 0 0 1-.716.28h-38.87v6.977c0 .416-.199.717-.592.903-.395.167-.759.104-1.09-.186L.42 12.62a1.018 1.018 0 0 1 0-1.462z" />

@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "specular-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category ui-elements. Needs WebGL2. Canvas overflows 24px, clipped by overflow hidden parent. Needs dark/colorful bg. Reduced-motion disables orbit.",
-  "updatedAt": "2026-11-01T13:07:39.681Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.252Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/specular-button/specular-button.jsx",
+    "metaKey": "components/ui-elements/specular-button/specular-button.json",
+    "codeSha256": "a2438840a5e75c5b2adea439583bb1fffb6dfcfe400a21ca84b2bbbd188615b6",
+    "publishedAt": "2026-11-07T18:22:43.092Z",
+    "codeFile": "specular-button.jsx",
+    "metaHash": "d7d40c9af7bbe291496af4e9f4214539fee96f9f5bfb24345988c078bab523d6"
+  }
 }

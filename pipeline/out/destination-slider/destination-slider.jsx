@@ -192,10 +192,10 @@ export default function DestinationSlider({
 
   return (
     <div
-      className={`w-full overflow-x-hidden text-[1.125rem] font-normal leading-[1.6] ${className}`}
+      className={`w-full min-h-screen flex items-center justify-center overflow-x-hidden text-[1.125rem] font-normal leading-[1.6] ${className}`}
       style={{ backgroundColor, color: mutedColor }}
     >
-      <main className="px-5 md:px-10 pt-5 md:pt-6">
+      <main className="w-full px-5 md:px-10 py-5 md:py-6">
         <div className="max-w-6xl mx-auto">
           <ul className="list-none m-0 p-0">
             {slides.map((slide, i) => (

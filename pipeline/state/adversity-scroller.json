@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "adversity-scroller",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loaders -> npm imports (gsap, lenis, imagesloaded); dropped unused jQuery; gsap.context revert on unmount; className prop; demo heading removed (heading defaults to []). Gates passed.",
-  "updatedAt": "2026-10-31T19:46:47.773Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:24.700Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/adversity-scroller/adversity-scroller.jsx",
+    "metaKey": "components/text-effects/adversity-scroller/adversity-scroller.json",
+    "codeSha256": "ee52312a68fdfb68af4deaa6cf0cbdb44eb24800f63650576f075a0ee9555eab",
+    "publishedAt": "2026-11-08T08:46:59.924Z",
+    "codeFile": "adversity-scroller.jsx",
+    "metaHash": "b1ea533e0844c1135a1724e2b61fdf149198371e2b866573a7594cdc5dcb23a7"
+  }
 }

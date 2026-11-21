@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "flip-tab-showcase",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Already template-compliant; comments stripped only. Category ui-elements. Pill tuned for dark backgrounds. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:09:17.063Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:14.716Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/flip-tab-showcase/flip-tab-showcase.jsx",
+    "metaKey": "components/ui-elements/flip-tab-showcase/flip-tab-showcase.json",
+    "codeSha256": "a99c0a02566b0a5b3f91aeccba7661515990c64174b2b9ac10d8ae964e3d8d18",
+    "codeFile": "flip-tab-showcase.jsx",
+    "publishedAt": "2026-11-15T12:03:22.984Z",
+    "metaHash": "44bf66d3e35a5b8e615285de23276681975baf7a1747817464561c4acbaf2064"
+  }
 }

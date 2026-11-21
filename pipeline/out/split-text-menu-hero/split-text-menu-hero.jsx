@@ -294,12 +294,12 @@ export default function SplitTextMenuHero({
             <Fragment key={index}>
               <div className="flex flex-1 items-center">
                 <div
-                  className={`relative flex w-full items-center gap-[4vh] ${index % 2 === 0 ? "justify-start" : "justify-end"
+                  className={`relative flex w-full items-center gap-[2.5vw] sm:gap-[4vh] ${index % 2 === 0 ? "justify-start" : "justify-end"
                     }`}
                 >
                   <div
                     ref={(el) => (imageWrapperRefs.current[2 * index] = el)}
-                    className="relative hidden w-[17vh] flex-none overflow-hidden rounded-md [aspect-ratio:3/2] sm:block"
+                    className="relative block w-[16vw] flex-none overflow-hidden rounded-md [aspect-ratio:3/2] sm:w-[17vh]"
                   >
                     <img
                       ref={(el) => (imageRefs.current[2 * index] = el)}
@@ -318,7 +318,7 @@ export default function SplitTextMenuHero({
                       href={item.href}
                       onMouseEnter={() => apiRef.current?.bottomHover(index, true)}
                       onMouseLeave={() => apiRef.current?.bottomHover(index, false)}
-                      className="relative flex-none overflow-hidden text-[6vh] italic leading-[1.15] no-underline [font-family:var(--font-display)] [text-shadow:0_1.15em_0_var(--accent)] sm:text-[7.5vh]"
+                      className="relative flex-none overflow-hidden text-[min(6vh,9vw)] italic leading-[1.15] no-underline [font-family:var(--font-display)] [text-shadow:0_1.15em_0_var(--accent)] sm:text-[7.5vh]"
                     >
                       {item.label}
                     </a>
@@ -326,7 +326,7 @@ export default function SplitTextMenuHero({
 
                   <div
                     ref={(el) => (imageWrapperRefs.current[2 * index + 1] = el)}
-                    className="relative hidden w-[17vh] flex-none overflow-hidden rounded-md [aspect-ratio:3/2] sm:block"
+                    className="relative block w-[16vw] flex-none overflow-hidden rounded-md [aspect-ratio:3/2] sm:w-[17vh]"
                   >
                     <img
                       ref={(el) => (imageRefs.current[2 * index + 1] = el)}

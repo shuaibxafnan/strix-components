@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-tilt-spin",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline killed on unmount, className added, smaller mobile nav offsets. No variants.",
-  "updatedAt": "2026-11-01T12:50:43.151Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.504Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-tilt-spin/slideshow-tilt-spin.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-tilt-spin/slideshow-tilt-spin.json",
+    "codeSha256": "86053d84d853c3a748b7170b4be04073975b03eeac3a71bbd2af2b75e001603a",
+    "publishedAt": "2026-11-08T19:04:05.676Z",
+    "codeFile": "slideshow-tilt-spin.jsx",
+    "metaHash": "88ca67d8e9307f7b3fe39e1d196b1628b7c4cb0509e2e6f60e4be7609c469631"
+  }
 }

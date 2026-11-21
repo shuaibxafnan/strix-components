@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "paper-crumble",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Three.js client-only; needs src image, CORS for cross-origin. Fixed sceneHeight 560px. touch-none blocks scroll over paper. releaseBehavior (restore, creased, stay) documented as variants; creased and stay descriptions not fully verified.",
-  "updatedAt": "2026-11-01T10:21:18.354Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.861Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/paper-crumble/paper-crumble.jsx",
+    "metaKey": "components/ui-elements/paper-crumble/paper-crumble.json",
+    "codeSha256": "eb3907c6f0449049a6efd5984a7cc568e84c821c5fc17358af4c414e917c7c65",
+    "publishedAt": "2026-11-07T18:12:00.513Z",
+    "codeFile": "paper-crumble.jsx",
+    "metaHash": "945cce772c561a9e9eae72eb12f10dfa74803e002b3b83d05eea3617e42618c3"
+  }
 }

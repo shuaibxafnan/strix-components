@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "true-focus",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category text-effects. Variants via focusStyle. Depends on motion; 3rem word size hardcoded; needs 2+ words to cycle.",
-  "updatedAt": "2026-11-01T15:14:54.413Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.530Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/true-focus/true-focus.jsx",
+    "metaKey": "components/text-effects/true-focus/true-focus.json",
+    "codeSha256": "d84ceb0930e0fbc1cab20b5befa1e550d583b1ea9e1be17564b51a8937f91132",
+    "publishedAt": "2026-11-07T18:26:44.176Z",
+    "codeFile": "true-focus.jsx",
+    "metaHash": "3e4aba92d9205d41bd6121c129d628bc426b4870820d00111b259d7d52ae7cea"
+  }
 }

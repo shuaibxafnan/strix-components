@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "elastic-grid-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loadScript replaced by dynamic npm imports (gsap, ScrollTrigger, ScrollSmoother, imagesloaded); added className. ScrollSmoother takeover and 10rem grid padding in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:38:40.824Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:29:05.903Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/elastic-grid-scroll/elastic-grid-scroll.jsx",
+    "metaKey": "components/cards-galleries/elastic-grid-scroll/elastic-grid-scroll.json",
+    "codeSha256": "113370d4df13ea50055dc4fdd69cafee98807b0ce96861875bb10009b83bb31e",
+    "codeFile": "elastic-grid-scroll.jsx",
+    "publishedAt": "2026-11-12T16:29:03.443Z",
+    "metaHash": "15b2f5357676073a7d1906aed6d2eab318a5cca4dd28c2a07237e63226a53378"
+  }
 }

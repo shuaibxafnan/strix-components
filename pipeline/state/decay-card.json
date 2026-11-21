@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "decay-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs WebGL2, else plain img; image needs CORS; fixed pixel size; canvas bleeds 24%; global window pointermove; window scope weak on touch.",
-  "updatedAt": "2026-11-01T06:09:37.759Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.244Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/decay-card/decay-card.jsx",
+    "metaKey": "components/cards-galleries/decay-card/decay-card.json",
+    "codeSha256": "75f8d5b9a9cf4d5bbbb8b9fea01f60458a32e9fdcc6d000e07e6b61156180542",
+    "publishedAt": "2026-11-07T17:47:57.219Z",
+    "codeFile": "decay-card.jsx",
+    "metaHash": "018f087c82889551b6618fd88b1d9983bb3572a3a68edb83518c10f57cb33045"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "climbing-card-swiper",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN swiper script/link injection -> dynamic import of npm swiper (core, EffectCoverflow, CSS); Swiper options unchanged; className prop. Google Fonts links kept. Gates passed.",
-  "updatedAt": "2026-11-01T05:06:46.963Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.944Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/climbing-card-swiper/climbing-card-swiper.jsx",
+    "metaKey": "components/sliders-carousels/climbing-card-swiper/climbing-card-swiper.json",
+    "codeSha256": "3f8828b4445e7b4ebe47a887c1de3ac7f10d066044b60b3735bac52defe3011b",
+    "codeFile": "climbing-card-swiper.jsx",
+    "publishedAt": "2026-11-14T17:50:15.373Z",
+    "metaHash": "fe23aeb4c6801dc8baf7398afd9bc98a8ece3d7983b88b6e43aa73485233350b"
+  }
 }

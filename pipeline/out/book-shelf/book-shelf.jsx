@@ -8,43 +8,43 @@ const cover = (id) =>
 const DEFAULT_BOOKS = [
   {
     index: "0",
-    title: "The Complete Works",
+    title: "Quiet Machines",
     coverSrc: cover("1759458856846-097935f54111"),
-    coverAlt: "Dieter Rams: The Complete Works",
-    descTitle: "Dieter Rams: The Complete Works",
-    author: "by Klaus Klemp",
+    coverAlt: "Quiet Machines book cover",
+    descTitle: "Quiet Machines",
+    author: "by Mara Ellison",
     description:
-      "From legendary music producer Rick Rubin comes a profound guide to the powerful source of creative inspiration. The Creative Act is a beautiful and generous course of study that illuminates the path of the artist as a road we all can follow.",
+      "A short history of everyday objects built to disappear into daily life. Each chapter follows one tool from first sketch to finished shelf and asks what its designer chose to leave out.",
   },
   {
     index: "1",
-    title: "Simple Living",
+    title: "Slow Mornings",
     coverSrc: cover("1533387520709-752d83de3630"),
-    coverAlt: "Zen: The Art of Simple Living",
-    descTitle: "Zen: The Art of Simple Living",
-    author: "by Shunmyo Masuno",
+    coverAlt: "Slow Mornings book cover",
+    descTitle: "Slow Mornings",
+    author: "by Haruto Sato",
     description:
-      "Drawing on centuries of wisdom, renowned Zen Buddhist priest Shunmyo Masuno applies the essence of Zen to modern life. Through simple, practical lessons, discover how a few minutes a day can transform your life and bring happiness and fulfillment.",
+      "Small routines for starting the day without a screen. Short essays and simple exercises show how a few unhurried minutes can change the shape of everything that follows.",
   },
   {
     index: "2",
-    title: "Ten Principles for Good Design",
+    title: "The Making of Things",
     coverSrc: cover("1752150127767-77bccbed07e2"),
-    coverAlt: "Dieter Rams: Ten Principles for Good Design",
-    descTitle: "Dieter Rams: Ten Principles for Good Design",
-    author: "by Dieter Rams",
+    coverAlt: "The Making of Things book cover",
+    descTitle: "The Making of Things",
+    author: "by Elena Voss",
     description:
-      "The definitive resource for designers at all levels. This comprehensive guide covers Dieter Rams' famous ten principles for good design, providing essential knowledge for creating functional, aesthetic, and long-lasting design solutions.",
+      "A practical guide to turning rough ideas into finished work. It covers sketching, prototyping and critique, with worked examples from furniture, typography and software.",
   },
 ];
 
 const SIDE_BOOK = {
   index: "side",
-  title: "Design Systems",
-  descTitle: "Design Systems",
-  author: "A Practical Guide",
+  title: "Field Notes",
+  descTitle: "Field Notes",
+  author: "A Working Journal",
   description:
-    "A comprehensive guide to creating, documenting, and maintaining design systems. This book covers the essential elements of design systems, from typography and color to components and patterns, helping teams build cohesive and scalable product experiences.",
+    "A pocket journal for collecting observations, measurements and half-formed ideas. Write down what you notice, then come back later to see which notes grew into projects.",
 };
 
 const SHADOW_BLOB =
@@ -129,7 +129,11 @@ export default function BookShelf({
           );
 
           if (shadowEl) {
-            tl.to(shadowEl, { width: 130, opacity: 0.8 }, 0);
+            tl.to(
+              shadowEl,
+              { width: refs.image.offsetWidth * 0.8125, opacity: 0.8 },
+              0,
+            );
           }
 
           tl.to(refs.effect, { marginLeft: 10 }, 0);
@@ -244,6 +248,10 @@ export default function BookShelf({
     animateDescIn(key);
   };
 
+  const activate = (key) => {
+    if (key !== activeKeyRef.current) handleBookEnter(key);
+  };
+
   const handleShelfLeave = () => {
     const gsap = gsapRef.current;
     if (!gsap) return;
@@ -266,11 +274,14 @@ export default function BookShelf({
     animateDescIn(defaultKey);
   };
 
+  const itemCount = books.length + (sideBook ? 1 : 0);
+  const availWidth = `calc((100vw - 2rem - ${sideBook ? 30 : 0}px - ${Math.max(itemCount - 1, 0) * 12}px) / ${Math.max(books.length, 1)})`;
+
   const cssVars = {
     "--font": `"${fontFamily}", sans-serif`,
     "--shelf-w": shelfMaxWidth,
-    "--book-h": `${bookHeight}px`,
-    "--book-w": `${bookWidth}px`,
+    "--book-w-m": `min(${bookWidth}px, ${availWidth})`,
+    "--book-h-m": `calc(var(--book-w-m) * ${bookHeight / bookWidth})`,
     "--bg-color": backgroundColor,
     "--text-color": textColor,
     "--title-color": titleColor,
@@ -284,7 +295,7 @@ export default function BookShelf({
 
   return (
     <div
-      className={`relative flex h-screen w-full items-center justify-center overflow-hidden bg-[var(--bg-color)] font-[family-name:var(--font)] tracking-[-0.02em] transition-colors duration-500 ${className}`}
+      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden md:h-screen bg-[var(--bg-color)] font-[family-name:var(--font)] tracking-[-0.02em] transition-colors duration-500 ${className}`}
       style={cssVars}
     >
       <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -324,53 +335,57 @@ export default function BookShelf({
 
       <div
         ref={containerRef}
-        className="relative z-[1] h-[500px] w-full"
+        className="relative z-[1] flex w-full flex-col items-center py-12 md:block md:h-[500px] md:py-0"
         onMouseLeave={handleShelfLeave}
       >
-        <div className="absolute bottom-[268px] left-1/2 z-[15] flex -translate-x-1/2 items-end justify-center gap-8">
-          {books.map((book, idx) => (
-            <Fragment key={book.index}>
-              {sideBook && idx === 1 && (
+        <div className="relative h-[calc(var(--book-h-m)+2rem)] w-full md:contents">
+          <div className="absolute -bottom-[2px] left-1/2 z-[15] flex -translate-x-1/2 items-end justify-center gap-3 sm:gap-8 md:bottom-[268px]">
+            {books.map((book, idx) => (
+              <Fragment key={book.index}>
+                {sideBook && idx === 1 && (
+                  <div
+                    ref={(el) => (sideShadowRef.current = el)}
+                    className={`w-[25px] ${SHADOW_BLOB}`}
+                  />
+                )}
                 <div
-                  ref={(el) => (sideShadowRef.current = el)}
-                  className={`w-[25px] ${SHADOW_BLOB}`}
+                  ref={(el) => {
+                    shadowRefs.current[book.index] = el;
+                    shadowRefs.current[`book-${idx}`] = el;
+                  }}
+                  className={`w-[calc(var(--book-w-m)*0.75)] ${SHADOW_BLOB}`}
                 />
-              )}
-              <div
-                ref={(el) => {
-                  shadowRefs.current[book.index] = el;
-                  shadowRefs.current[`book-${idx}`] = el;
-                }}
-                className={`w-[120px] ${SHADOW_BLOB}`}
-              />
-            </Fragment>
-          ))}
+              </Fragment>
+            ))}
+          </div>
+
+          <div className="absolute bottom-0 left-1/2 z-20 h-[15px] w-full max-w-[var(--shelf-w)] -translate-x-1/2 rounded-[1px] shadow-[0px_-1px_1px_rgba(255,255,255,0.15),0px_2px_3px_rgba(0,0,0,0.12),0px_5px_10px_rgba(0,0,0,0.08),0px_15px_20px_rgba(0,0,0,0.06),0px_40px_60px_rgba(0,0,0,0.2),0px_60px_80px_rgba(0,0,0,0.12)] [background:var(--shelf-bg)] [transition:background_0.5s_ease] md:bottom-[270px]" />
+
+          <div className="absolute bottom-[17px] left-1/2 z-10 flex -translate-x-1/2 items-end justify-center gap-3 sm:gap-8 md:bottom-[287px]">
+            {books.map((book, idx) => (
+              <Fragment key={book.index}>
+                {sideBook && idx === 1 && (
+                  <SideBookItem
+                    book={sideBook}
+                    bookRef={(el) => (sideBookRef.current = el)}
+                    onMouseEnter={() => handleBookEnter(sideBook.index)}
+                    onClick={() => activate(sideBook.index)}
+                  />
+                )}
+                <BookItem
+                  book={book}
+                  refsCallback={(key, refs) => {
+                    bookRefs.current[key] = refs;
+                  }}
+                  onMouseEnter={() => handleBookEnter(book.index)}
+                  onClick={() => activate(book.index)}
+                />
+              </Fragment>
+            ))}
+          </div>
         </div>
 
-        <div className="absolute bottom-[270px] left-1/2 z-20 h-[15px] w-full max-w-[var(--shelf-w)] -translate-x-1/2 rounded-[1px] shadow-[0px_-1px_1px_rgba(255,255,255,0.15),0px_2px_3px_rgba(0,0,0,0.12),0px_5px_10px_rgba(0,0,0,0.08),0px_15px_20px_rgba(0,0,0,0.06),0px_40px_60px_rgba(0,0,0,0.2),0px_60px_80px_rgba(0,0,0,0.12)] [background:var(--shelf-bg)] [transition:background_0.5s_ease]" />
-
-        <div className="absolute bottom-[287px] left-1/2 z-10 flex -translate-x-1/2 items-end justify-center gap-8">
-          {books.map((book, idx) => (
-            <Fragment key={book.index}>
-              {sideBook && idx === 1 && (
-                <SideBookItem
-                  book={sideBook}
-                  bookRef={(el) => (sideBookRef.current = el)}
-                  onMouseEnter={() => handleBookEnter(sideBook.index)}
-                />
-              )}
-              <BookItem
-                book={book}
-                refsCallback={(key, refs) => {
-                  bookRefs.current[key] = refs;
-                }}
-                onMouseEnter={() => handleBookEnter(book.index)}
-              />
-            </Fragment>
-          ))}
-        </div>
-
-        <div className="absolute bottom-[30px] left-1/2 z-[5] h-[200px] w-full max-w-[640px] -translate-x-1/2">
+        <div className="relative z-[5] mt-8 grid w-full px-5 md:absolute md:bottom-[30px] md:left-1/2 md:mt-0 md:block md:h-[200px] md:max-w-[640px] md:-translate-x-1/2 md:px-0">
           {[...(sideBook ? [sideBook] : []), ...books].map((book) => (
             <BookDescription
               key={book.index}
@@ -389,7 +404,7 @@ export default function BookShelf({
   );
 }
 
-function BookItem({ book, refsCallback, onMouseEnter }) {
+function BookItem({ book, refsCallback, onMouseEnter, onClick }) {
   const imageRef = useRef(null);
   const effectRef = useRef(null);
   const lightRef = useRef(null);
@@ -406,10 +421,11 @@ function BookItem({ book, refsCallback, onMouseEnter }) {
 
   return (
     <div
-      className="h-[var(--book-h)] cursor-default text-center"
+      className="h-[var(--book-h-m)] cursor-default text-center"
       onMouseEnter={onMouseEnter}
+      onClick={onClick}
     >
-      <div className="relative mx-auto h-full w-[var(--book-w)]">
+      <div className="relative mx-auto h-full w-[var(--book-w-m)]">
         <div className="relative h-full will-change-transform">
           <div className="absolute left-[2%] top-[2%] z-[-10] h-[96%] w-[96%] rounded-r-[6px] bg-[var(--book-back-cover)] shadow-[2px_2px_5px_rgba(0,0,0,0.25)] transition-[background] duration-500" />
 
@@ -452,12 +468,13 @@ function BookItem({ book, refsCallback, onMouseEnter }) {
   );
 }
 
-function SideBookItem({ book, bookRef, onMouseEnter }) {
+function SideBookItem({ book, bookRef, onMouseEnter, onClick }) {
   return (
     <div
       ref={bookRef}
-      className="relative h-[var(--book-h)] w-[30px] origin-bottom cursor-pointer rounded-[2px] will-change-[transform,box-shadow] [background:var(--side-book-bg)] [box-shadow:var(--book-shadow)_5px_-3px_10px,var(--book-shadow)_10px_0px_15px] [transition:background_0.5s_ease,box-shadow_0.5s_ease]"
+      className="relative h-[var(--book-h-m)] w-[30px] origin-bottom cursor-pointer rounded-[2px] will-change-[transform,box-shadow] [background:var(--side-book-bg)] [box-shadow:var(--book-shadow)_5px_-3px_10px,var(--book-shadow)_10px_0px_15px] [transition:background_0.5s_ease,box-shadow_0.5s_ease]"
       onMouseEnter={onMouseEnter}
+      onClick={onClick}
     >
       <div className="absolute inset-0 flex rotate-180 items-center justify-center py-[5px] text-center text-xs uppercase tracking-[1px] text-[var(--side-book-text)] transition-colors duration-500 [text-orientation:mixed] [writing-mode:vertical-rl]">
         {book.title}
@@ -471,13 +488,13 @@ function SideBookItem({ book, bookRef, onMouseEnter }) {
 function BookDescription({ book, isActive, linesRef }) {
   return (
     <div
-      className={`absolute left-0 top-0 w-full text-[1.1rem] font-normal leading-normal text-[var(--text-color)] [transition:opacity_0.3s_ease,visibility_0.3s_ease,color_0.5s_ease] ${isActive ? "visible opacity-100" : "invisible opacity-0"
+      className={`col-start-1 row-start-1 w-full text-center text-base font-normal leading-normal md:absolute md:left-0 md:top-0 md:text-left md:text-[1.1rem] text-[var(--text-color)] [transition:opacity_0.3s_ease,visibility_0.3s_ease,color_0.5s_ease] ${isActive ? "visible opacity-100" : "invisible opacity-0"
         }`}
     >
       <div className="overflow-hidden">
         <div
           ref={(el) => linesRef(el, 0)}
-          className="mb-2 block text-[1.8rem] font-extrabold text-[var(--title-color)] [transition:color_0.5s_ease]"
+          className="mb-2 block text-2xl font-extrabold md:text-[1.8rem] text-[var(--title-color)] [transition:color_0.5s_ease]"
         >
           {book.descTitle}
         </div>

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "magic-wand-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty placeholders and runtime Font Awesome CDN injection; icon now inline SVG using iconColor. Added className, imageAlt, passive touchmove listener with cleanup. No frame change, no variants. Category cursor-effects. Kept mounted placeholder.",
-  "updatedAt": "2026-11-01T09:32:11.712Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.660Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/magic-wand-reveal/magic-wand-reveal.jsx",
+    "metaKey": "components/cursor-effects/magic-wand-reveal/magic-wand-reveal.json",
+    "codeSha256": "1c4604d7128b22056e2ff3dd86c6f2d7cf5b47117548d2ef1510a801418e1680",
+    "codeFile": "magic-wand-reveal.jsx",
+    "publishedAt": "2026-11-13T19:38:26.847Z",
+    "metaHash": "d8188fb75be3e76b2ccd0c77bdffaef441bb1496066a93edc9b6c3e73fb3f75e"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "fluid-glass",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. 31 props. Variants on shape (7, default torus). Needs WebGL2 and parent height. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:12:13.732Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.981Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/fluid-glass/fluid-glass.jsx",
+    "metaKey": "components/ui-elements/fluid-glass/fluid-glass.json",
+    "codeSha256": "905072af87717e7f512998d1b0c95599547b0ccbb4011d1bd9064ed679ec8ad5",
+    "publishedAt": "2026-11-07T17:54:57.268Z",
+    "codeFile": "fluid-glass.jsx",
+    "metaHash": "9938fac1a7cfd571161d2759a6cab4f6aedd1bea8f549788718119a2784ccb7f"
+  }
 }

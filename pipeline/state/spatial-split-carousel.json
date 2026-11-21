@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "spatial-split-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comments, style jsx -> style. Props added: className, label, prevLabel, nextLabel, backgroundColor. Timeout cleared on unmount. No frame, no variants. Kept touch-none and mounted placeholder.",
-  "updatedAt": "2026-11-01T13:06:20.999Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.957Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/spatial-split-carousel/spatial-split-carousel.jsx",
+    "metaKey": "components/sliders-carousels/spatial-split-carousel/spatial-split-carousel.json",
+    "codeSha256": "bcb06adf113d3e0bd3f997d7ab9a1855aadee9a200338670ad214aa7644e7e8b",
+    "codeFile": "spatial-split-carousel.jsx",
+    "publishedAt": "2026-11-15T09:36:06.590Z",
+    "metaHash": "a2d2d9617e2a81d276a00a29f3082c847e7ffe1e5a97b08d62e29895190a945e"
+  }
 }

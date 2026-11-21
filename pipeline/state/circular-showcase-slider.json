@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "circular-showcase-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap -> import('gsap'); unmount cleanup of tweens/rAF/timeouts; new hintText/modalEyebrow/modalTags/modalCtaLabel/textColor/className props; CSS in one STYLES constant, classes renamed css-modal-*; unused .entered rules and modalVisible dropped. strip-comments failed (AST changed), comments removed by hand. Gates passed.",
-  "updatedAt": "2026-11-01T05:04:44.163Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:28.659Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/circular-showcase-slider/circular-showcase-slider.jsx",
+    "metaKey": "components/sliders-carousels/circular-showcase-slider/circular-showcase-slider.json",
+    "codeSha256": "d0e65f1ad03ecde69f9af08dd026958f24f86c607c620f5dcff1bd52ac6839c8",
+    "publishedAt": "2026-11-08T14:22:49.662Z",
+    "codeFile": "circular-showcase-slider.jsx",
+    "metaHash": "1da7b29eacff7619d1a38dd4d015c4e4d4cc4130e323175b0bd533d654511750"
+  }
 }

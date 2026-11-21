@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "line-waves",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2; parent needs defined height; colors default white, set colors or lightMode on light backgrounds; window pointer listeners; resolution capped by pixel budget.",
-  "updatedAt": "2026-11-01T09:21:53.814Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.538Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/line-waves/line-waves.jsx",
+    "metaKey": "components/backgrounds-3d/line-waves/line-waves.json",
+    "codeSha256": "e465efa950fa247efd0ad0be952a82c71e6ddeead6514caa8133efa8163d455a",
+    "publishedAt": "2026-11-07T18:06:33.139Z",
+    "codeFile": "line-waves.jsx",
+    "metaHash": "a38f0c2bcb2fd73640365cb2bf77ceb5275e630ac93bcc202ae79c8845fa666b"
+  }
 }

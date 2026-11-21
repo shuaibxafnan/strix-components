@@ -3,18 +3,18 @@
     "name": "Diagonal Slideshow",
     "category": "sliders-carousels",
     "isReactBits": false,
-    "description": "Full-height slideshow where image cards glide diagonally in and out of a central slot, with scrambled-letter titles, tilt on hover and a click-to-open detail panel with a stretched backdrop.",
+    "description": "Full-height slideshow of square image cards that glide diagonally in and out of a central slot, with scrambled-letter titles, tilt on hover and a click-to-open detail panel with a stretched backdrop. Image, caption and arrows adapt to mobile.",
     "contents": [
-        "Slide stack with image, vertical side label, number, title and subtitle per slide",
-        "Previous and next arrow buttons",
+        "Slide stack with square image and a caption (side label, number, title, subtitle) under each image",
+        "Round previous and next arrow buttons with a blurred dark backdrop so they stay visible over bright images",
         "Detail panel per slide with number, title, subtitle, multi-column text and a close button",
         "Dark backdrop block behind the current image"
     ],
     "behavior": [
-        "Slides move along a diagonal path, the next and previous slides peek from the corners",
+        "Slides move along a diagonal path, the next and previous slides peek from the corners on desktop and from the screen edges on mobile",
         "Titles and side labels scramble into place and disassemble letter by letter",
         "Current image tilts toward the pointer and scales on hover",
-        "Clicking the current image opens details and expands the backdrop to fill the view",
+        "Clicking the current image opens details and expands the backdrop to fill the view, on mobile the image moves to the top and the text sits below it",
         "Arrow keys navigate, Escape closes details, side slides are clickable",
         "GSAP loads by dynamic import and all timers, listeners and tweens are cleaned on unmount"
     ],
@@ -42,12 +42,22 @@
         {
             "name": "sideColor",
             "type": "string",
-            "default": "#353535"
+            "default": "#8a8a8a"
+        },
+        {
+            "name": "navBgColor",
+            "type": "string",
+            "default": "#0c0c0c"
+        },
+        {
+            "name": "navColor",
+            "type": "string",
+            "default": "#f1f1f1"
         },
         {
             "name": "fontFamily",
             "type": "string",
-            "default": "Futura, \"Futura PT\", \"Trebuchet MS\", sans-serif"
+            "default": "Outfit"
         },
         {
             "name": "height",
@@ -57,22 +67,22 @@
         {
             "name": "columnWidth",
             "type": "number",
-            "default": 27
+            "default": 30
         },
         {
-            "name": "columnGap",
+            "name": "mobileColumnWidth",
             "type": "number",
-            "default": 9.5
+            "default": 72
         },
         {
-            "name": "imageHeight",
+            "name": "imageAspect",
             "type": "number",
-            "default": 80
+            "default": 1
         },
         {
-            "name": "slidePaddingTop",
+            "name": "mobilePeek",
             "type": "number",
-            "default": 10
+            "default": 0.14
         },
         {
             "name": "slidePaddingBottom",
@@ -202,7 +212,12 @@
         {
             "name": "slideTitleSize",
             "type": "string",
-            "default": "3.25rem"
+            "default": "3rem"
+        },
+        {
+            "name": "slideTitleSizeMobile",
+            "type": "string",
+            "default": "2rem"
         },
         {
             "name": "scrambleChars",
@@ -257,7 +272,7 @@
     ],
     "editableByProps": [
         "Slides: images, side labels, titles, subtitles and body text",
-        "Colors, font, height, column and image proportions",
+        "Colors including arrow button colors, font, height, desktop and mobile image width, image aspect ratio",
         "Tilt, hover scale, navigation timing, easing and backdrop bounce",
         "Scramble characters and timing, loop, start slide, enable or hide nav, numbers, side label and detail panel",
         "Accessible labels for buttons"
@@ -270,11 +285,17 @@
         {
             "change": "Change the arrow icon or close icon",
             "where": "navArrow constant and the close button svg"
+        },
+        {
+            "change": "Change the arrow button look",
+            "where": "NAV constant"
         }
     ],
     "fixed": [
         "Requires at least 4 slides, otherwise nothing is initialized",
-        "Slide titles and subtitles are hidden below the md breakpoint, details panel stacks full width on small screens",
+        "Loads the font named in fontFamily from Google Fonts through a link tag, the default Outfit is open source",
+        "Desktop and mobile layouts switch at the md breakpoint (768px)",
+        "Image size is limited by the stage height so the caption always fits under the image",
         "Listens to window keydown for arrow keys and Escape while mounted, removed on unmount"
     ],
     "mood": [

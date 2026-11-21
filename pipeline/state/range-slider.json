@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "range-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Frame h-screen centered, className added, px-4 for mobile. bgColor kept as root background. No variants.",
-  "updatedAt": "2026-11-01T11:03:25.791Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:35:34.982Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/range-slider/range-slider.jsx",
+    "metaKey": "components/ui-elements/range-slider/range-slider.json",
+    "codeSha256": "ac287ee92bdbc9bc2c48f64f2a42c24dc590927e57d13e57c82a3ad0c663e916",
+    "codeFile": "range-slider.jsx",
+    "publishedAt": "2026-11-15T05:35:33.916Z",
+    "metaHash": "d813da656ef5b9a3b5fdf7c7449ed23bc92b0296ff798630b1661d6d278377fa"
+  }
 }

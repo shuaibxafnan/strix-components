@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drag-photo-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. GSAP CDN script replaced with import(gsap), listed in dependencies; console.error catch removed; tweens killed on unmount; className moved to root. Scoped style block, hidden-until-GSAP root, Unsplash default images kept. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:24:02.164Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.399Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/drag-photo-grid/drag-photo-grid.jsx",
+    "metaKey": "components/cards-galleries/drag-photo-grid/drag-photo-grid.json",
+    "codeSha256": "e4686927671813620f28717dd3a215ee52631b86a8e424dfc291d55ce471a128",
+    "codeFile": "drag-photo-grid.jsx",
+    "publishedAt": "2026-11-12T15:01:46.926Z",
+    "metaHash": "bb130f1582b69d771b82a25241484d0cd96adba8c1b48930647e78b945532f02"
+  }
 }

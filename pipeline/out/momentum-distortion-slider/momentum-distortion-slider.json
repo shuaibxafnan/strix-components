@@ -3,11 +3,11 @@
   "name": "Momentum Distortion Slider",
   "category": "sliders-carousels",
   "isReactBits": false,
-  "description": "Full-screen WebGL image slider where slides warp, twist and wave in proportion to drag, wheel and swipe momentum, with floating titles, particles and an animated preloader.",
+  "description": "Full-screen WebGL image slider where slides warp, twist and wave in proportion to drag, wheel and swipe momentum, with floating titles, particles and a spinner preloader.",
   "contents": [
     "Looping row of textured image planes with titles and index numbers",
     "Floating particle layer",
-    "Animated ring-dot preloader with progress label",
+    "Spinner and progress bar preloader with label",
     "Bottom-right hint text"
   ],
   "behavior": [
@@ -15,60 +15,230 @@
     "Slide meshes distort based on velocity and direction, then settle",
     "Titles follow slides and fade with blur away from center",
     "Point light follows the mouse",
-    "Canvas resizes with the window"
+    "Canvas resizes with the window",
+    "Preloader shows a spinner and a filling progress bar for the preloader duration, then fades out"
   ],
   "props": [
-    {"name": "bgColor", "type": "string", "default": "#000000"},
-    {"name": "fogDensity", "type": "number", "default": 0.08},
-    {"name": "slideWidth", "type": "number", "default": 3.2},
-    {"name": "slideHeight", "type": "number", "default": 1.8},
-    {"name": "slideGap", "type": "number", "default": 0.25},
-    {"name": "slideCount", "type": "number", "default": 10},
-    {"name": "cameraZ", "type": "number", "default": 5},
-    {"name": "cameraFov", "type": "number", "default": 50},
-    {"name": "images", "type": "{url,title,offsetY}[]", "default": "5 sample images"},
-    {"name": "wheelSensitivity", "type": "number", "default": 0.01},
-    {"name": "touchSensitivity", "type": "number", "default": 0.01},
-    {"name": "momentumMultiplier", "type": "number", "default": 2.5},
-    {"name": "smoothing", "type": "number", "default": 0.1},
-    {"name": "slideLerp", "type": "number", "default": 0.075},
-    {"name": "maxDistortion", "type": "number", "default": 4.0},
-    {"name": "distortionSensitivity", "type": "number", "default": 0.25},
-    {"name": "distortionDecay", "type": "number", "default": 0.93},
-    {"name": "distortionSmoothing", "type": "number", "default": 0.075},
-    {"name": "distortionIntensity", "type": "number", "default": 0.3},
-    {"name": "horizontalDistortionDamping", "type": "number", "default": 0.3},
-    {"name": "rotationFactor", "type": "number", "default": 0.2},
-    {"name": "animationSpeed", "type": "number", "default": 0.5},
-    {"name": "momentumDistortionBoost", "type": "number", "default": 0.3},
-    {"name": "directionInfluence", "type": "number", "default": 0.4},
-    {"name": "waveAmplitudeBoost", "type": "number", "default": 0.2},
-    {"name": "directionChangeThreshold", "type": "number", "default": 0.02},
-    {"name": "directionSmoothing", "type": "number", "default": 0.03},
-    {"name": "textFadeStart", "type": "number", "default": 1.6},
-    {"name": "textFadeEnd", "type": "number", "default": 2.1},
-    {"name": "textMaxBlur", "type": "number", "default": 5},
-    {"name": "accentColor", "type": "string", "default": "#ffe600"},
-    {"name": "particleCount", "type": "number", "default": 80},
-    {"name": "preloaderBg", "type": "string", "default": "#000000"},
-    {"name": "preloaderRings", "type": "number", "default": 5},
-    {"name": "preloaderDuration", "type": "number", "default": 5000},
-    {"name": "preloaderLabel", "type": "string", "default": "Initializing"},
-    {"name": "hintText", "type": "string", "default": "Drag to explore"},
-    {"name": "titleFont", "type": "string", "default": "ui-sans-serif, system-ui, sans-serif"},
-    {"name": "monoFont", "type": "string", "default": "ui-monospace, SFMono-Regular, Menlo, monospace"},
-    {"name": "className", "type": "string", "default": ""}
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#000000"
+    },
+    {
+      "name": "fogDensity",
+      "type": "number",
+      "default": 0.08
+    },
+    {
+      "name": "slideWidth",
+      "type": "number",
+      "default": 3.2
+    },
+    {
+      "name": "slideHeight",
+      "type": "number",
+      "default": 1.8
+    },
+    {
+      "name": "slideGap",
+      "type": "number",
+      "default": 0.25
+    },
+    {
+      "name": "slideCount",
+      "type": "number",
+      "default": 10
+    },
+    {
+      "name": "cameraZ",
+      "type": "number",
+      "default": 5
+    },
+    {
+      "name": "cameraFov",
+      "type": "number",
+      "default": 50
+    },
+    {
+      "name": "images",
+      "type": "{url,title,offsetY}[]",
+      "default": "5 sample images"
+    },
+    {
+      "name": "wheelSensitivity",
+      "type": "number",
+      "default": 0.01
+    },
+    {
+      "name": "touchSensitivity",
+      "type": "number",
+      "default": 0.01
+    },
+    {
+      "name": "momentumMultiplier",
+      "type": "number",
+      "default": 2.5
+    },
+    {
+      "name": "smoothing",
+      "type": "number",
+      "default": 0.1
+    },
+    {
+      "name": "slideLerp",
+      "type": "number",
+      "default": 0.075
+    },
+    {
+      "name": "maxDistortion",
+      "type": "number",
+      "default": 4.0
+    },
+    {
+      "name": "distortionSensitivity",
+      "type": "number",
+      "default": 0.25
+    },
+    {
+      "name": "distortionDecay",
+      "type": "number",
+      "default": 0.93
+    },
+    {
+      "name": "distortionSmoothing",
+      "type": "number",
+      "default": 0.075
+    },
+    {
+      "name": "distortionIntensity",
+      "type": "number",
+      "default": 0.3
+    },
+    {
+      "name": "horizontalDistortionDamping",
+      "type": "number",
+      "default": 0.3
+    },
+    {
+      "name": "rotationFactor",
+      "type": "number",
+      "default": 0.2
+    },
+    {
+      "name": "animationSpeed",
+      "type": "number",
+      "default": 0.5
+    },
+    {
+      "name": "momentumDistortionBoost",
+      "type": "number",
+      "default": 0.3
+    },
+    {
+      "name": "directionInfluence",
+      "type": "number",
+      "default": 0.4
+    },
+    {
+      "name": "waveAmplitudeBoost",
+      "type": "number",
+      "default": 0.2
+    },
+    {
+      "name": "directionChangeThreshold",
+      "type": "number",
+      "default": 0.02
+    },
+    {
+      "name": "directionSmoothing",
+      "type": "number",
+      "default": 0.03
+    },
+    {
+      "name": "textFadeStart",
+      "type": "number",
+      "default": 1.6
+    },
+    {
+      "name": "textFadeEnd",
+      "type": "number",
+      "default": 2.1
+    },
+    {
+      "name": "textMaxBlur",
+      "type": "number",
+      "default": 5
+    },
+    {
+      "name": "accentColor",
+      "type": "string",
+      "default": "#ffe600"
+    },
+    {
+      "name": "particleCount",
+      "type": "number",
+      "default": 80
+    },
+    {
+      "name": "preloaderBg",
+      "type": "string",
+      "default": "#000000"
+    },
+    {
+      "name": "preloaderDuration",
+      "type": "number",
+      "default": 5000
+    },
+    {
+      "name": "preloaderLabel",
+      "type": "string",
+      "default": "Initializing"
+    },
+    {
+      "name": "hintText",
+      "type": "string",
+      "default": "Drag to explore"
+    },
+    {
+      "name": "titleFont",
+      "type": "string",
+      "default": "ui-sans-serif, system-ui, sans-serif"
+    },
+    {
+      "name": "monoFont",
+      "type": "string",
+      "default": "ui-monospace, SFMono-Regular, Menlo, monospace"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
     "Images, titles, hint text and preloader label",
     "Colors for background, fog, accent and preloader",
     "Slide size, spacing, count and camera",
-    "Drag, wheel and momentum sensitivity and distortion strength"
+    "Drag, wheel and momentum sensitivity and distortion strength",
+    "Preloader duration"
   ],
   "needsCodeEdit": [
-    {"change": "Change the particle look", "where": "particles.map block with bg-white/10"},
-    {"change": "Change scene lighting", "where": "AmbientLight, DirectionalLight and PointLight setup in initScene"},
-    {"change": "Change the distortion shape", "where": "updateDistortion function"}
+    {
+      "change": "Change the particle look",
+      "where": "particles.map block with bg-white/10"
+    },
+    {
+      "change": "Change scene lighting",
+      "where": "AmbientLight, DirectionalLight and PointLight setup in initScene"
+    },
+    {
+      "change": "Change the distortion shape",
+      "where": "updateDistortion function"
+    },
+    {
+      "change": "Change the preloader look",
+      "where": "showPreloader block (spinner, progress bar and label)"
+    }
   ],
   "fixed": [
     "Canvas, particles, titles and hint are fixed to the viewport, so the slider fills the whole screen",
@@ -78,8 +248,26 @@
     "Images are loaded as WebGL textures, so image hosts must allow cross-origin loading",
     "Slide and title sizes are driven by the viewport, small portrait screens show a cropped slide"
   ],
-  "mood": ["cinematic", "immersive", "futuristic", "dark"],
-  "industries": ["photography", "space", "art", "film", "creative agency", "travel"],
-  "sections": ["hero", "gallery", "portfolio"],
-  "dependencies": ["three"]
+  "mood": [
+    "cinematic",
+    "immersive",
+    "futuristic",
+    "dark"
+  ],
+  "industries": [
+    "photography",
+    "space",
+    "art",
+    "film",
+    "creative agency",
+    "travel"
+  ],
+  "sections": [
+    "hero",
+    "gallery",
+    "portfolio"
+  ],
+  "dependencies": [
+    "three"
+  ]
 }

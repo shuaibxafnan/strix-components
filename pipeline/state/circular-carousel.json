@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "circular-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category sliders-carousels. Variants: preset (cylinder, orbit, wheel, panorama). Fills parent; captures wheel events with preventDefault; injects style tag. Gates passed.",
-  "updatedAt": "2026-11-01T05:03:41.700Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:28.399Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/circular-carousel/circular-carousel.jsx",
+    "metaKey": "components/sliders-carousels/circular-carousel/circular-carousel.json",
+    "codeSha256": "02677efa41fc3855a996acc53bd998d3d2250822d3878eeae8fe207c63ed1478",
+    "publishedAt": "2026-11-07T17:28:11.111Z",
+    "codeFile": "circular-carousel.jsx",
+    "metaHash": "030827ed40f6d8aa0e11dc3c76f09a0621f5b7d243629c4ad3660514c0d75ecb"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "marquee-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. Source already clean; no frame change. Default fontFamily Sofia Pro, no font import (listed in fixed). No variants.",
-  "updatedAt": "2026-11-01T09:41:04.194Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.517Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/marquee-menu/marquee-menu.jsx",
+    "metaKey": "components/navigation-menus/marquee-menu/marquee-menu.json",
+    "codeSha256": "df8525d9057a52a0d7ed58039e4dc91f293302fe50f663309a655a7c858b4c65",
+    "codeFile": "marquee-menu.jsx",
+    "publishedAt": "2026-11-14T09:32:25.721Z",
+    "metaHash": "050672469b0702cd05cc99ade9a4b6505381d83f030fe1adbff635098163d18c"
+  }
 }

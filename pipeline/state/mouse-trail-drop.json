@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "mouse-trail-drop",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. gsap via dynamic import with cancel flag; className added; console.error catch and [&:has(&)] class removed. Per-instance style block kept. No variants, no frame change.",
-  "updatedAt": "2026-11-01T09:58:30.042Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T16:32:30.910Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/mouse-trail-drop/mouse-trail-drop.jsx",
+    "metaKey": "components/cursor-effects/mouse-trail-drop/mouse-trail-drop.json",
+    "codeSha256": "9f90e8a9c1b1c7df5bf7b6db0c52247b58e59d4221b38da81a17f8be0409ac4c",
+    "codeFile": "mouse-trail-drop.jsx",
+    "publishedAt": "2026-11-11T16:30:59.782Z",
+    "metaHash": "594df39b892e43b26c1721f9163c34f70c71c05782071b635bafd920ea4958d2"
+  }
 }

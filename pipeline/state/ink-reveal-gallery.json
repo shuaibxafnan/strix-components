@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ink-reveal-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. three and gsap CDN loaders replaced by dynamic imports, both in dependencies; console-only .catch removed. className added, mousemove throttle timeout cleared on unmount. Tiles col-span-full below md, original placement from md up. Hover reveal mouse-only, no touch fallback, in fixed. Fixed z-[1000] grid overlay and one WebGL renderer per tile kept.",
-  "updatedAt": "2026-11-01T08:56:13.500Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.482Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/ink-reveal-gallery/ink-reveal-gallery.jsx",
+    "metaKey": "components/cards-galleries/ink-reveal-gallery/ink-reveal-gallery.json",
+    "codeSha256": "9e224dd9c58164a40e0a5dfb2f4cfdaa50023ccd9e92cbb150bfa82df204d633",
+    "codeFile": "ink-reveal-gallery.jsx",
+    "publishedAt": "2026-11-10T18:26:13.117Z",
+    "metaHash": "3dd1f49ace60dc00cfa1d698cb1272c3ff06e73c6f01dff129562ae4ec666b7f"
+  }
 }

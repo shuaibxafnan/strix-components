@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "emoji-rating-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed emoji-reaction-card -> emoji-rating-slider; frame kept; no variants; responsive: already ok; CSS comments removed, timeouts cleaned on unmount, added ratings/className props",
-  "updatedAt": "2026-11-01T06:45:03.210Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T05:35:35.494Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/emoji-rating-slider/emoji-rating-slider.jsx",
+    "metaKey": "components/ui-elements/emoji-rating-slider/emoji-rating-slider.json",
+    "codeSha256": "4438a85b495090e78a9d74ffaf41385248cf9801e21a6aff889b92908c1d5407",
+    "codeFile": "emoji-rating-slider.jsx",
+    "publishedAt": "2026-11-14T18:01:51.945Z",
+    "metaHash": "c69ca740a5cb4f6d4e14bf1ab0a2ad652eb1d3f6ee8ef836cfe6ed947f02936c"
+  }
 }

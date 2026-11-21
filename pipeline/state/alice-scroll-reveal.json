@@ -10,6 +10,6 @@
   "attempt": 0,
   "comments": [],
   "note": "Renamed from alice-scroll-reveal (named for demo text). CDN gsap -> npm imports; className prop; CDN loader removed. Agent could not run gates.",
-  "updatedAt": "2026-10-31T19:48:20.360Z",
+  "updatedAt": "2026-11-08T15:19:09.548Z",
   "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed"
 }

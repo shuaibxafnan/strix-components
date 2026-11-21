@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "components-profile-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cards-galleries. Variants: theme (judgment call). Fixed 340px width, no centering frame. Needs @hugeicons packages. Mobile tilt adds deviceorientation listener and may prompt iOS motion permission. Gates passed.",
-  "updatedAt": "2026-11-01T05:13:25.493Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.530Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/components-profile-card/components-profile-card.jsx",
+    "metaKey": "components/cards-galleries/components-profile-card/components-profile-card.json",
+    "codeSha256": "b4fd896e65add8318c65c44c0d28f61df673604d4b157cb1aa7b336505e138ca",
+    "publishedAt": "2026-11-07T18:14:55.221Z",
+    "codeFile": "components-profile-card.jsx",
+    "metaHash": "d9c86913536f1672c15ade2c8285742f55fe04a5566b776be79ae77c6a37eda6"
+  }
 }

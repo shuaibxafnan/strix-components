@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "star-border",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category ui-elements. Variants theme dark/light. Canvas bleeds 48px, clipped by overflow hidden ancestors. Client-only.",
-  "updatedAt": "2026-11-01T13:22:50.591Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.891Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/star-border/star-border.jsx",
+    "metaKey": "components/ui-elements/star-border/star-border.json",
+    "codeSha256": "463629201cf03b7318ce79ce375cfef1c78449b2395cb87ffd4288921e237873",
+    "publishedAt": "2026-11-07T18:31:13.179Z",
+    "codeFile": "star-border.jsx",
+    "metaHash": "0ea1fa9991ae88db19909bff645284952d2e67c825e84f13150d7c5bc08a5485"
+  }
 }

@@ -2,14 +2,33 @@
 
 import { useEffect, useState, useRef } from "react";
 
-const DEFAULT_IMAGES = Array.from(
-  { length: 24 },
-  (_, i) => `https://picsum.photos/id/${i + 1}/200/300`,
+const DEFAULT_IMAGES = [
+  "photo-1533387520709-752d83de3630",
+  "photo-1749330513873-09ffa91b0aae",
+  "photo-1627896157734-4d7d4388f28b",
+  "photo-1778789172736-e8ba37c71124",
+  "photo-1778961938903-96617183f739",
+  "photo-1678112553355-a9dab855ebf3",
+  "photo-1743309411498-a0f4f4b96b65",
+  "photo-1781798715946-2e198afc29a7",
+  "photo-1725161834547-ba8a90bf5a15",
+  "photo-1782806007529-90a2ab4b98d9",
+  "photo-1779877716206-f441d5d384d4",
+  "photo-1779862946918-a129ac57c60e",
+  "photo-1780580940878-248a6ad4b626",
+  "photo-1781513747645-757fb2619e57",
+  "photo-1780163930838-1502715c3bc1",
+  "photo-1780269579991-79bc18ee6f56",
+  "photo-1611419010196-a360856fc42f",
+  "photo-1777902609361-a8b8b7a697fb",
+].map(
+  (id) =>
+    `https://images.unsplash.com/${id}?auto=format&fit=crop&w=720&q=80`,
 );
 
 export default function CylinderCarousel({
-  itemWidth = 45,
-  itemHeight = 45,
+  itemWidth = 50,
+  itemHeight = 50,
   itemGap = 5,
   perspective = 250,
   translateZ = -100,

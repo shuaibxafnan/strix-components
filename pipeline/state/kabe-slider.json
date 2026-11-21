@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "column-shift-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "kabe-slider -> column-shift-slider (Kabe cryptic). No ambiguous removals. Frame: none (slider, full-width). Variants: none. Kept font-face injection (font needed). Colors changed from tailwind classes to color values. responsive: already ok",
-  "updatedAt": "2026-11-01T09:10:02.926Z",
+  "updatedAt": "2026-11-11T15:55:02.391Z",
   "gateOutput": "gates passed"
 }

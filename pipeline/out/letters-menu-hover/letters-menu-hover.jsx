@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef } from "react";
+import { useEffect, useRef } from "react";
 
 const DEFAULT_ITEMS = [
   {
@@ -35,29 +35,14 @@ const DEFAULT_ITEMS = [
   },
 ];
 
-const DEFAULT_BODY_TEXT = [
-  "Sinoć kad se vraćah iz topla hamama,",
-  "prođoh pokraj bašče staroga imama.",
-  "Kad tamo u bašči, u hladu jasmina",
-  "s ibrikom u ruci stajaše Emina.",
-  "Ja kakva je pusta! Tako mi imana,",
-  "stid je ne bi bilo da je kod sultana.",
-  "Pa još kada šeće i plećima kreće,",
-  "ni hodžin mi zapis više pomoć' neće!",
-].join("\n");
-
 export default function LettersMenuHover({
   items = DEFAULT_ITEMS,
-  bgColor = "#f7f5f0",
-  textColor = "#000000",
+  bgColor = "#000000",
+  textColor = "#ffffff",
   counterColor = "#ccc0a2",
   showCounter = true,
-  bodyText = DEFAULT_BODY_TEXT,
-  bodyTextColor = "#111111",
   displayFontUrl = "https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@400;700;900&display=swap",
-  bodyFontUrl = "https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500&display=swap",
   displayFontFamily = "'Big Shoulders Display', sans-serif",
-  bodyFontFamily = "'Space Grotesk', sans-serif",
   fontSize = "2rem",
   fontSizeLarge = "10vw",
   letterPadding = "1.25rem",
@@ -78,9 +63,6 @@ export default function LettersMenuHover({
   fadeOverlay = true,
   className = "",
 }) {
-  const rawId = useId();
-  const uid = "lmh" + rawId.replace(/[^a-zA-Z0-9]/g, "");
-
   const rootRef = useRef(null);
   const cursorRef = useRef(null);
   const itemRefs = useRef([]);
@@ -96,8 +78,7 @@ export default function LettersMenuHover({
       document.head.appendChild(link);
     };
     loadStyle(displayFontUrl);
-    loadStyle(bodyFontUrl);
-  }, [displayFontUrl, bodyFontUrl]);
+  }, [displayFontUrl]);
 
   useEffect(() => {
     let cancelled = false;
@@ -188,23 +169,23 @@ export default function LettersMenuHover({
             animatableProperties.rotation.current = firstCycle
               ? startingAngle
               : map(
-                  mouseDistanceX,
-                  0,
-                  300,
-                  startingAngle,
-                  cursorDirection.x < 0
-                    ? startingAngle + rotationRange
-                    : startingAngle - rotationRange,
-                );
+                mouseDistanceX,
+                0,
+                300,
+                startingAngle,
+                cursorDirection.x < 0
+                  ? startingAngle + rotationRange
+                  : startingAngle - rotationRange,
+              );
 
             ["tx", "ty", "rotation"].forEach((key) => {
               animatableProperties[key].previous = firstCycle
                 ? animatableProperties[key].current
                 : lerp(
-                    animatableProperties[key].previous,
-                    animatableProperties[key].current,
-                    animatableProperties[key].amt,
-                  );
+                  animatableProperties[key].previous,
+                  animatableProperties[key].current,
+                  animatableProperties[key].amt,
+                );
             });
 
             gsap.set(reveal, {
@@ -471,7 +452,7 @@ export default function LettersMenuHover({
           }
         }
       })
-      .catch(() => {});
+      .catch(() => { });
 
     return () => {
       cancelled = true;
@@ -490,74 +471,34 @@ export default function LettersMenuHover({
     showCursor,
   ]);
 
-  const scopedCss =
-    "." +
-    uid +
-    "-menu{counter-reset:" +
-    uid +
-    "counter;}" +
-    "." +
-    uid +
-    "-item::before{counter-increment:" +
-    uid +
-    "counter;content:" +
-    (showCounter
-      ? "counters(" + uid + "counter,'.',decimal-leading-zero)"
-      : "''") +
-    ";position:absolute;left:0;top:0;color:" +
-    counterColor +
-    ";z-index:-1;line-height:1;}" +
-    "@media screen and (min-width:53em){." +
-    uid +
-    "-item::before{left:1vw;top:0.25vw;}}" +
-    "." +
-    uid +
-    "-text{font-size:" +
-    fontSize +
-    ";}" +
-    "@media screen and (min-width:53em){." +
-    uid +
-    "-text{font-size:" +
-    fontSizeLarge +
-    ";}}" +
-    "." +
-    uid +
-    "-word{padding:0 " +
-    letterPadding +
-    ";}" +
-    "@media screen and (min-width:53em){." +
-    uid +
-    "-word{padding:0 " +
-    letterPaddingLarge +
-    ";}}" +
-    "." +
-    uid +
-    "-fade::after{content:'';position:fixed;pointer-events:none;width:100%;height:100%;top:0;left:0;z-index:1;background:linear-gradient(transparent 0%,transparent 70%," +
-    bgColor +
-    " 100%);}" +
-    "@media (any-pointer:coarse){." +
-    uid +
-    "-cursor{display:none;}}";
+  const vars = {
+    "--lm-bg": bgColor,
+    "--lm-text": textColor,
+    "--lm-counter": counterColor,
+    "--lm-df": displayFontFamily,
+    "--lm-fs": fontSize,
+    "--lm-fsl": fontSizeLarge,
+    "--lm-lp": letterPadding,
+    "--lm-lpl": letterPaddingLarge,
+    "--lm-rw": revealWidth + "px",
+    "--lm-rh": revealHeight + "px",
+  };
+
+  const counterContent = showCounter
+    ? "before:content-[counters(lmh,'.',decimal-leading-zero)]"
+    : "before:content-['']";
+
+  const fadeClasses = fadeOverlay
+    ? "after:pointer-events-none after:fixed after:inset-0 after:z-[1] after:content-[''] after:[background:linear-gradient(transparent_0%,transparent_70%,var(--lm-bg)_100%)]"
+    : "";
 
   return (
     <div
       ref={rootRef}
-      className={
-        uid +
-        " relative w-full h-screen overflow-hidden antialiased " +
-        (fadeOverlay ? uid + "-fade" : "") +
-        (className ? " " + className : "")
-      }
-      style={{ backgroundColor: bgColor, fontFamily: bodyFontFamily }}
+      className={`relative isolate flex min-h-screen w-full items-center justify-center overflow-hidden bg-[color:var(--lm-bg)] antialiased ${fadeClasses} ${className}`}
+      style={vars}
     >
-      <style>{scopedCss}</style>
-
-      <nav
-        className={
-          uid +
-          "-menu relative z-[100] flex flex-wrap items-center justify-center select-none px-4 pt-8 pb-12 md:pt-[21vh]"
-        }
-      >
+      <nav className="relative z-[100] flex select-none flex-col flex-nowrap items-center justify-center px-4 py-8 [counter-reset:lmh] min-[53em]:flex-row min-[53em]:flex-wrap">
         {items.map((item, index) => (
           <a
             key={index}
@@ -565,37 +506,21 @@ export default function LettersMenuHover({
               itemRefs.current[index] = node;
             }}
             data-cursor-target
-            className={
-              uid +
-              "-item relative mb-4 cursor-pointer uppercase will-change-transform"
-            }
-            style={{
-              color: textColor,
-              fontFamily: displayFontFamily,
-              fontWeight: 700,
-            }}
+            className={`relative mb-4 cursor-pointer font-bold uppercase text-[color:var(--lm-text)] will-change-transform [font-family:var(--lm-df)] before:absolute before:left-0 before:top-0 before:z-[-1] before:leading-none before:text-[color:var(--lm-counter)] before:[counter-increment:lmh] min-[53em]:before:left-[1vw] min-[53em]:before:top-[0.25vw] ${counterContent}`}
           >
             <span
               data-text
-              className={
-                uid +
-                "-text relative z-[-1] block leading-none pointer-events-none"
-              }
+              className="pointer-events-none relative z-[-1] block leading-none [font-size:var(--lm-fs)] min-[53em]:[font-size:var(--lm-fsl)]"
             >
               <span
                 data-word
-                className={uid + "-word block overflow-hidden"}
-                style={{
-                  perspective: "1000px",
-                  perspectiveOrigin: "-150% 50%",
-                }}
+                className="block overflow-hidden px-[var(--lm-lp)] [perspective-origin:-150%_50%] [perspective:1000px] min-[53em]:px-[var(--lm-lpl)]"
               >
                 {item.label.split("").map((ch, i) => (
                   <span
                     key={i}
                     data-char
-                    className="inline-block will-change-transform"
-                    style={{ transformOrigin: "0% 0%" }}
+                    className="inline-block origin-top-left will-change-transform"
                   >
                     {ch}
                   </span>
@@ -603,21 +528,13 @@ export default function LettersMenuHover({
               </span>
               <span
                 data-word-clone
-                className={
-                  uid +
-                  "-word absolute top-0 left-0 w-full h-full overflow-hidden"
-                }
-                style={{
-                  perspective: "1000px",
-                  perspectiveOrigin: "-150% 50%",
-                }}
+                className="absolute left-0 top-0 h-full w-full overflow-hidden px-[var(--lm-lp)] [perspective-origin:-150%_50%] [perspective:1000px] min-[53em]:px-[var(--lm-lpl)]"
               >
                 {item.label.split("").map((ch, i) => (
                   <span
                     key={i}
                     data-char
-                    className="inline-block opacity-0 will-change-transform"
-                    style={{ transformOrigin: "0% 0%" }}
+                    className="inline-block origin-top-left opacity-0 will-change-transform"
                   >
                     {ch}
                   </span>
@@ -627,20 +544,15 @@ export default function LettersMenuHover({
 
             <div
               data-reveal
-              className="absolute top-0 left-0 z-[-1] opacity-0 pointer-events-none will-change-transform"
-              style={{
-                width: revealWidth + "px",
-                height: revealHeight + "px",
-                transformOrigin: "0% 0%",
-              }}
+              className="pointer-events-none absolute left-0 top-0 z-[-1] h-[calc(var(--lm-rh)*0.5)] w-[calc(var(--lm-rw)*0.5)] origin-top-left opacity-0 will-change-transform min-[53em]:h-[var(--lm-rh)] min-[53em]:w-[var(--lm-rw)]"
             >
               <div
                 data-reveal-inner
-                className="relative w-full h-full overflow-hidden will-change-transform"
+                className="relative h-full w-full overflow-hidden will-change-transform"
               >
                 <div
                   data-reveal-img
-                  className="relative w-full h-full bg-cover bg-center will-change-transform"
+                  className="relative h-full w-full bg-cover bg-center will-change-transform"
                   style={{ backgroundImage: "url(" + item.image + ")" }}
                 />
               </div>
@@ -649,25 +561,13 @@ export default function LettersMenuHover({
         ))}
       </nav>
 
-      {bodyText ? (
-        <p
-          className="relative z-[-1] mx-auto max-w-[30ch] whitespace-pre-line px-4 text-center leading-relaxed"
-          style={{ color: bodyTextColor }}
-        >
-          {bodyText}
-        </p>
-      ) : null}
-
       {showCursor ? (
         <svg
           ref={cursorRef}
-          className={
-            uid + "-cursor fixed top-0 left-0 z-[1001] pointer-events-none"
-          }
+          className="pointer-events-none fixed left-0 top-0 z-[1001] opacity-0 [@media(any-pointer:coarse)]:hidden"
           width={cursorSize}
           height={cursorSize}
           viewBox="0 0 20 20"
-          style={{ opacity: 0 }}
         >
           <circle cx="10" cy="10" r="5" fill={cursorColor} opacity="0.7" />
         </svg>

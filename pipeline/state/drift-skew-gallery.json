@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drift-skew-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className and ariaLabel props. Gate warning: style tag without template literal (concatenated CSS with per-instance id, kept). Google Fonts loader kept. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:31:30.735Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-12T15:59:00.978Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/drift-skew-gallery/drift-skew-gallery.jsx",
+    "metaKey": "components/cards-galleries/drift-skew-gallery/drift-skew-gallery.json",
+    "codeSha256": "6926005283af87d6e69ea9c7a7034d0e8c411de784759355a8226b1c6c2ff212",
+    "codeFile": "drift-skew-gallery.jsx",
+    "publishedAt": "2026-11-12T15:58:35.747Z",
+    "metaHash": "f22395338ad35f2c33037370df56b00f9266b9aaea98b2116287f1ff4b0cf275"
+  }
 }

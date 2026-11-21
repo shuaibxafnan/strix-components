@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "stagger-toggle-switches",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed gsap-toggle-switches -> stagger-toggle-switches. CDN loader replaced with dynamic imports (gsap, gsap/EasePack). Removed h1 heading and props, bgColor demo background, min-h-screen, font classes (heading removal ambiguous). Frame added. CSS scoped under .stagger-toggle-root. Variants: none.",
-  "updatedAt": "2026-11-07T06:17:43.523Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T18:41:06.780Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/stagger-toggle-switches/stagger-toggle-switches.jsx",
+    "metaKey": "components/ui-elements/stagger-toggle-switches/stagger-toggle-switches.json",
+    "codeSha256": "8b533c5393da876c327894e03ba4d6febec1664afb02dd4fc638c1b423be7ef0",
+    "codeFile": "stagger-toggle-switches.jsx",
+    "publishedAt": "2026-11-14T18:40:09.056Z",
+    "metaHash": "173221f91274c291c76ba0ec90448b5258dd22012e6412247a8d2f24369bfbba"
+  }
 }

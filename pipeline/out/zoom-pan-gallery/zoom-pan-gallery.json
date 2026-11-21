@@ -3,15 +3,15 @@
   "name": "Zoom Pan Gallery",
   "category": "cards-galleries",
   "isReactBits": false,
-  "description": "Fullscreen grid of images on a pannable canvas. Arrow keys or a minimap move between cells, a slider and wheel zoom out, and a click expands the selected image fullscreen.",
+  "description": "Fullscreen grid of images on a pannable canvas. Arrow keys or a minimap move between cells, the mouse wheel zooms out, and a click expands the selected image fullscreen.",
   "contents": [
     "Square grid of fullscreen image cells",
-    "Minimap, crosshair, vertical zoom slider, close button, loading spinner"
+    "Minimap, crosshair, close button, loading spinner"
   ],
   "behavior": [
     "Preloads images then fades the gallery in",
     "Arrow keys move the selection, Enter toggles expand",
-    "Mouse wheel and slider change zoom level",
+    "Mouse wheel changes zoom level",
     "Canvas pans with eased transform between cells"
   ],
   "props": [
@@ -81,11 +81,6 @@
       "default": true
     },
     {
-      "name": "showZoom",
-      "type": "boolean",
-      "default": true
-    },
-    {
       "name": "showBack",
       "type": "boolean",
       "default": true
@@ -104,11 +99,6 @@
       "name": "maxZoom",
       "type": "number",
       "default": 0.75
-    },
-    {
-      "name": "zoomStep",
-      "type": "number",
-      "default": 0.041666666666666664
     },
     {
       "name": "backLabel",
@@ -176,11 +166,6 @@
       "default": "expand image"
     },
     {
-      "name": "zoomLabel",
-      "type": "string",
-      "default": "zoom"
-    },
-    {
       "name": "className",
       "type": "string",
       "default": ""
@@ -200,7 +185,7 @@
     "Images, grid size, start cell",
     "Colors, radius, gap, minimap and button styling",
     "Labels, zoom range, easing and speeds",
-    "Toggle minimap, zoom slider, crosshair and close button"
+    "Toggle minimap, crosshair and close button"
   ],
   "needsCodeEdit": [
     {
@@ -214,8 +199,7 @@
   ],
   "fixed": [
     "Root and cells are sized to the viewport (100vw by 100vh), so the gallery is full screen",
-    "Listens to keydown and wheel on document while mounted",
-    "Zoom slider is a fixed-size vertical control"
+    "Listens to keydown and wheel on document while mounted"
   ],
   "mood": [
     "immersive",

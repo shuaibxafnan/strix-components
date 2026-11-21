@@ -4,12 +4,21 @@
   "sourceHash": "4db37002bdf486d7479ac50274ff61862e324df000733af8dab28e8ad98d3ead",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "neon-horizon-reveal",
+  "slug": "neon-depth-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. className added; dead [data-desc] tween removed; maskColor added to useMemo deps. next/font Tomorrow and fixed loader overlay kept (fixed). No frame, no variants.",
-  "updatedAt": "2026-11-01T10:03:43.745Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:21:48.879Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/neon-depth-reveal/neon-depth-reveal.jsx",
+    "metaKey": "components/backgrounds-3d/neon-depth-reveal/neon-depth-reveal.json",
+    "codeSha256": "73200145296da0b55758a29bb4025c6130f5ba6a7729d3d253d593cbb6e42871",
+    "codeFile": "neon-depth-reveal.jsx",
+    "publishedAt": "2026-11-13T19:33:37.121Z",
+    "metaHash": "174d4d0b0fd7cb19cdd3d71703c236322566a4ac3d4a8b5b92245e9537d2c089"
+  }
 }

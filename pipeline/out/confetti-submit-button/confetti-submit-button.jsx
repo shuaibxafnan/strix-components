@@ -289,7 +289,7 @@ export default function ConfettiSubmitButton({
         disabled={isDisabled}
         className="relative block w-[150px] h-10 text-white font-medium text-[14px] bg-transparent border-none outline-none overflow-hidden cursor-pointer active:scale-95 transition-transform z-[1] [-webkit-tap-highlight-color:transparent]"
       >
-          <div
+        <div
           className="absolute inset-0 h-full mx-auto rounded-[50px] shadow-[inset_0_2px_5px_rgba(0,0,0,0.4)] transition-all ease-out duration-300"
           style={{
             backgroundColor: buttonBg,
@@ -303,7 +303,7 @@ export default function ConfettiSubmitButton({
           }}
         />
 
-          <div
+        <div
           className="absolute inset-0 w-full h-full flex items-center justify-center transition-all duration-300"
           style={{
             transform: "translate(-50%, -50%)",
@@ -314,27 +314,28 @@ export default function ConfettiSubmitButton({
           }}
         >
           <svg
-            className="inline-block fill-none transition-all mr-[5px]"
-            viewBox="0 0 13 12.2"
+            className="block shrink-0 fill-none mr-[6px]"
+            viewBox="0 0 24 24"
+            aria-hidden="true"
             style={{
               color: submitColor,
-              width: "14px",
-              height: "14px",
+              width: "16px",
+              height: "16px",
               stroke: "currentColor",
-              strokeWidth: "2",
+              strokeWidth: "2.25",
               strokeLinecap: "round",
               strokeLinejoin: "round",
               opacity: btnState === "ready" ? 1 : 0,
-              top: btnState === "ready" ? "1px" : "30px",
-              position: "relative",
+              transform:
+                btnState === "ready" ? "translateY(0)" : "translateY(30px)",
               transition:
                 btnState === "ready"
-                  ? "top 0.4s ease 600ms, opacity 0.3s linear 600ms"
-                  : "top 0.4s ease, opacity 0.3s linear",
+                  ? "transform 0.4s ease 600ms, opacity 0.3s linear 600ms"
+                  : "transform 0.4s ease, opacity 0.3s linear",
             }}
           >
-            <polyline points="2,7.1 6.5,11.1 11,7.1" />
-            <line x1="6.5" y1="1.2" x2="6.5" y2="10.3" />
+            <path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z" />
+            <path d="m21.854 2.147-10.94 10.939" />
           </svg>
           <span className="relative inline-flex overflow-hidden">
             {submitText.split("").map((char, index) => (
@@ -358,7 +359,7 @@ export default function ConfettiSubmitButton({
           </span>
         </div>
 
-          <div
+        <div
           className="absolute inset-0 w-full h-full flex items-center justify-center transition-all"
           style={{
             transform: "translate(-50%, -50%)",
@@ -401,7 +402,7 @@ export default function ConfettiSubmitButton({
           </svg>
         </div>
 
-          <div
+        <div
           className="absolute inset-0 w-full h-full flex items-center justify-center transition-all duration-300"
           style={{
             transform: "translate(-50%, -50%)",

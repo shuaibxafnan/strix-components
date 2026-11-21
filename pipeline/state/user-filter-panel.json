@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "user-filter-panel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Frame kept, demo bg/overflow-hidden/m-0 dropped, className merged. Added searchPlaceholder, emptyText, className. Removed empty {} remnants, added fetch and font link cleanup. Kept Google Fonts link and randomuser.me fetch. No variants.",
-  "updatedAt": "2026-11-01T15:17:20.431Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:58.101Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/user-filter-panel/user-filter-panel.jsx",
+    "metaKey": "components/ui-elements/user-filter-panel/user-filter-panel.json",
+    "codeSha256": "fcabd311fdca4962e9f65619695faf7c3d4ddc9ea0c3d6860d6563402fc32b12",
+    "codeFile": "user-filter-panel.jsx",
+    "publishedAt": "2026-11-15T09:16:52.184Z",
+    "metaHash": "8cab369c11e90575f70d74bd537d79f7474b407cfba2c5e7a8170307a7322f33"
+  }
 }

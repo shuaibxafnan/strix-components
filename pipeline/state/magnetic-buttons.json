@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "magnetic-buttons",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. Author credit links and bgColor removed; fillLabel, hollowLabel, className added; flex-wrap added. Cursor uses pageX/pageY with fixed position, drifts on scroll. Varela Round font must be loaded by host. No variants.",
-  "updatedAt": "2026-11-01T09:39:15.299Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.216Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/magnetic-buttons/magnetic-buttons.jsx",
+    "metaKey": "components/ui-elements/magnetic-buttons/magnetic-buttons.json",
+    "codeSha256": "4f7cff385ddfe77f2174215c987ee6c76d111dccd4266f1cf4145bc41e45b072",
+    "codeFile": "magnetic-buttons.jsx",
+    "publishedAt": "2026-11-10T17:46:14.530Z",
+    "metaHash": "cc0dd485f73971efd714b1e6a80f070161e2c6011162151fa8ccbc10f5b1c84f"
+  }
 }

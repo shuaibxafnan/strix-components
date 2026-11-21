@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "clip-slice-cards",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/imagesloaded -> npm dynamic imports; className prop; root fade-in tween killed on unmount; gsap.config trialWarn removed. Card link has no href (needsCodeEdit). Gates passed.",
-  "updatedAt": "2026-11-01T05:07:29.358Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T14:09:57.380Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/clip-slice-cards/clip-slice-cards.jsx",
+    "metaKey": "components/cards-galleries/clip-slice-cards/clip-slice-cards.json",
+    "codeSha256": "6a223488cfb503f8b530cacb67beb282b863c01c64ac17c72bd5368f97610f18",
+    "codeFile": "clip-slice-cards.jsx",
+    "publishedAt": "2026-11-10T14:09:56.112Z",
+    "metaHash": "39b16f1dfc263a3e177737475bc28c47d7a60301da6f63ab055b50f0ff3a0528"
+  }
 }

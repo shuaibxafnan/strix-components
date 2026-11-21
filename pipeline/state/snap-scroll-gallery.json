@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "snap-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "className and photoCreditLabel added, rAF cleanup on unmount. Dark-mode classes kept. Invalid grid-auto classes left unchanged. Page scroll takeover. No variants.",
-  "updatedAt": "2026-11-01T12:56:55.953Z",
+  "updatedAt": "2026-11-12T16:13:03.349Z",
   "gateOutput": "gates passed"
 }

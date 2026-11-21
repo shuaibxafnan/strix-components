@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-spin-away",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline and tweens killed on unmount, className added, mobile nav offsets, console.error and trialWarn removed. Nav has no aria-labels. No variants.",
-  "updatedAt": "2026-11-01T12:50:02.660Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.477Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-spin-away/slideshow-spin-away.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-spin-away/slideshow-spin-away.json",
+    "codeSha256": "c6271a4e4c093adad910eb854b270303f3c755c7cdb10ad452cc222add7599bf",
+    "publishedAt": "2026-11-08T19:03:48.584Z",
+    "codeFile": "slideshow-spin-away.jsx",
+    "metaHash": "460657584014caac40def5470a0e89dea716e3944e372f92d10e2165f1cfcd8b"
+  }
 }

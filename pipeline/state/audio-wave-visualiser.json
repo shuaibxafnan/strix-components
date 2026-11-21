@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "audio-wave-visualiser",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Export renamed AudioWaveVisualizer -> AudioWaveVisualiser. next/font/google imports (Boldonse, Bodoni_Moda) kept; conflicts with no-font-imports rule, reviewer to decide. Gates passed.",
-  "updatedAt": "2026-10-31T19:55:52.560Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.694Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/audio-wave-visualiser/audio-wave-visualiser.jsx",
+    "metaKey": "components/backgrounds-3d/audio-wave-visualiser/audio-wave-visualiser.json",
+    "codeSha256": "5ebf51316d78d37124b0f145259334b15153ad0f3166944ef8eb7ec51dbd519a",
+    "publishedAt": "2026-11-08T15:22:49.835Z",
+    "codeFile": "audio-wave-visualiser.jsx",
+    "metaHash": "49b13ffc29b3d7f29c8d46967d7d7c4b89ba01e232c3ab9c93b5e85253b7ea87"
+  }
 }

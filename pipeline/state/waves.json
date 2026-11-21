@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "waves",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category backgrounds-3d. Variants on lineStyle (solid, dashed). Needs WebGL2 and RG32F, no fallback. GPU heavy at small spacing. Parent must be positioned/sized. Honors reduced motion.",
-  "updatedAt": "2026-11-01T15:30:50.232Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:45.034Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/waves/waves.jsx",
+    "metaKey": "components/backgrounds-3d/waves/waves.json",
+    "codeSha256": "ef2b240927b8277625577e79d623c494bedbec2f139d00a6622ef78d8af22ff8",
+    "publishedAt": "2026-11-07T18:24:52.132Z",
+    "codeFile": "waves.jsx",
+    "metaHash": "3a08a23d5fedc00a96d02bb3bdc76531d490d79b9a69c476d28c445009ca3319"
+  }
 }

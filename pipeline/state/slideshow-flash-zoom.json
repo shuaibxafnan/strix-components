@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-flash-zoom",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline killed on unmount, className and nav aria-labels added, mobile nav offsets, console.error removed. No variants.",
-  "updatedAt": "2026-11-01T12:44:53.245Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.067Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-flash-zoom/slideshow-flash-zoom.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-flash-zoom/slideshow-flash-zoom.json",
+    "codeSha256": "410444dec064963413ffc54b20f7c3a29e66996f80671291f6e90e432a36b1ac",
+    "publishedAt": "2026-11-08T19:01:58.097Z",
+    "codeFile": "slideshow-flash-zoom.jsx",
+    "metaHash": "89d6897eb1fecd70a025325fd8ce3d8ad3adfedebf61aaf1a414e546e024e073"
+  }
 }

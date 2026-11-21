@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "baked-room-viewer",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed modern-baked-room-viewer -> baked-room-viewer. CDN script tags replaced by npm three with dynamic imports. Removed placeholder title header. Loader/button/hint text and loader bg made props. Frame: none (fixed full-bleed). Variants: none. Responsive: already ok (padding and hint width tweaks).",
-  "updatedAt": "2026-11-01T09:47:37.702Z",
+  "updatedAt": "2026-11-08T14:07:23.788Z",
   "gateOutput": "gates passed"
 }

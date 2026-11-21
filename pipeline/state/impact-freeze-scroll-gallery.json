@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "impact-freeze-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. Category cards-galleries. CDN loader replaced by dynamic imports of gsap, ScrollTrigger, lenis, imagesloaded. className added, unused rootRef and empty placeholders removed. Google Fonts injection kept. Lenis scroll takeover, body background sync, fixed overlays noted in fixed.",
-  "updatedAt": "2026-11-01T08:43:04.872Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T18:09:12.381Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/impact-freeze-scroll-gallery/impact-freeze-scroll-gallery.jsx",
+    "metaKey": "components/cards-galleries/impact-freeze-scroll-gallery/impact-freeze-scroll-gallery.json",
+    "codeSha256": "7df2efc5ca83ede409cd565cdfba74908d72bbd25f0cb193277d39ea5647904e",
+    "codeFile": "impact-freeze-scroll-gallery.jsx",
+    "publishedAt": "2026-11-10T18:08:20.818Z",
+    "metaHash": "de0aa107a24261c23895a91c649f2d39e758ef53e55736f266f803395424b25b"
+  }
 }

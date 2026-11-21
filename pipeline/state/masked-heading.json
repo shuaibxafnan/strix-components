@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "masked-heading",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. text-effects. Dependency gsap. reveal variants documented. ...rest left out of props (gate), noted in fixed. Needs media src to show anything; touch gets no hover effects.",
-  "updatedAt": "2026-11-01T09:41:50.453Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.875Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/masked-heading/masked-heading.jsx",
+    "metaKey": "components/text-effects/masked-heading/masked-heading.json",
+    "codeSha256": "157a0f9dcb44a1f029d2eabcfee4517d792e25ed452bad761f2c6d187cd03b00",
+    "publishedAt": "2026-11-07T18:08:21.288Z",
+    "codeFile": "masked-heading.jsx",
+    "metaHash": "b8c78a0d91c369d7ca954842f85c2de3f06f04d0d77605a158b3be37a5b5a8de"
+  }
 }

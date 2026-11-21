@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "elastic-grid-center-lag",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loadScript replaced by dynamic npm imports (gsap, ScrollTrigger, ScrollSmoother, imagesloaded); added className; removed unused rep param; fixed console error prefix. ScrollSmoother takeover and normalizeScroll in fixed. Overlay gradient colors hardcoded. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:38:05.600Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:30:06.808Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/elastic-grid-center-lag/elastic-grid-center-lag.jsx",
+    "metaKey": "components/cards-galleries/elastic-grid-center-lag/elastic-grid-center-lag.json",
+    "codeSha256": "d38a1cac853afa2302c96e619815d0798866128da91b8beb8e55f92ccee998bc",
+    "codeFile": "elastic-grid-center-lag.jsx",
+    "publishedAt": "2026-11-12T16:30:04.220Z",
+    "metaHash": "acf3002ceb24c0a2fbfa1cda3badd3e559de92ec862359b55bd3c25d75b8e7d6"
+  }
 }

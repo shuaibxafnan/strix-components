@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "text-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN loaders replaced with npm dynamic imports of gsap, ScrollTrigger, lenis, split-type; props backgroundColor, textColor, className added; full cleanup on unmount; mobile max-w-[90%]. Gates passed.",
-  "updatedAt": "2026-11-01T14:14:19.636Z",
+  "updatedAt": "2026-11-15T10:58:59.915Z",
   "gateOutput": "gates passed"
 }

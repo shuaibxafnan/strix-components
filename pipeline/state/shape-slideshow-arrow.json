@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "arrow-clip-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "shape-slideshow-arrow -> arrow-clip-slideshow; replaced CDN gsap script with dynamic import of gsap; title default Mooz -> Stories; frame: none (full-width slider); variants: none; responsive: tightened nav spacing and counter pill on mobile",
-  "updatedAt": "2026-11-01T11:47:06.660Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-10T14:08:17.321Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/arrow-clip-slideshow/arrow-clip-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/arrow-clip-slideshow/arrow-clip-slideshow.json",
+    "codeSha256": "b29daea141d659601d1b9169afb9030b7409f86d56a647731dda9fb54431de3e",
+    "codeFile": "arrow-clip-slideshow.jsx",
+    "publishedAt": "2026-11-10T14:04:17.117Z",
+    "metaHash": "1dbb1444c638d67a92ba230b098430112aa89496d48c48457e76847f6cb0c541"
+  }
 }

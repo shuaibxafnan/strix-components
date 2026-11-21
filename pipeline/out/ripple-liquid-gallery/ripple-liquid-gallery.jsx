@@ -255,7 +255,7 @@ export default function RippleLiquidGallery({
   return (
     <div
       ref={containerRef}
-      className={`w-full px-6 py-16 md:px-12 ${className}`}
+      className={`w-full px-6 min-h-screen flex items-center justify-center py-16 md:px-12 ${className}`}
       style={{ backgroundColor, color: textColor }}
     >
       <div className="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-7xl mx-auto md:auto-rows-[170px]">

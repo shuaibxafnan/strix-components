@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "fuzzy-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category text-effects. Variants on direction: horizontal, vertical, both. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:23:21.470Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.724Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/fuzzy-text/fuzzy-text.jsx",
+    "metaKey": "components/text-effects/fuzzy-text/fuzzy-text.json",
+    "codeSha256": "1a2f591d802638fa7454e1d8bac5b22fa8c399dfa0087457f2a9418357e6e94b",
+    "publishedAt": "2026-11-07T17:58:26.484Z",
+    "codeFile": "fuzzy-text.jsx",
+    "metaHash": "c64b4060ee66db0834fed3c9f5d8f60f0a4ab7f87c9b54bc7d4544addcedab9f"
+  }
 }

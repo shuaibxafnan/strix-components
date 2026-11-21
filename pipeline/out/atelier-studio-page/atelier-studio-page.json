@@ -378,19 +378,6 @@
             "default": "Thank you for taking the time to explore our studio. No matter how small your project or inquiry may be, we'd love to hear from you. Let's start with a conversation."
         },
         {
-            "name": "officeLabel",
-            "type": "string",
-            "default": "OUR OFFICE"
-        },
-        {
-            "name": "officeAddressLines",
-            "type": "string[]",
-            "default": [
-                "2F, 3-12-8 Aoyama",
-                "Minato-ku, Tokyo 107-0062, Japan"
-            ]
-        },
-        {
             "name": "footerTitle",
             "type": "string",
             "default": "GET IN TOUCH"

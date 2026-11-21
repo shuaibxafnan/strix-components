@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fisheye-hover-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed StudioSessionGallery to FisheyeHoverGallery. CDN gsap loader replaced with npm dynamic import; deps gsap, three. Root w-full, className added; grid 2 cols below md, 12 above. Kept next/font Instrument_Serif.",
-  "updatedAt": "2026-11-01T13:59:21.551Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:16.234Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/fisheye-hover-gallery/fisheye-hover-gallery.jsx",
+    "metaKey": "components/cards-galleries/fisheye-hover-gallery/fisheye-hover-gallery.json",
+    "codeSha256": "7283ffab35d21357bb3196c1e9e80b6b9a7e43ae6f78f03ba4e823547ec37e3a",
+    "codeFile": "fisheye-hover-gallery.jsx",
+    "publishedAt": "2026-11-10T18:22:36.549Z",
+    "metaHash": "9aa074dc8767d3ee8799fa110361b43906dc536ef3459511849de5d57e2abea5"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cloth-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN three/cannon/gsap -> npm dynamic imports (not installed or run); PlaneBufferGeometry -> PlaneGeometry. Removed dead title text system (titleColor, titleFontFamily, titleFontSize, titleFontWeight, titleLetterSpacing, titleLineHeight, titleUppercase, titleBlendMode, textDuration, textStagger, hideTexts, revealTexts, splits) as splitRef was never attached - ambiguous. Wheel handler blocks page scroll. Slides gained optional alt. Gates passed.",
-  "updatedAt": "2026-11-01T05:09:29.854Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.943Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/cloth-slideshow/cloth-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/cloth-slideshow/cloth-slideshow.json",
+    "codeSha256": "dd95c2b46b3428956c24d404d04fe02a7be817a6f52c55e9d75eb7f789e35556",
+    "codeFile": "cloth-slideshow.jsx",
+    "publishedAt": "2026-11-10T12:25:03.801Z",
+    "metaHash": "e7014f9513d79e27ca748e89168c07ae9d9f7f88a0e8273a7dbdfd19c835955f"
+  }
 }

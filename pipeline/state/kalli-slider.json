@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "tile-image-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed kalli-slider -> tile-image-slider (brand name). Frame: none (full-screen slider). Variants: none. Responsive: fixed (fluid title size/offset, smaller pill and thumb on mobile, wider title). Replaced CDN gsap script loader with dynamic import of gsap npm; added cleanup of timelines. Added tile alt, nextLabel, buttonAriaLabel, className props. Kept Google Fonts @import.",
-  "updatedAt": "2026-11-01T09:11:17.017Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.516Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/tile-image-slider/tile-image-slider.jsx",
+    "metaKey": "components/sliders-carousels/tile-image-slider/tile-image-slider.json",
+    "codeSha256": "da7684eed77c92ab6dac7b43358e20bcbc5bccb4fbe475dfbf2a5261e31941b0",
+    "codeFile": "tile-image-slider.jsx",
+    "publishedAt": "2026-11-11T17:14:26.427Z",
+    "metaHash": "c8b900d4897aa9265a1607723956107baf9a6673ffae1cbff27479b2b85301e0"
+  }
 }

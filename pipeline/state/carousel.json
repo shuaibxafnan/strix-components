@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category sliders-carousels. Variants: effect (tilt, slide, scale, fade, cube). Needs @hugeicons packages and Tailwind. Gates passed.",
-  "updatedAt": "2026-11-01T04:59:08.813Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.998Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/carousel/carousel.jsx",
+    "metaKey": "components/sliders-carousels/carousel/carousel.json",
+    "codeSha256": "d3e11efbafa0a25d6eefd1b2f3f1f10085e1af7e2d795da02b46b23339b1cafb",
+    "publishedAt": "2026-11-07T17:27:32.061Z",
+    "codeFile": "carousel.jsx",
+    "metaHash": "31940b12324a09bcda94c1c07e14f8ddf2b22321cc068a98470d42988c95fa0b"
+  }
 }

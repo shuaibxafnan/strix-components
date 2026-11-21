@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "spotlight-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className added. Empty comments removed. mousemove -> pointermove, cleaned on unmount. No frame, no variants. Kept pt-5 and 50% defaults.",
-  "updatedAt": "2026-11-01T13:13:30.546Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:42.185Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/spotlight-cursor/spotlight-cursor.jsx",
+    "metaKey": "components/cursor-effects/spotlight-cursor/spotlight-cursor.json",
+    "codeSha256": "d04d6316123639c812a8363772e02d8021b9c51bd54ec21127dde376e2eafd9e",
+    "codeFile": "spotlight-cursor.jsx",
+    "publishedAt": "2026-11-14T18:43:57.012Z",
+    "metaHash": "e55f4a35092ef2572ce51ef9fa3834c1dd611bb1440bdc995d7ed38c77ca7076"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "darkness-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Added className, backgroundColor (default #050505); w-screen to w-full. Hanken Grotesk font links kept (template allows existing font imports); review. Cursor light position fixed, no touch equivalent (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:09:07.646Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:41:16.856Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/darkness-slider/darkness-slider.jsx",
+    "metaKey": "components/sliders-carousels/darkness-slider/darkness-slider.json",
+    "codeSha256": "332188a22019af08e323194b2cbda298e6cfaa1ca576488b7d55f754ccbf664b",
+    "codeFile": "darkness-slider.jsx",
+    "publishedAt": "2026-11-11T14:59:01.486Z",
+    "metaHash": "374e5004388aef49286a38c1af1cfe7960e48f1b560c09a6973f65eda31e8738"
+  }
 }

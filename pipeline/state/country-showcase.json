@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "country-showcase",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Demo wrapper removed; backgroundColor prop default #eaeaea; added text/label/className props; type=button on buttons; thumbnails hidden below md; no frame; no variants.",
-  "updatedAt": "2026-11-01T06:00:02.702Z",
+  "updatedAt": "2026-11-11T15:56:17.353Z",
   "gateOutput": "gates passed"
 }

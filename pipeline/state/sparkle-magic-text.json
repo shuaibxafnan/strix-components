@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "sparkle-magic-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Frame added, demo bg and glow blobs removed (glows possibly part of effect). textColor prop added, default dark. style jsx global -> plain style. Mounted gate kept.",
-  "updatedAt": "2026-11-01T13:05:46.460Z",
+  "updatedAt": "2026-11-15T09:30:35.131Z",
   "gateOutput": "gates passed"
 }

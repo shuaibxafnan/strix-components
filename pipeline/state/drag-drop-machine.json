@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drag-drop-machine",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. bg-stone-950 replaced by bgColor prop; label props added; className added; clearTimeout on unmount; mobile gap-12. Mouse events only, no touch support (fixed). Machine State badge kept. No frame change; no variants.",
-  "updatedAt": "2026-11-01T06:21:48.335Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:23:09.839Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/drag-drop-machine/drag-drop-machine.jsx",
+    "metaKey": "components/ui-elements/drag-drop-machine/drag-drop-machine.json",
+    "codeSha256": "e0744d195b045f664bf952e3ad53814f0f6318f2b13e8d1e51ab80e0231c75b1",
+    "codeFile": "drag-drop-machine.jsx",
+    "publishedAt": "2026-11-12T16:23:08.518Z",
+    "metaHash": "3a708bfe5f186570c12ce017aeac695923edde59655a78c2b37f18861e941953"
+  }
 }

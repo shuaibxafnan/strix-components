@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cosmic-warp-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap -> import('gsap'); full unmount cleanup; backgroundColor/textColor/className props; stray character removed from max-w-full class. Drag-line and thumb strip rgba colors hardcoded (needsCodeEdit). Gates passed.",
-  "updatedAt": "2026-11-01T05:18:03.062Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:18.841Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/cosmic-warp-slideshow/cosmic-warp-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/cosmic-warp-slideshow/cosmic-warp-slideshow.json",
+    "codeSha256": "98a137271d5be3c3bdcc34dcf44765a9c51c802b2ef26128b4090f8ef8668e93",
+    "codeFile": "cosmic-warp-slideshow.jsx",
+    "publishedAt": "2026-11-10T12:39:58.410Z",
+    "metaHash": "2ab63415051d9a58ea9482cdb9084bc7fb905e17029ff1f1730064c16302d6ec"
+  }
 }

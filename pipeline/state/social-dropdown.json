@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "social-dropdown",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Frame kept, bg dropped. Props: platforms, textColor, className. defaultPlatform now 'Facebook' (case-insensitive). Removed empty comments, selection style, capitalize. Kept font link, removed on unmount.",
-  "updatedAt": "2026-11-01T13:03:49.927Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:57.712Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/social-dropdown/social-dropdown.jsx",
+    "metaKey": "components/ui-elements/social-dropdown/social-dropdown.json",
+    "codeSha256": "35bf1c8156249452f354159ba122ae44f209654a5c529848f064c5e08bfcdb14",
+    "codeFile": "social-dropdown.jsx",
+    "publishedAt": "2026-11-15T09:36:49.321Z",
+    "metaHash": "26c9380ea351a72889dca508df04facd51a6e56d5ea37d31ba00b9e5b465ca0b"
+  }
 }

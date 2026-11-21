@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "glow-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Frame added from demo wrapper; bgColor moved onto button. Removed empty comment placeholders. Added textColor, className props. Font size clamp, max-w-full. Variants: none.",
-  "updatedAt": "2026-11-01T07:45:47.437Z",
+  "updatedAt": "2026-11-10T17:40:22.390Z",
   "gateOutput": "gates passed"
 }

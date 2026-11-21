@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hero-intro-splash",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed fixed Studio navbar and props navBrandLabel, navBrandHref, menuLabel, navFontSize (ambiguous). Frame: none. Variants: none. Responsive ok. next/font/google kept; ties to Next.js. Category scroll-section-layouts.",
-  "updatedAt": "2026-11-01T08:05:58.071Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:51:27.413Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/hero-intro-splash/hero-intro-splash.jsx",
+    "metaKey": "components/scroll-section-layouts/hero-intro-splash/hero-intro-splash.json",
+    "codeSha256": "a97c10a2719fa683f2dbdf224b9b0f5a3af2bc8e6f01235cf0b4d9afb5e38c6e",
+    "codeFile": "hero-intro-splash.jsx",
+    "publishedAt": "2026-11-12T16:51:26.216Z",
+    "metaHash": "54bca49be87220050a3cbd103764822511c894d3ba992a8dece27daffc21e038"
+  }
 }

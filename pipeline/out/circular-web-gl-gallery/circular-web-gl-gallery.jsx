@@ -103,35 +103,14 @@ const IMAGE_FRAGMENT = [
   "}",
 ].join("\n");
 
-const BG_VERTEX = [
-  "attribute vec3 position;",
-  "attribute vec3 normal;",
-  "uniform mat4 modelViewMatrix;",
-  "uniform mat4 projectionMatrix;",
-  "void main() {",
-  "  gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);",
-  "}",
-].join("\n");
-
-const BG_FRAGMENT = [
-  "precision highp float;",
-  "uniform vec3 uColor;",
-  "void main() {",
-  "  gl_FragColor.rgb = uColor;",
-  "  gl_FragColor.a = 1.0;",
-  "}",
-].join("\n");
-
 const lerpFn = (a, b, t) => a + (b - a) * t;
 const mapFn = (n, a1, b1, a2, b2) => ((n - a1) / (b1 - a1)) * (b2 - a2) + a2;
-const randomFn = (min, max) => Math.random() * (max - min) + min;
 
 export default function CircularWebGlGallery({
   items = DEFAULT_ITEMS,
   duplicate = true,
-  bgColor = "#cbcabd",
-  textColor = "#545050",
-  planeColor = "#c4c3b6",
+  bgColor = "#0a0a0a",
+  textColor = "#fafafa",
   bendRadius = 75,
   bendOffset = 74.5,
   rotateAmount = 1,
@@ -147,11 +126,7 @@ export default function CircularWebGlGallery({
   waveSpeed = 0.04,
   cameraFov = 45,
   cameraZ = 20,
-  bgPlaneCount = 50,
-  bgPlaneDrift = 0.05,
   showCaption = true,
-  heading = "Circular Gallery",
-  tagline = "an endless webgl carousel",
   className = "",
 }) {
   const wrapRef = useRef(null);
@@ -202,7 +177,6 @@ export default function CircularWebGlGallery({
           heightSegments: 50,
           widthSegments: 100,
         });
-        const bgGeometry = new Plane(gl);
 
         const scroll = {
           ease: scrollEase,
@@ -263,14 +237,6 @@ export default function CircularWebGlGallery({
           };
         });
 
-        const bgProgram = new Program(gl, {
-          vertex: BG_VERTEX,
-          fragment: BG_FRAGMENT,
-          uniforms: { uColor: { value: new Color(planeColor) } },
-          transparent: true,
-        });
-        const bgMeshes = [];
-
         const layoutMedia = (media) => {
           const scale = screen.height / 1500;
           media.plane.scale.y =
@@ -303,28 +269,6 @@ export default function CircularWebGlGallery({
         };
 
         onResize();
-
-        for (let i = 0; i < bgPlaneCount; i++) {
-          const mesh = new Mesh(gl, {
-            geometry: bgGeometry,
-            program: bgProgram,
-          });
-          const scale = randomFn(0.75, 1);
-          mesh.scale.x = 1.6 * scale;
-          mesh.scale.y = 0.9 * scale;
-          mesh.speed = randomFn(0.75, 1);
-          mesh.xExtra = 0;
-          mesh.x = mesh.position.x = randomFn(
-            -viewport.width * 0.5,
-            viewport.width * 0.5,
-          );
-          mesh.y = mesh.position.y = randomFn(
-            -viewport.height * 0.5,
-            viewport.height * 0.5,
-          );
-          bgMeshes.push(mesh);
-          scene.addChild(mesh);
-        }
 
         const snap = () => {
           if (!snapToItem || !medias.length) return;
@@ -391,7 +335,7 @@ export default function CircularWebGlGallery({
             plane.position.x = media.x - scroll.current - media.extra;
             plane.position.y =
               Math.cos((plane.position.x / media.widthTotal) * Math.PI) *
-                bendRadius -
+              bendRadius -
               bendOffset;
             plane.rotation.z =
               mapFn(
@@ -414,21 +358,6 @@ export default function CircularWebGlGallery({
               media.extra -= media.widthTotal;
             if (direction === "left" && isAfter)
               media.extra += media.widthTotal;
-          });
-
-          bgMeshes.forEach((mesh) => {
-            mesh.position.x =
-              mesh.x - scroll.current * mesh.speed - mesh.xExtra;
-            const viewportOffset = viewport.width * 0.5;
-            const widthTotal = viewport.width + mesh.scale.x;
-            const isBefore = mesh.position.x < -viewportOffset;
-            const isAfter = mesh.position.x > viewportOffset;
-            if (direction === "right" && isBefore) mesh.xExtra -= widthTotal;
-            if (direction === "left" && isAfter) mesh.xExtra += widthTotal;
-            mesh.position.y += bgPlaneDrift * mesh.speed;
-            if (mesh.position.y > viewport.height * 0.5 + mesh.scale.y) {
-              mesh.position.y -= viewport.height + mesh.scale.y;
-            }
           });
 
           updateCaption();
@@ -476,7 +405,6 @@ export default function CircularWebGlGallery({
     items,
     duplicate,
     bgColor,
-    planeColor,
     bendRadius,
     bendOffset,
     rotateAmount,
@@ -492,8 +420,6 @@ export default function CircularWebGlGallery({
     waveSpeed,
     cameraFov,
     cameraZ,
-    bgPlaneCount,
-    bgPlaneDrift,
     showCaption,
   ]);
 
@@ -505,16 +431,9 @@ export default function CircularWebGlGallery({
     >
       <div ref={canvasWrapRef} className="absolute inset-0" />
 
-      <div className="pointer-events-none relative z-[100] grid h-full w-full content-between p-8 text-center min-[53em]:grid-cols-[75%_25%] min-[53em]:p-12 min-[53em]:text-left">
-        <div className="min-[53em]:flex min-[53em]:items-baseline">
-          <h1 className="m-0 text-[15px] font-normal">{heading}</h1>
-          <p className="m-0 mt-2 text-[15px] opacity-50 min-[53em]:mt-0 min-[53em]:ml-4 min-[53em]:pl-4">
-            {tagline}
-          </p>
-        </div>
-
+      <div className="pointer-events-none relative z-[100] flex h-full w-full flex-col justify-end p-8 text-center min-[53em]:p-12 min-[53em]:text-left">
         {showCaption ? (
-          <div className="col-start-1 self-end min-[53em]:col-span-2">
+          <div>
             <p
               ref={captionRef}
               className="m-0 text-[clamp(1.5rem,4vw,3rem)] font-light leading-none tracking-tight"

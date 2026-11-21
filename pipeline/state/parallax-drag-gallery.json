@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "parallax-drag-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders. Added className. Window touchmove preventDefault blocks page scroll on touch while mounted; kept, recorded in fixed.",
-  "updatedAt": "2026-11-01T10:21:48.106Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:48.285Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/parallax-drag-gallery/parallax-drag-gallery.jsx",
+    "metaKey": "components/cards-galleries/parallax-drag-gallery/parallax-drag-gallery.json",
+    "codeSha256": "89f98ddfc942bf7b81aa95a837ef61e5ddd1335deaa237e6528e066c711e5304",
+    "publishedAt": "2026-11-08T14:35:18.971Z",
+    "codeFile": "parallax-drag-gallery.jsx",
+    "metaHash": "c2fda03bc661ea8c073f9a8fbdcb3df891f4f6c7fb2bb4d94bc21b17701ec7be"
+  }
 }

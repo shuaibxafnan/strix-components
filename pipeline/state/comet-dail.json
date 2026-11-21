@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "comet-dail",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. No variants. Needs motion. Default colors near white, needs dark background. Source filename Comet_Dail misspells CometDial; slug kept as comet-dail. Gates passed.",
-  "updatedAt": "2026-11-01T05:12:55.719Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.353Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/comet-dail/comet-dail.jsx",
+    "metaKey": "components/ui-elements/comet-dail/comet-dail.json",
+    "codeSha256": "a6062fad0dba9a042d68b02312361ef1ef875c82f748a2c5c9b340a948fb9ac9",
+    "publishedAt": "2026-11-07T17:44:47.992Z",
+    "codeFile": "comet-dail.jsx",
+    "metaHash": "b6a0c8f3faa6daee2e19f648ef0395fcd46c61a93dc7bf851d78b9e467dcc9f3"
+  }
 }

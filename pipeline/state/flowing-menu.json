@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "flowing-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Described only; imageShape variants pill/rounded/circle. Needs parent height. Agent gates not run (missing ajv).",
-  "updatedAt": "2026-10-31T19:15:56.816Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.800Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/flowing-menu/flowing-menu.jsx",
+    "metaKey": "components/navigation-menus/flowing-menu/flowing-menu.json",
+    "codeSha256": "a9eaa9dd0dee079c78b22b81ccc4da1031a7ece8a142b125763714f7ce03e441",
+    "publishedAt": "2026-11-07T17:54:27.055Z",
+    "codeFile": "flowing-menu.jsx",
+    "metaHash": "bc836df4a346dbab6647e595a7024d0cadc6b039cfd7c690eb1c96789261c140"
+  }
 }

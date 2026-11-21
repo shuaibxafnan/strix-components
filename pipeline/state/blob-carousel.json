@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "blob-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap -> import('gsap'); frame added (was min-h-screen); removed unused prevActive and scaledSize; imageAlt and className props. Gates passed.",
-  "updatedAt": "2026-10-31T20:04:24.426Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:18.775Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/blob-carousel/blob-carousel.jsx",
+    "metaKey": "components/sliders-carousels/blob-carousel/blob-carousel.json",
+    "codeSha256": "b5ed849670d18835426216623415ce73416623a3fa83e61540c6e53f227d1e18",
+    "publishedAt": "2026-11-08T18:42:49.093Z",
+    "codeFile": "blob-carousel.jsx",
+    "metaHash": "2530813f61ee7d0e0f3a6bd8f8818cff9ad01469d7e0a5dbcd0cfca3715a23c0"
+  }
 }

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "dungeon-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop; w-screen -> w-full. Radius slider panel kept (ambiguous, could be demo control). Touch preventDefault in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:33:20.063Z",
+  "updatedAt": "2026-11-14T18:44:33.530Z",
   "gateOutput": "gates passed"
 }

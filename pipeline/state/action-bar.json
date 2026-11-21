@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "action-bar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added frame div; accentColor/accentBgColor/className props (selected glow now opaque, was 40% alpha). Removed empty comment remnants. Not rendered. Gates passed.",
-  "updatedAt": "2026-10-31T19:45:10.054Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:53:05.519Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/action-bar/action-bar.jsx",
+    "metaKey": "components/ui-elements/action-bar/action-bar.json",
+    "codeSha256": "65d0079ef70f2232f533984e6143765eb727191b0fe9054f44393d41572352b1",
+    "publishedAt": "2026-11-08T08:25:53.498Z",
+    "codeFile": "action-bar.jsx",
+    "metaHash": "59e2bd8d96835a023f825f6e84a3362fa7c289c72e3eeb9d332eabe4fbd75a5b"
+  }
 }

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "folder-hover-preview",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "folder-preveiw -> folder-hover-preview; no frame (section-like); no variant prop (variants are per-folder config in folders array); responsive: added max-w-full on grid so it wraps on mobile; kept placeholder dummy folders as part of look",
-  "updatedAt": "2026-11-01T07:18:08.137Z",
+  "updatedAt": "2026-11-14T10:51:09.393Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

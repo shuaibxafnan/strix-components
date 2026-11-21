@@ -10,6 +10,6 @@
   "attempt": 0,
   "comments": [],
   "note": "Renamed grid-slider-lenis -> column-grid-slider. CDN loading replaced with dynamic imports; deps gsap, lenis. Cleanup on unmount. Added className. Removed unused SpaceMono font-face and noise overlay (ambiguous). Mobile padding and stacked bottom row. Variants: none. Lenis takes over scroll; body overflow changed.",
-  "updatedAt": "2026-11-01T07:58:33.732Z",
+  "updatedAt": "2026-11-15T14:20:31.314Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

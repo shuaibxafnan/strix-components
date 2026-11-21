@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "play-pause-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed bgColor prop and demo root background (#ECEFFC, ambiguous) and empty comment stubs. Frame kept, className merged. hasMounted gate kept. Play/Pause letters hardcoded (needsCodeEdit). style jsx global -> plain style.",
-  "updatedAt": "2026-11-01T10:38:53.975Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.651Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/play-pause-button/play-pause-button.jsx",
+    "metaKey": "components/ui-elements/play-pause-button/play-pause-button.json",
+    "codeSha256": "5419a5b33684e80b9f17b987b9853b9083d840a880d3cc2bfe4659ff3cfd1c89",
+    "codeFile": "play-pause-button.jsx",
+    "publishedAt": "2026-11-10T17:42:12.030Z",
+    "metaHash": "cf216c52eeb83747763745dd787be68dcc4a135d32c5ceaeabec913b8e3aee91"
+  }
 }

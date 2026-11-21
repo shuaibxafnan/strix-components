@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "infinite-word-loop",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "renamed infinite-loop-slot -> infinite-word-loop; frame added (min-h-screen grid -> h-screen flex root); gsap CDN script loader replaced with dynamic npm import and gsap.context cleanup; removed unused fluidStyle and empty comment braces; responsive: already ok (fluid clamp font size)",
-  "updatedAt": "2026-11-01T08:49:14.902Z",
+  "updatedAt": "2026-11-11T16:14:05.602Z",
   "gateOutput": "gates passed"
 }

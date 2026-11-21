@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "drag-trail-stamp",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. IMAGES list cut from 12 to the one default image (ambiguous). min-h-screen to h-screen. GSAP CDN loader and gsapUrl prop replaced with import(gsap), in dependencies. Body cursor change kept, reset on unmount (fixed). No variants.",
-  "updatedAt": "2026-11-01T06:25:10.200Z",
+  "updatedAt": "2026-11-12T15:43:04.606Z",
   "gateOutput": "gates passed"
 }

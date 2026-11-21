@@ -433,6 +433,8 @@ export default function AdversityScroller({
   fonts = DEFAULT_FONTS,
   fontFaces = DEFAULT_FONT_FACES,
   fontUrl = DEFAULT_FONT_URL,
+  heroTitle = "The Patient Dragon",
+  heroText = "Scroll to follow its path through storms, mist and stillness.",
   bodyFont = 'Georgia, "Times New Roman", serif',
   baseFontSize = "16px",
   sizeScale = 1,
@@ -560,27 +562,27 @@ export default function AdversityScroller({
       if (killed) return;
 
       ctx = gsap.context(() => {
-      model.forEach((section) => {
-        const sectionEl = root.querySelector(
-          `[data-stc-section="${section.index}"]`,
-        );
-        if (!sectionEl) return;
+        model.forEach((section) => {
+          const sectionEl = root.querySelector(
+            `[data-stc-section="${section.index}"]`,
+          );
+          if (!sectionEl) return;
 
-        const clips = [...sectionEl.querySelectorAll("clipPath")];
-        const posters = [...sectionEl.querySelectorAll(".stc-poster")];
-        const inners = [...sectionEl.querySelectorAll(".stc-inner")];
-        if (!clips.length || !posters.length) return;
+          const clips = [...sectionEl.querySelectorAll("clipPath")];
+          const posters = [...sectionEl.querySelectorAll(".stc-poster")];
+          const inners = [...sectionEl.querySelectorAll(".stc-inner")];
+          if (!clips.length || !posters.length) return;
 
-        section.build({
-          gsap,
-          clips,
-          posters,
-          inners,
-          trigger,
-          sectionEl,
-          swapUrls: section.swapUrls,
+          section.build({
+            gsap,
+            clips,
+            posters,
+            inners,
+            trigger,
+            sectionEl,
+            swapUrls: section.swapUrls,
+          });
         });
-      });
 
       });
 
@@ -689,6 +691,21 @@ export default function AdversityScroller({
         </header>
       ) : null}
 
+      {heroTitle || heroText ? (
+        <section className="flex h-screen flex-col items-center justify-center px-6 text-center">
+          {heroTitle ? (
+            <h1 className="m-0 text-[clamp(2rem,6vw,4rem)] font-light leading-tight">
+              {heroTitle}
+            </h1>
+          ) : null}
+          {heroText ? (
+            <p className="mt-4 max-w-md text-[clamp(0.95rem,1.6vw,1.125rem)] leading-relaxed opacity-70">
+              {heroText}
+            </p>
+          ) : null}
+        </section>
+      ) : null}
+
       {model.map((section, i) => (
         <div key={`${uid}-wrap${i}`}>
           <div
@@ -731,8 +748,8 @@ export default function AdversityScroller({
                   <div
                     key={`${uid}-p${i}-${c}`}
                     className={`stc-poster grid w-full place-items-center ${section.layout === "half"
-                        ? "h-[var(--stc-half)]"
-                        : "h-[var(--stc-poster)]"
+                      ? "h-[var(--stc-half)]"
+                      : "h-[var(--stc-poster)]"
                       }`}
                     style={{
                       clipPath: `url(#${scope}-clip-${section.index}-${c})`,

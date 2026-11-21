@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "elastic-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Stripped comments; kept min-h-screen root (fixed); card width now min(cardWidth px, 100%) to avoid clipping at 360px; card image alt set to item.label. Fonts via props, no imports. No variants.",
-  "updatedAt": "2026-11-01T06:39:58.095Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.863Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/elastic-stack/elastic-stack.jsx",
+    "metaKey": "components/cards-galleries/elastic-stack/elastic-stack.json",
+    "codeSha256": "261055eea47d54d81d4e8eec984a06f88cbe8534a5a7d4f4360d8b4009c10235",
+    "codeFile": "elastic-stack.jsx",
+    "publishedAt": "2026-11-12T14:57:04.449Z",
+    "metaHash": "06b9be3122313a8aa11ef9a25f0303d0c78164f132fe3ef4db6b92abf3c317c1"
+  }
 }

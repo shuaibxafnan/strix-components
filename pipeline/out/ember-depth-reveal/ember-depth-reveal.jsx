@@ -33,7 +33,7 @@ const FALLBACK_IMAGE =
 
 const LoadingContext = createContext({
   isLoading: true,
-  setIsLoading: () => {},
+  setIsLoading: () => { },
 });
 
 function Scene({
@@ -165,10 +165,10 @@ export default function EmberDepthReveal({
   bloomThreshold = 1,
   bloomRadius = 0.5,
   bgColor = "#000",
-  loaderBgColor = "#78350f",
-  loaderDotColor = "#fff",
-  title = "Crown of Fire",
-  subtitle = "The Majesty and Glory of the Young King",
+  loaderBgColor = "#000000",
+  loaderDotColor = "#ffffff",
+  title = "Embers Rising",
+  subtitle = "Heat moves through the dark and lights each layer of the scene as it passes.",
   titleTextColor = "#fff",
   descTextColor = "#fff",
   className = "",
@@ -202,18 +202,21 @@ export default function EmberDepthReveal({
           style={{ backgroundColor: loaderBgColor }}
         >
           <div
-            className="w-6 h-6 animate-ping rounded-full"
-            style={{ backgroundColor: loaderDotColor }}
+            className="h-8 w-8 animate-spin rounded-full border-2"
+            style={{
+              borderColor: loaderDotColor,
+              borderTopColor: "transparent",
+            }}
           />
         </div>
 
         <div className="h-svh">
-          <div className="h-svh uppercase items-center w-full absolute z-[60] pointer-events-none px-10 flex justify-center flex-col">
+          <div className="h-svh absolute z-[60] pointer-events-none flex w-full flex-col items-start justify-end px-6 pb-10 md:px-12 md:pb-16">
             <div
-              className={`text-4xl md:text-7xl xl:text-8xl 2xl:text-9xl ${tomorrow.className}`}
+              className={`text-5xl md:text-7xl xl:text-8xl 2xl:text-9xl uppercase leading-[1.05] ${tomorrow.className}`}
               style={{ color: titleTextColor }}
             >
-              <div className="flex space-x-2 lg:space-x-6 overflow-hidden">
+              <div className="flex flex-wrap gap-x-4 overflow-hidden lg:gap-x-6">
                 {title.split(" ").map((word, index) => (
                   <div data-title key={index}>
                     {word}
@@ -223,7 +226,7 @@ export default function EmberDepthReveal({
             </div>
 
             <div
-              className="text-xs md:text-xl xl:text-2xl 2xl:text-3xl mt-2 overflow-hidden"
+              className="mt-4 max-w-md overflow-hidden text-left text-sm opacity-80 md:text-base"
               style={{ color: descTextColor }}
             >
               <div data-desc>{subtitle}</div>

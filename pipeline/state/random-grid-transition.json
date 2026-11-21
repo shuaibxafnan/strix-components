@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "random-grid-transition",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. gsap/ScrollTrigger/lenis CDN loaders replaced by dynamic imports, dependencies listed (untested). Removed Google Fonts loader; host supplies Playfair Display and Space Mono. Intro/outro kept (ambiguous). Added outroLabel, className. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:02:47.962Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:29:59.281Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/random-grid-transition/random-grid-transition.jsx",
+    "metaKey": "components/scroll-section-layouts/random-grid-transition/random-grid-transition.json",
+    "codeSha256": "d3a5b54800786364fe09be029bbc57db5cb8f3f3181cd4184be2ba13d3c0836e",
+    "codeFile": "random-grid-transition.jsx",
+    "publishedAt": "2026-11-13T18:36:29.061Z",
+    "metaHash": "c758f8762dbd1c7c93a69cbacf8650fcf4759957a60914d84ff094e725bd6693"
+  }
 }

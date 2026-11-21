@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Variants layout: fan, cascade, deck, pile. Needs motion. Parent must size root. Unsplash default images.",
-  "updatedAt": "2026-11-01T13:16:47.006Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.802Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/stack/stack.jsx",
+    "metaKey": "components/cards-galleries/stack/stack.json",
+    "codeSha256": "e704ee2eb26769caafa2b62f7f9b0a1cf85798a928f30016025d07a1245d4900",
+    "publishedAt": "2026-11-07T18:24:06.906Z",
+    "codeFile": "stack.jsx",
+    "metaHash": "0e2fad6915af76a6da04eb6e6eb4dc1fc47f424c935294ae4b3cab8d138f19d0"
+  }
 }

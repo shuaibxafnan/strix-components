@@ -76,11 +76,11 @@ export default function DirectionAwareCube({
   easing = "ease-out",
   perspective = 320,
 
-  backgroundColor = "#0a0a0a",
-  frontGradFrom = "#1a1a2e",
-  frontGradTo = "#0f0f1e",
-  backBackground = "radial-gradient(circle at 50% 40%, #1e1e2e, #0a0a0a 160%)",
-  titleColor = "#f0ece4",
+  backgroundColor = "#000000",
+  frontGradFrom = "#000000",
+  frontGradTo = "#000000",
+  backBackground = "#ffffff",
+  titleColor = "#000000",
 
   titleFont = "'Cormorant Garamond', Georgia, serif",
   titleSize = "1.1rem",
@@ -216,7 +216,7 @@ export default function DirectionAwareCube({
       `}</style>
 
       <div
-        className={`w-full min-h-full flex flex-col items-center py-16 px-6 ${className}`}
+        className={`w-full min-h-screen flex flex-col items-center justify-center py-16 px-6 ${className}`}
         style={{ backgroundColor }}
       >
         <ul
@@ -238,7 +238,7 @@ export default function DirectionAwareCube({
               }}
             >
               <div className="dac-w">
-                        <div
+                <div
                   className="dac-front rounded-[10px]"
                   style={{
                     background: `linear-gradient(180deg, ${frontGradFrom}, ${frontGradTo})`,
@@ -247,7 +247,7 @@ export default function DirectionAwareCube({
                   <img src={item.image} alt={item.title} draggable={false} />
                 </div>
 
-                        <div
+                <div
                   className="dac-back rounded-[10px]"
                   style={{ background: backBackground }}
                 >
@@ -257,17 +257,15 @@ export default function DirectionAwareCube({
                       fontFamily: titleFont,
                       fontSize: titleSize,
                       color: titleColor,
-                      textShadow: "0 8px 24px rgba(0,0,0,0.8)",
                     }}
                   >
                     {item.title}
                   </h3>
-
-                            <span
+                  <span
                     className="absolute bottom-3 right-4 text-[0.5rem] tracking-[0.15em] opacity-40"
                     style={{
                       fontFamily: "'DM Sans', system-ui, sans-serif",
-                      color: "rgba(240,236,228,0.5)",
+                      color: titleColor,
                     }}
                   >
                     {String(i + 1).padStart(2, "0")}

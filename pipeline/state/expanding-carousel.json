@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "expanding-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment remnants. Responsive: activeCardWidth min(380px, 40vw), collapsedCardWidth clamp(14px, 4vw, 56px). Gate warning: setTimeout without clearTimeout (startAuto restarts uncleared, interval cleared on unmount). Google Fonts import kept. Root h-full relies on parent height (fixed). No frame, no variants.",
-  "updatedAt": "2026-11-01T06:46:40.940Z",
+  "updatedAt": "2026-11-14T18:02:32.290Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

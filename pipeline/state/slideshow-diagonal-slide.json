@@ -4,12 +4,21 @@
   "sourceHash": "d9cb9488d7ffe4d6847b34b655e1bd5cf372a7df4c28877e4a9a4b0fbdd475b5",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "diagonal-wipe-slideshow",
+  "slug": "slideshow-diagonal-wipe",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed slideshow-diagonal-slide -> diagonal-wipe-slideshow. Removed window script loader and CDN gsap; now npm gsap dynamic import. Added className, timeline cleanup. No frame (full-width slider). No variants. Responsive: already ok.",
-  "updatedAt": "2026-11-01T12:43:19.635Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:54.190Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-diagonal-wipe/slideshow-diagonal-wipe.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-diagonal-wipe/slideshow-diagonal-wipe.json",
+    "codeSha256": "bde98fa382ee03ad8277a7be0e6e643b761c42314e99351130940db24959a2d0",
+    "codeFile": "slideshow-diagonal-wipe.jsx",
+    "publishedAt": "2026-11-15T05:43:53.132Z",
+    "metaHash": "e728cfa49ae912efa8b28c66be88817769d41aae2d95dd741fc8a90aed98e6cf"
+  }
 }

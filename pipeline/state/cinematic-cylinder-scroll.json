@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cinematic-cylinder-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed unused momentum and particleInertia/particleDecay props (ambiguous). Static ogl/gsap/ScrollTrigger imports -> dynamic; className prop with single root div; cleanup scoped to own timelines (no global ScrollTrigger kill); scroll hint follows textColor. Effect runs once on mount. Gates passed.",
-  "updatedAt": "2026-11-01T05:02:19.665Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.144Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/cinematic-cylinder-scroll/cinematic-cylinder-scroll.jsx",
+    "metaKey": "components/backgrounds-3d/cinematic-cylinder-scroll/cinematic-cylinder-scroll.json",
+    "codeSha256": "08da60d15a16e6c1a634d188229086e4710b7f756ed9d3f896876f727964e6b3",
+    "publishedAt": "2026-11-08T14:32:04.003Z",
+    "codeFile": "cinematic-cylinder-scroll.jsx",
+    "metaHash": "8405df40d571b352dee65712ddc5ddb92ccbebf7a40f4446e36a11b30faaf26e"
+  }
 }

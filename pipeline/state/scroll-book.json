@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "scroll-book",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Gates passed. next/font/google kept (Playfair Display, Lora), needs Next.js. No frame, no variants. Layout unchanged; vmin text very small on 360px phones, noted in fixed.",
-  "updatedAt": "2026-11-01T11:20:22.061Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T14:49:24.928Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/scroll-book/scroll-book.jsx",
+    "metaKey": "components/scroll-section-layouts/scroll-book/scroll-book.json",
+    "codeSha256": "ab8867643a0fc52e770be0e2dc6807d86bc5596c912cfb878e7d977324e74255",
+    "codeFile": "scroll-book.jsx",
+    "publishedAt": "2026-11-11T14:49:23.787Z",
+    "metaHash": "52fb79feffd5a935f902d6f377a1c7dae00486c900ac065d6111d2b8fae819f3"
+  }
 }

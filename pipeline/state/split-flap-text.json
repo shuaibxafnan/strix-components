@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "split-flap-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category text-effects. Variant tileStyle board/minimal. No frame. Tiles overflow on mobile for long phrases. Needs color-mix. Global style tag.",
-  "updatedAt": "2026-11-01T13:09:45.749Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.475Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/split-flap-text/split-flap-text.jsx",
+    "metaKey": "components/text-effects/split-flap-text/split-flap-text.json",
+    "codeSha256": "5f89bb9b72ae2c91fe9edcefe29091a105ae0642851ba8452597aec11bfd626d",
+    "publishedAt": "2026-11-07T18:23:01.976Z",
+    "codeFile": "split-flap-text.jsx",
+    "metaHash": "63783a4f3926c7a7993abe236cf15b96eb1f2f88d954f23a530b73861dbd7529"
+  }
 }

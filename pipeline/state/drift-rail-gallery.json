@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drift-rail-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop; otherwise already to template. Gate warning: style tag without template literal (CSS built by concatenation with per-instance id, kept). No frame, no variants.",
-  "updatedAt": "2026-11-01T06:30:21.136Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-12T15:59:00.370Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/drift-rail-gallery/drift-rail-gallery.jsx",
+    "metaKey": "components/cards-galleries/drift-rail-gallery/drift-rail-gallery.json",
+    "codeSha256": "899581b0737677f3e17c6be1acb9adeecb315f96314cfd572bb9dacc3c130b81",
+    "codeFile": "drift-rail-gallery.jsx",
+    "publishedAt": "2026-11-12T15:58:59.135Z",
+    "metaHash": "ccfd8d3cdb098c8e524b65d6736518b14cc0528bb1df11ac0adde1cdbeb89801"
+  }
 }

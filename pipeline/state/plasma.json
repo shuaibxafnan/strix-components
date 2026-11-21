@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "plasma",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs WebGL2 and sized parent. Heavy 60-step raymarch per pixel; lower quality on mobile. Pointer listener on window. No variants, no deps.",
-  "updatedAt": "2026-11-01T10:37:53.121Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.326Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/plasma/plasma.jsx",
+    "metaKey": "components/backgrounds-3d/plasma/plasma.json",
+    "codeSha256": "cad62f166ecd4c283f2d1f3ea98ece3070e79f45ea23a988e228d66106af6b05",
+    "publishedAt": "2026-11-07T18:15:13.955Z",
+    "codeFile": "plasma.jsx",
+    "metaHash": "fb173b48b8e11122116c11154bd12a24992a3105ee3e9da714d84f1a557c8d33"
+  }
 }

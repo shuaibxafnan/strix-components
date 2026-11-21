@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "tilted-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category cards-galleries, no variants, no deps. Needs Tailwind; flip needs backContent. Gates passed.",
-  "updatedAt": "2026-11-01T14:19:16.100Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.422Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/tilted-card/tilted-card.jsx",
+    "metaKey": "components/cards-galleries/tilted-card/tilted-card.json",
+    "codeSha256": "1d18fad12b94ac0b9f7b2ec504f889b24261667036f4e1a2d12286fc3b202ad1",
+    "publishedAt": "2026-11-07T18:27:03.816Z",
+    "codeFile": "tilted-card.jsx",
+    "metaHash": "96ce0c39ff91cfc04850dde3766cad652643881a7f9c0959ea2a5dc1a58c96b6"
+  }
 }

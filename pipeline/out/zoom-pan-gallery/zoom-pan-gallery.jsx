@@ -37,12 +37,10 @@ export default function ZoomPanGallery({
   mapBlur = "5px",
   mapMargin = "2rem",
   showMap = true,
-  showZoom = true,
   showBack = true,
   showCrosshair = true,
   minZoom = 0.375,
   maxZoom = 0.75,
-  zoomStep = 0.041666666666666664,
   backLabel = "close",
   backBg = "rgba(14,13,13,0.4)",
   backBlur = "5px",
@@ -56,7 +54,6 @@ export default function ZoomPanGallery({
   zoomTransSpeed = 1,
   altPrefix = "Art id",
   expandLabel = "expand image",
-  zoomLabel = "zoom",
   className = "",
   onSelect,
   onOpen,
@@ -352,45 +349,6 @@ export default function ZoomPanGallery({
         >
           {backLabel}
         </button>
-      )}
-      {showZoom && (
-        <div
-          className="absolute right-0 flex items-center bottom-1/2 h-[120px] text-[whitesmoke] z-[9]"
-          style={{
-            opacity: isOpen ? 0 : 1,
-            transition: `opacity 0.3s ${easeInOut}`,
-          }}
-        >
-          <div className="flex mr-8">
-            <div className="relative w-[50px]">
-              <input
-                type="range"
-                min={minZoom}
-                max={maxZoom}
-                step={zoomStep}
-                value={zoom}
-                onChange={(e) => setZoom(parseFloat(e.target.value))}
-                className="absolute w-[100px] h-5 opacity-0 cursor-pointer top-[35px] -left-10 z-[9] -rotate-90"
-              />
-              <div className="absolute pointer-events-none flex flex-col justify-between items-center h-[90px] w-5 -z-10">
-                {Array.from({ length: 10 }).map((_, i) => (
-                  <div key={i} className="w-full h-px bg-white opacity-80" />
-                ))}
-              </div>
-              <div className="absolute flex flex-col justify-between text-[10px] pointer-events-none w-5 h-[90px] right-[5px]">
-                <div>[{maxZoom.toFixed(3)}]</div>
-                <div>[{((minZoom + maxZoom) / 2).toFixed(3)}]</div>
-                <div>[{minZoom.toFixed(3)}]</div>
-              </div>
-              <label
-                htmlFor="zoom-range"
-                className="block mt-4 text-[10px] uppercase"
-              >
-                {zoomLabel}
-              </label>
-            </div>
-          </div>
-        </div>
       )}
       {isLoading && (
         <div

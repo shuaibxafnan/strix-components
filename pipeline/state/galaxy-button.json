@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "galaxy-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added (w-full h-screen flex center). Removed CSS and JSX comment remnants. Category ui-elements. darkBg layer kept as prop. No variants.",
-  "updatedAt": "2026-11-01T07:23:55.645Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.851Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/galaxy-button/galaxy-button.jsx",
+    "metaKey": "components/ui-elements/galaxy-button/galaxy-button.json",
+    "codeSha256": "45b523026f373d52493f06d765315bf2f7bf16e998b5885e8d4a222a3cfd6156",
+    "codeFile": "galaxy-button.jsx",
+    "publishedAt": "2026-11-10T17:39:53.916Z",
+    "metaHash": "e698e8293f9280a959c581b9d3aeb31bf01be0114c62d2539afadff6194dfb6f"
+  }
 }

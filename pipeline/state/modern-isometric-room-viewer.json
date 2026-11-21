@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "isometric-room-viewer",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed modern-isometric-room-viewer -> isometric-room-viewer. three via npm dynamic imports; modern color-space API may shift colors slightly. Unmount cleanup fixed. pageBgColor -> bgColor hex. Text props and className added. Title pill and reset button kept. No frame change, no variants.",
-  "updatedAt": "2026-11-01T09:49:51.159Z",
+  "updatedAt": "2026-11-14T11:24:27.986Z",
   "gateOutput": "gates passed"
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "zoomable-drag-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed logo header and its GSAP fade (ambiguous), next/font Space_Grotesk/Space_Mono (now font-sans/font-mono). Responsive caption/controls fixes. Fixed layers, body overlay, document shortcuts kept (in fixed). No frame, no variants.",
-  "updatedAt": "2026-11-01T15:43:23.123Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:48.683Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/zoomable-drag-gallery/zoomable-drag-gallery.jsx",
+    "metaKey": "components/cards-galleries/zoomable-drag-gallery/zoomable-drag-gallery.json",
+    "codeSha256": "79711ca241a73f57d2771c67101beb633a18e0362eb26083fb750c59b5300b16",
+    "codeFile": "zoomable-drag-gallery.jsx",
+    "publishedAt": "2026-11-12T15:09:35.944Z",
+    "metaHash": "3e2dcfa30dd525e47e843f1828a522710b556a24c006ee511a7870165c3d44ce"
+  }
 }

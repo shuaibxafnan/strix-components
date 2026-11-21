@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "lattice-loader",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category ui-elements. Variants via pattern prop (10 patterns, default orbit). Fixed: only 3x3 and 4x4 grids; undefined patterns fall back to orbit/sweep; custom lit durations limited to 62/45/35/25; per-instance style tag; relies on Tailwind arbitrary values.",
-  "updatedAt": "2026-11-01T09:15:08.568Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.172Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/lattice-loader/lattice-loader.jsx",
+    "metaKey": "components/ui-elements/lattice-loader/lattice-loader.json",
+    "codeSha256": "875648e7b2a48b0ffcbfbbc788d3ab41527e574cf1800d56e6c1a1eb18cd7c62",
+    "publishedAt": "2026-11-07T18:04:56.509Z",
+    "codeFile": "lattice-loader.jsx",
+    "metaHash": "97a537ea93e958aa1ee0f40823bc7ff2e030368413141fbf90da2af89e6eedd1"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "pixel-snow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs WebGL2; fills parent, needs sized parent. pointermove on window, pointerleave on document root. Caps: pixel ratio 2, 4000 flakes. Reduced motion disables motion and intro. variant prop documented (snowflake default, square, round). ...rest not documented (gate rejected).",
-  "updatedAt": "2026-11-01T10:35:46.987Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.693Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/pixel-snow/pixel-snow.jsx",
+    "metaKey": "components/backgrounds-3d/pixel-snow/pixel-snow.json",
+    "codeSha256": "50fbf82bfa51ca0ea00056e18d10093839919321f4363ac9535f4b9267d675cc",
+    "publishedAt": "2026-11-07T18:15:36.562Z",
+    "codeFile": "pixel-snow.jsx",
+    "metaHash": "de3eed8c23284608a096ab139663a2ebdcab291f6af3ae25007127ccebfdf7b1"
+  }
 }

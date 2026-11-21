@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "wake-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. No variants. Needs motion. 32 bars may get thin at 360px (in fixed).",
-  "updatedAt": "2026-11-01T15:26:59.517Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.875Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/wake-slider/wake-slider.jsx",
+    "metaKey": "components/ui-elements/wake-slider/wake-slider.json",
+    "codeSha256": "d6997ca023480a79ad16086368121ad3f7f6348db6ea7193f52cf8ac016fb0a6",
+    "publishedAt": "2026-11-07T18:25:26.372Z",
+    "codeFile": "wake-slider.jsx",
+    "metaHash": "4eb2e070aff937ba3c1798db30ba21ea9b9762daabdadca2a0d094893195dd2b"
+  }
 }

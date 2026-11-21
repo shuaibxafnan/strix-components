@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "projector-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Frame kept (full-screen centered). Added className. Renders placeholder until mount. No variants.",
-  "updatedAt": "2026-11-01T10:57:42.823Z",
+  "updatedAt": "2026-11-12T16:14:05.201Z",
   "gateOutput": "gates passed"
 }

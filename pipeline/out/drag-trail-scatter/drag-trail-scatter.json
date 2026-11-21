@@ -17,8 +17,8 @@
   ],
   "props": [
     { "name": "items", "type": "{main,trails[]}[]", "default": "1 sample stack with 6 trail images" },
-    { "name": "bgColor", "type": "string", "default": "#bc3d3d" },
-    { "name": "title", "type": "string", "default": "Marlow Vance" },
+    { "name": "bgColor", "type": "string", "default": "#1a1a1a" },
+    { "name": "title", "type": "string", "default": "Qorvex" },
     { "name": "showTitle", "type": "boolean", "default": true },
     { "name": "titleColor", "type": "string", "default": "#ffffff" },
     { "name": "titleSize", "type": "string", "default": "10vw" },

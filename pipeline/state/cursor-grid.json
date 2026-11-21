@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "cursor-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs WebGL2; parent needs height; window pointer listeners; touch tap/drag only; DPR capped 2; gridStyle variants lines/dashed/dots/crosses.",
-  "updatedAt": "2026-11-01T06:04:51.885Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.900Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/cursor-grid/cursor-grid.jsx",
+    "metaKey": "components/cursor-effects/cursor-grid/cursor-grid.json",
+    "codeSha256": "8826ae710baacf720058bf979a73ae31a514fc8dc14e4fc88f949faf27dc9820",
+    "publishedAt": "2026-11-07T17:46:42.277Z",
+    "codeFile": "cursor-grid.jsx",
+    "metaHash": "1b2d99d3381761161439955e80ef5868f2b24600e0af0eb111757deb84033025"
+  }
 }

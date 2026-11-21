@@ -7,8 +7,8 @@
   "contents": [
     "Hero title with description",
     "Stack of sticky full-screen panels with counter, image, title and text",
-    "Closing outro statement",
-    "Fullscreen loader shown until images are ready"
+    "Closing outro statement centered on a full-height section",
+    "Fullscreen black loader with a white spinner shown until images are ready"
   ],
   "behavior": [
     "Each panel pins at the top and scrubs away with horizontal shift, rotation, scale and brightness dimming",
@@ -26,22 +26,22 @@
     {
       "name": "heroTitleLead",
       "type": "string",
-      "default": "The"
+      "default": "Selected"
     },
     {
       "name": "heroTitle",
       "type": "string",
-      "default": "Silence"
+      "default": "Work"
     },
     {
       "name": "heroDescription",
       "type": "string",
-      "default": "As data conglomerates reveled in the opulence of cognitive wealth, a silent underclass manifested, condemned to the digital periphery."
+      "default": "Recent projects."
     },
     {
       "name": "outro",
       "type": "string",
-      "default": "Lost in perpetual dependency, inhabitants of the Synthetic Era found solace in cryptic simulations, where pain ebbed and cognitive loads momentarily lightened."
+      "default": "Let's build something together."
     },
     {
       "name": "backgroundColor",
@@ -54,9 +54,14 @@
       "default": "text-white"
     },
     {
+      "name": "loaderBackground",
+      "type": "string",
+      "default": "bg-black"
+    },
+    {
       "name": "loaderColor",
       "type": "string",
-      "default": "bg-white/60"
+      "default": "border-t-white"
     },
     {
       "name": "cardRadius",

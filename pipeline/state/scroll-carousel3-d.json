@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "scroll-carousel-3d",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to scroll-carousel-3d. CDN gsap loaders replaced with npm gsap dynamic imports. Added className, closeLabel props. Fixed preview grid overflow at 360px. No frame, no variants.",
-  "updatedAt": "2026-11-07T06:18:31.788Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.536Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/scroll-carousel-3d/scroll-carousel-3d.jsx",
+    "metaKey": "components/sliders-carousels/scroll-carousel-3d/scroll-carousel-3d.json",
+    "codeSha256": "d5a3eb020364d84df7c89c0d49f74454f5b316a0fb04b0d897b90db1f6f7a9ca",
+    "codeFile": "scroll-carousel-3d.jsx",
+    "publishedAt": "2026-11-15T10:51:06.596Z",
+    "metaHash": "2037baabbb1786f44b38ca239fdc4b0075ec1cd30d58301105c84dbff5310ec0"
+  }
 }

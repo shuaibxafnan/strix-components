@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sticky-sections-fling",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Lenis -> npm dynamic imports; Lenis required, no fallback. Removed lenisUrl, DM Sans @font-face and fontFamily/fontFaces props (ambiguous; conflicts with TEMPLATE 1.5). className added. No frame, no variants. Kept loader, hero, outro, reduced-motion check.",
-  "updatedAt": "2026-11-01T13:30:54.194Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:37:03.616Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-fling/sticky-sections-fling.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-fling/sticky-sections-fling.json",
+    "codeSha256": "bd9524e27f0c37d8ff184ea978afe5de59e30ee54f8b8aefcd2d95f0691ab3a1",
+    "codeFile": "sticky-sections-fling.jsx",
+    "publishedAt": "2026-11-14T11:16:20.758Z",
+    "metaHash": "8e3356b24e863b871cdf1479d06858d8a9a9bc2f94fadd9f820a072410aa62d0"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "flip-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category cards-galleries. 28 props documented. Variants on axis: y, x. Needs motion package and Tailwind arbitrary/group-data variants. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:05:45.933Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.673Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/flip-card/flip-card.jsx",
+    "metaKey": "components/cards-galleries/flip-card/flip-card.json",
+    "codeSha256": "6038f5bb766c11626419ad597aea0e76541e681d475276ad0c68309d448d177a",
+    "publishedAt": "2026-11-07T17:53:58.289Z",
+    "codeFile": "flip-card.jsx",
+    "metaHash": "5c4c3551a92f693d7b0c807d14e0fb6eb2c2686c720c7a634cd22775da2c627d"
+  }
 }

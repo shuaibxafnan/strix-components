@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "split-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Needs gsap SplitText club plugin, ScrollTrigger, @gsap/react. Variants: effect, 7 options, default rise. Hover effects need pointer.",
-  "updatedAt": "2026-11-01T13:10:21.302Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.511Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/split-text/split-text.jsx",
+    "metaKey": "components/text-effects/split-text/split-text.json",
+    "codeSha256": "c348401bfe0bf4cfff45f95d13910b2900f5b0665e7eb112480b0a3720575c7d",
+    "publishedAt": "2026-11-07T18:23:23.301Z",
+    "codeFile": "split-text.jsx",
+    "metaHash": "8e17846255c35470b06a310ec345092c313804541769dafa0ec61f4901890cfe"
+  }
 }

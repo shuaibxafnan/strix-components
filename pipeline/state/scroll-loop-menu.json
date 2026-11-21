@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "infinite-scroll-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to infinite-scroll-menu. Removed demo title bar, title, showFrame props. Added className. Nav w-screen to w-full. Unused props linkColor, linkHoverColor, desktopBreakpoint kept, noted in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:30:38.320Z",
+  "updatedAt": "2026-11-11T16:11:57.909Z",
   "gateOutput": "gates passed"
 }

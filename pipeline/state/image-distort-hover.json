@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "image-distort-hover",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed, warning: style tag without template literal. GSAP CDN script replaced by import(gsap), added to dependencies. className added to root. Google Fonts loader, custom cursor, Firefox zoom skip kept. No frame or variants added.",
-  "updatedAt": "2026-11-01T08:29:21.945Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-15T12:05:15.075Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/image-distort-hover/image-distort-hover.jsx",
+    "metaKey": "components/cards-galleries/image-distort-hover/image-distort-hover.json",
+    "codeSha256": "ac563f0afbddc7b812328f6230ac307d371df7037e8e866e412ef99b497f73e2",
+    "codeFile": "image-distort-hover.jsx",
+    "publishedAt": "2026-11-12T17:00:34.642Z",
+    "metaHash": "f07f8b5d6091796d9c69f029fe7b4f15361849daa99e93db18fa8d9134658b40"
+  }
 }

@@ -220,8 +220,6 @@ export default function BentoGallery({
 
   const activeImage = activeIndex !== null ? images[activeIndex] : null;
 
-  const isWide = typeof window !== "undefined" && window.innerWidth > 640;
-
   const columnClasses = {
     1: "sm:grid-cols-1",
     2: "sm:grid-cols-2",
@@ -233,9 +231,23 @@ export default function BentoGallery({
     8: "sm:grid-cols-8",
   };
 
+  const colSpanClasses = {
+    1: "sm:col-span-1",
+    2: "sm:col-span-2",
+    3: "sm:col-span-3",
+    4: "sm:col-span-4",
+  };
+
+  const rowSpanClasses = {
+    1: "sm:row-span-1",
+    2: "sm:row-span-2",
+    3: "sm:row-span-3",
+    4: "sm:row-span-4",
+  };
+
   return (
     <div
-      className={`font-sans w-full flex flex-col items-center justify-center py-12 px-6 text-white ${className}`}
+      className={`font-sans w-full flex flex-col items-center justify-center min-h-screen py-12 px-6 text-white ${className}`}
       style={{ backgroundColor: bgColor }}
     >
       <main
@@ -245,17 +257,7 @@ export default function BentoGallery({
         {images.map((img, i) => (
           <button
             key={img.id}
-            className="group relative overflow-hidden cursor-pointer bg-[#1d2125] focus:outline-none transition-all duration-300 col-span-1 row-span-1"
-            style={{
-              gridColumn:
-                img.colSpan && isWide
-                  ? `span ${img.colSpan}`
-                  : undefined,
-              gridRow:
-                img.rowSpan && isWide
-                  ? `span ${img.rowSpan}`
-                  : undefined,
-            }}
+            className={`group relative overflow-hidden cursor-pointer bg-[#1d2125] focus:outline-none transition-all duration-300 col-span-1 row-span-1 ${colSpanClasses[img.colSpan] || ""} ${rowSpanClasses[img.rowSpan] || ""}`}
             onClick={() => openModal(i)}
             aria-label={`View: ${img.alt}`}
             role="listitem"

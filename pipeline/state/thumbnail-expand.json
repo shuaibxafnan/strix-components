@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "thumbnail-expand",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN gsap loader replaced with dynamic import; comments removed; className added; killTweensOf cleanup. Kept Google Fonts link; open question: conflict with no-font-imports rule. Gates passed; warning: style tag without template literal.",
-  "updatedAt": "2026-11-01T14:18:43.162Z",
+  "updatedAt": "2026-11-12T15:57:11.968Z",
   "gateOutput": "WARN  style tag without template literal\ngates passed"
 }

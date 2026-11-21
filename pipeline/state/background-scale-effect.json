@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-background-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from background-scale-effect (vague). CDN gsap -> import('gsap'); tween cleanup on unmount; dropped md:overflow-hidden.",
-  "updatedAt": "2026-10-31T19:56:29.017Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.030Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/hover-background-menu/hover-background-menu.jsx",
+    "metaKey": "components/ui-elements/hover-background-menu/hover-background-menu.json",
+    "codeSha256": "9f4e01d8435452ca5bc54449f8db56d4f7b0b0d2d7a7d119b6c305a20f0e7f23",
+    "codeFile": "hover-background-menu.jsx",
+    "publishedAt": "2026-11-12T16:53:40.792Z",
+    "metaHash": "efd0c0c1b6d2e219e510e63a8eff8830ccbd3c08481d77af68b7d1b132a0af75"
+  }
 }

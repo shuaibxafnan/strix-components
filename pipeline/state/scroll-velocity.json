@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "scroll-velocity",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSON only. Gates passed. Category text-effects. Dependency motion. No variants.",
-  "updatedAt": "2026-11-01T11:36:51.672Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.507Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/scroll-velocity/scroll-velocity.jsx",
+    "metaKey": "components/text-effects/scroll-velocity/scroll-velocity.json",
+    "codeSha256": "e6191910654a8b85e0d763aa597853d82234d00ed18f66d487b3ac1675a9f160",
+    "publishedAt": "2026-11-07T18:21:45.618Z",
+    "codeFile": "scroll-velocity.jsx",
+    "metaHash": "ac1f77e6033b8ee57f31851976f1ac35fc83f05a33623177508bfef7222d0635"
+  }
 }

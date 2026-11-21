@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "interactive-star-field",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed function to InteractiveStarField. Added className and backgroundColor props (bg-black to inline style). No frame, no variants. Kept mounted state, touch preventDefault, glow gradients (fixed).",
-  "updatedAt": "2026-11-01T09:06:07.588Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:41.706Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/interactive-star-field/interactive-star-field.jsx",
+    "metaKey": "components/backgrounds-3d/interactive-star-field/interactive-star-field.json",
+    "codeSha256": "0d1e7be2714f63a254e13b11f3890066ed095dd09617bb6e47f73dfb26d809ce",
+    "codeFile": "interactive-star-field.jsx",
+    "publishedAt": "2026-11-14T11:30:15.214Z",
+    "metaHash": "65b7cd202922d5e8283eb5455ef763eca2b428e15e94c70d3604c7426eb51720"
+  }
 }

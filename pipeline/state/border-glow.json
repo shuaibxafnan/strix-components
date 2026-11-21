@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "border-glow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cards-galleries. No variants. Root has no size of its own; glow clipped by overflow hidden parents. Gates passed.",
-  "updatedAt": "2026-10-31T20:07:28.713Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:26.856Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/border-glow/border-glow.jsx",
+    "metaKey": "components/cards-galleries/border-glow/border-glow.json",
+    "codeSha256": "1752b5e4ef5747c68f008d8689266fdc6fcea17e44c83f6f23468cdee301b9eb",
+    "publishedAt": "2026-11-07T17:24:58.738Z",
+    "codeFile": "border-glow.jsx",
+    "metaHash": "bad5acd5b9dffe71716c9de660dc8b2a73d1240001e72e77a3076ce9e3cd78b6"
+  }
 }

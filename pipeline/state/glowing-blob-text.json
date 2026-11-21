@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "glowing-blob-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed empty comment remnants. Frame: added flex centering to root. Added backgroundColor, className props. Variants: none. Responsive ok. Inline animationDuration overridden by class; left as source.",
-  "updatedAt": "2026-11-01T07:47:30.940Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:45:08.126Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/glowing-blob-text/glowing-blob-text.jsx",
+    "metaKey": "components/text-effects/glowing-blob-text/glowing-blob-text.json",
+    "codeSha256": "0c53128d2386698e0daebe01d386a2769921cb7a062b57ef42b1d0b10d077e92",
+    "codeFile": "glowing-blob-text.jsx",
+    "publishedAt": "2026-11-12T16:45:06.932Z",
+    "metaHash": "c2b649f48fdddeaba94ff9a76ca5bea26f1fae30d855321498fb2e90a40a5620"
+  }
 }

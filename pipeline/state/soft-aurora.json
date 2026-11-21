@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "soft-aurora",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category backgrounds-3d. Needs WebGL2, parent height, dark backdrop or lightMode. Window pointer listeners. Decorative only. Continuous GPU loop.",
-  "updatedAt": "2026-11-01T13:04:24.994Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.549Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/soft-aurora/soft-aurora.jsx",
+    "metaKey": "components/backgrounds-3d/soft-aurora/soft-aurora.json",
+    "codeSha256": "d3cd7d386596107da06e3f8c0d8bfa221f6cc2ed1e52e1177743ff3df9b6fea5",
+    "publishedAt": "2026-11-07T18:22:21.616Z",
+    "codeFile": "soft-aurora.jsx",
+    "metaHash": "67b44f6cfd82622e857a83d897cd6d89679cc8afc02a87f138e16c7050561437"
+  }
 }

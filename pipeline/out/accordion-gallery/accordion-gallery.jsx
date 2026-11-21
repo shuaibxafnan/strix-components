@@ -2,18 +2,24 @@
 
 import { useEffect, useState } from "react";
 
-const DEFAULT_ITEMS = [
-  { id: "41", src: "https://picsum.photos/id/41/800/800", alt: "Gallery image" },
-  { id: "42", src: "https://picsum.photos/id/42/800/800", alt: "Gallery image" },
-  { id: "33", src: "https://picsum.photos/id/33/800/800", alt: "Gallery image" },
-  { id: "24", src: "https://picsum.photos/id/24/800/800", alt: "Gallery image" },
-  { id: "25", src: "https://picsum.photos/id/25/800/800", alt: "Gallery image" },
-  { id: "26", src: "https://picsum.photos/id/26/800/800", alt: "Gallery image" },
-  { id: "27", src: "https://picsum.photos/id/27/800/800", alt: "Gallery image" },
-  { id: "28", src: "https://picsum.photos/id/28/800/800", alt: "Gallery image" },
-  { id: "29", src: "https://picsum.photos/id/29/800/800", alt: "Gallery image" },
-  { id: "22", src: "https://picsum.photos/id/22/800/800", alt: "Gallery image" },
+const UNSPLASH_IDS = [
+  "1506744038136-46273834b3fb",
+  "1469474968028-56623f02e42e",
+  "1441974231531-c6227db76b6e",
+  "1470071459604-3b5ec3a7fe05",
+  "1501785888041-af3ef285b470",
+  "1472214103451-9374bd1c798e",
+  "1507525428034-b723cf961d3e",
+  "1518837695005-2083093ee35b",
+  "1465146344425-f00d5f5c8f07",
+  "1426604966848-d7adac402bff",
 ];
+
+const DEFAULT_ITEMS = UNSPLASH_IDS.map((id) => ({
+  id,
+  src: `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=800&h=800&q=80`,
+  alt: "Gallery image",
+}));
 
 export default function AccordionGallery({
   items = DEFAULT_ITEMS,
@@ -25,6 +31,8 @@ export default function AccordionGallery({
   cardActivePercent = 30,
   cardHeightMobile = 400,
   cardHeightDesktop = 600,
+  cardCollapsedHeight = 60,
+  verticalBreakpoint = 480,
   transitionSpeed = 600,
   initialOpacity = 0.2,
   className = "",
@@ -32,10 +40,18 @@ export default function AccordionGallery({
 
   const [activeIndex, setActiveIndex] = useState(null);
   const [isMounted, setIsMounted] = useState(false);
+  const [isVertical, setIsVertical] = useState(false);
 
   useEffect(() => {
     setIsMounted(true);
   }, []);
+
+  useEffect(() => {
+    const updateLayout = () => setIsVertical(window.innerWidth < verticalBreakpoint);
+    updateLayout();
+    window.addEventListener("resize", updateLayout);
+    return () => window.removeEventListener("resize", updateLayout);
+  }, [verticalBreakpoint]);
 
   const getMarginTopClass = (index) => {
     const position = index + 1;
@@ -65,7 +81,7 @@ export default function AccordionGallery({
       style={{ backgroundColor: gridBgColor }}
     >
       <div
-        className="w-full flex items-start justify-center overflow-auto my-0 mx-auto"
+        className={`w-full flex justify-center overflow-auto my-0 mx-auto ${isVertical ? "flex-col items-stretch" : "items-start"}`}
         style={{
           maxWidth: maxContainerWidth,
           padding: containerPadding,
@@ -81,29 +97,33 @@ export default function AccordionGallery({
           return (
             <div
               key={item.id || index}
-              className={`relative flex-grow flex-shrink group transition-all ease-[cubic-bezier(0.25,1,0.5,1)] ${getMarginTopClass(index)}`}
+              className={`relative flex-grow flex-shrink group transition-all ease-[cubic-bezier(0.25,1,0.5,1)] ${isVertical ? "mt-0" : getMarginTopClass(index)}`}
               style={{
 
-                flexBasis: isCurrentActive
-                  ? `${cardActivePercent}%`
-                  : `${cardMinPercent}%`,
+                flexBasis: isVertical
+                  ? "auto"
+                  : isCurrentActive
+                    ? `${cardActivePercent}%`
+                    : `${cardMinPercent}%`,
                 opacity: showFullOpacity ? 1 : initialOpacity,
                 transitionDuration: `${transitionSpeed}ms`,
               }}
               onMouseEnter={() => setActiveIndex(index)}
             >
               <div
-                className="m-1 rounded-lg flex justify-center items-center overflow-hidden shadow-sm"
+                className="m-1 rounded-md flex justify-center items-center overflow-hidden shadow-sm"
                 style={{ backgroundColor: cardBgColor }}
               >
                 <picture
                   className="w-full h-0 relative overflow-hidden block"
                   style={{
 
-                    paddingBottom:
-                      typeof window !== "undefined" && window.innerWidth < 768
+                    paddingBottom: isVertical
+                      ? `${isCurrentActive ? cardHeightMobile : cardCollapsedHeight}px`
+                      : typeof window !== "undefined" && window.innerWidth < 768
                         ? `${cardHeightMobile}px`
                         : `${cardHeightDesktop}px`,
+                    transition: `padding-bottom ${transitionSpeed}ms cubic-bezier(0.25, 1, 0.5, 1)`,
                   }}
                 >
                   <img

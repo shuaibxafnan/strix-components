@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "radial-card-deck",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. GSAP/Draggable CDN replaced by dynamic imports, gsap added to dependencies (untested). Card width capped at 80vw. Added className, w-screen to w-full. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:00:28.960Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:48.313Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/radial-card-deck/radial-card-deck.jsx",
+    "metaKey": "components/cards-galleries/radial-card-deck/radial-card-deck.json",
+    "codeSha256": "3f74675d013e51d402c29b2a41f36d45f6715a7feea0a0b0d05c960c9c529e6b",
+    "codeFile": "radial-card-deck.jsx",
+    "publishedAt": "2026-11-15T10:42:47.970Z",
+    "metaHash": "50e821be9a09366f9d411c66bb3bbd9753dfcf28001b1bb12ec2e2c801cc052c"
+  }
 }

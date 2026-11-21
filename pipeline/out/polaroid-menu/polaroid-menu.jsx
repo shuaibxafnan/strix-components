@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const POOL = [
   "https://images.unsplash.com/photo-1749330513873-09ffa91b0aae?auto=format&fit=crop&w=600&q=80",
@@ -55,9 +55,12 @@ export default function PolaroidMenu({
   switchFont = "Silkscreen, 'Courier New', monospace",
   imgSize = "5vw",
   imgSizeLarge = "14vw",
+  imgSizeMobile = "11vw",
+  imgSizeLargeMobile = "27vw",
   imageGap = "1vw",
   imageGapLarge = "2vw",
   gridColumns = 4,
+  gridColumnsMobile = 3,
   gridRows = 2,
   coverDuration = 0.9,
   flipDuration = 0.9,
@@ -70,8 +73,6 @@ export default function PolaroidMenu({
   className = "",
 }) {
   const rootRef = useRef(null);
-  const rawId = useId();
-  const scope = "mgr-" + rawId.replace(/[^a-zA-Z0-9]/g, "");
   const [ready, setReady] = useState(false);
 
   useEffect(() => {
@@ -121,26 +122,26 @@ export default function PolaroidMenu({
       gsap.registerPlugin(Flip);
 
       const rowEls = [...root.querySelectorAll(".row")];
-      const previewItemEls = [...root.querySelectorAll(".preview__item")];
+      const previewItemEls = [...root.querySelectorAll(".preview-item")];
       const cover = root.querySelector(".cover");
-      const closeCtrl = root.querySelector(".preview__close");
+      const closeCtrl = root.querySelector(".preview-close");
 
       const rowsArr = rowEls.map((el, position) => {
         const previewEl = previewItemEls[position];
-        const titleWrap = el.querySelector(".cell__title");
+        const titleWrap = el.querySelector(".cell-title");
         const imagesWrap = el.querySelector(".cell--images");
-        const gridEl = previewEl.querySelector(".preview__grid");
+        const gridEl = previewEl.querySelector(".preview-grid");
         return {
           el,
           titleWrap,
-          title: titleWrap.querySelector(".oh__inner"),
+          title: titleWrap.querySelector(".oh-inner"),
           imagesWrap,
-          images: [...imagesWrap.querySelectorAll(".cell__img")],
+          images: [...imagesWrap.querySelectorAll(".cell-img")],
           preview: {
             el: previewEl,
-            title: previewEl.querySelector(".preview__item-title > .oh__inner"),
+            title: previewEl.querySelector(".preview-item-title > .oh-inner"),
             grid: gridEl,
-            images: [...gridEl.querySelectorAll(".cell__img")],
+            images: [...gridEl.querySelectorAll(".cell-img")],
           },
         };
       });
@@ -179,7 +180,7 @@ export default function PolaroidMenu({
                 ease: "power1.in",
                 yPercent: -100,
                 onComplete: () =>
-                  row.titleWrap.classList.add("cell__title--switch"),
+                  row.titleWrap.classList.add("cell-title--switch"),
               },
               "start",
             )
@@ -220,7 +221,7 @@ export default function PolaroidMenu({
                 ease: "power1.in",
                 yPercent: -100,
                 onComplete: () =>
-                  row.titleWrap.classList.remove("cell__title--switch"),
+                  row.titleWrap.classList.remove("cell-title--switch"),
               },
               "start",
             )
@@ -248,9 +249,9 @@ export default function PolaroidMenu({
           gsap
             .timeline({
               onStart: () => {
-                document.body.classList.add(scope + "-locked");
+                document.body.style.overflow = "hidden";
                 row.el.classList.add("row--current");
-                row.preview.el.classList.add("preview__item--current");
+                row.preview.el.classList.add("preview-item--current");
 
                 gsap.set(row.preview.images, { opacity: 0 });
                 gsap.set(cover, {
@@ -264,7 +265,7 @@ export default function PolaroidMenu({
                   transformOrigin: "100% 50%",
                 });
 
-                closeCtrl.classList.add("preview__close--show");
+                closeCtrl.classList.add("preview-close--show");
               },
               onComplete: () => {
                 isAnimating = false;
@@ -288,7 +289,7 @@ export default function PolaroidMenu({
                 ease: "power4.inOut",
                 yPercent: (_, target) =>
                   target.getBoundingClientRect().top >
-                  row.el.getBoundingClientRect().top
+                    row.el.getBoundingClientRect().top
                     ? 100
                     : -100,
                 rotation: 0,
@@ -328,7 +329,7 @@ export default function PolaroidMenu({
                 yPercent: 0,
                 rotation: 0,
                 onComplete: () =>
-                  row.titleWrap.classList.remove("cell__title--switch"),
+                  row.titleWrap.classList.remove("cell-title--switch"),
               },
               "start",
             )
@@ -360,10 +361,10 @@ export default function PolaroidMenu({
         gsap
           .timeline({
             defaults: { duration: closeDuration, ease: "power4.inOut" },
-            onStart: () => document.body.classList.remove(scope + "-locked"),
+            onStart: () => document.body.style.removeProperty("overflow"),
             onComplete: () => {
               row.el.classList.remove("row--current");
-              row.preview.el.classList.remove("preview__item--current");
+              row.preview.el.classList.remove("preview-item--current");
               isAnimating = false;
             },
           })
@@ -407,7 +408,7 @@ export default function PolaroidMenu({
         ? document.fonts.ready.catch(() => null)
         : Promise.resolve();
       await Promise.all([
-        preloadBackgrounds([...root.querySelectorAll(".cell__img-inner")]),
+        preloadBackgrounds([...root.querySelectorAll(".cell-img-inner")]),
         waitForFonts,
       ]);
       if (!cancelled) setReady(true);
@@ -417,7 +418,7 @@ export default function PolaroidMenu({
 
     return () => {
       cancelled = true;
-      document.body.classList.remove(scope + "-locked");
+      document.body.style.removeProperty("overflow");
       cleanups.forEach((fn) => fn());
     };
   }, [
@@ -429,113 +430,65 @@ export default function PolaroidMenu({
     hoverDuration,
     closeDuration,
     fontsHref,
-    scope,
   ]);
 
-  const css =
-    "body." +
-    scope +
-    "-locked{overflow:hidden;}" +
-    "." +
-    scope +
-    " .row--current{z-index:11;}" +
-    "." +
-    scope +
-    " .cell__title{font-family:" +
-    displayFont +
-    ";}" +
-    "." +
-    scope +
-    " .cell__title--switch{font-family:" +
-    switchFont +
-    ";font-weight:700;}" +
-    "." +
-    scope +
-    " .preview__close--show{pointer-events:auto;}" +
-    "." +
-    scope +
-    " .preview__item--current{pointer-events:auto;height:100vh;opacity:1;}" +
-    "." +
-    scope +
-    " .cell--images .cell__img{width:" +
-    imgSize +
-    ";}" +
-    "." +
-    scope +
-    " .preview__grid .cell__img{width:" +
-    imgSizeLarge +
-    ";}";
+  const vars = {
+    "--pm-bg": bgColor,
+    "--pm-text": textColor,
+    "--pm-border": borderColor,
+    "--pm-hover": hoverBgColor,
+    "--pm-loader": loaderColor,
+    "--pm-df": displayFont,
+    "--pm-sw": switchFont,
+    "--pm-bf": bodyFont,
+    "--pm-is": imgSize,
+    "--pm-ism": imgSizeMobile,
+    "--pm-isl": imgSizeLarge,
+    "--pm-islm": imgSizeLargeMobile,
+    "--pm-ig": imageGap,
+    "--pm-igl": imageGapLarge,
+    "--pm-gc": gridColumns,
+    "--pm-gcm": gridColumnsMobile,
+    "--pm-gr": gridRows,
+  };
 
   return (
     <div
       ref={rootRef}
-      className={
-        scope +
-        " relative w-full overflow-x-hidden font-light uppercase [-webkit-font-smoothing:antialiased] " +
-        className
-      }
-      style={{
-        backgroundColor: bgColor,
-        color: textColor,
-        fontFamily: bodyFont,
-      }}
+      className={`relative flex min-h-[100dvh] w-full flex-col overflow-x-hidden bg-[color:var(--pm-bg)] font-light uppercase text-[color:var(--pm-text)] antialiased [font-family:var(--pm-bf)] ${className}`}
+      style={vars}
     >
-      <style>{css}</style>
-
       {!ready ? (
-        <div
-          className="fixed inset-0 z-[1000] flex items-center justify-center"
-          style={{ backgroundColor: bgColor }}
-        >
-          <div
-            className="h-[60px] w-[60px] animate-pulse rounded-full opacity-40"
-            style={{ backgroundColor: loaderColor }}
-          />
+        <div className="fixed inset-0 z-[1000] flex items-center justify-center bg-[color:var(--pm-bg)]">
+          <div className="h-[60px] w-[60px] animate-pulse rounded-full bg-[color:var(--pm-loader)] opacity-40" />
         </div>
       ) : null}
 
-      <div
-        className="relative z-[100]"
-        style={{ borderBottom: "1px solid " + borderColor }}
-      >
-        <div
-          className="cover pointer-events-none fixed left-0 z-10 h-0 w-full opacity-0 [will-change:height,top]"
-          style={{ backgroundColor: hoverBgColor }}
-        />
+      <div className="relative z-[100] flex flex-1 flex-col border-b border-[color:var(--pm-border)]">
+        <div className="cover pointer-events-none fixed left-0 z-10 h-0 w-full bg-[color:var(--pm-hover)] opacity-0 [will-change:height,top]" />
 
         {items.map((item, i) => (
           <div
             key={i}
-            className="row relative z-[1] grid cursor-pointer grid-cols-[auto_1fr] items-center gap-x-[5vw] px-8 py-4 transition-colors duration-300 ease-out hover:bg-[var(--rowhover)] lg:px-16 lg:py-8"
-            style={{
-              gridTemplateRows: imgSize,
-              borderTop: "1px solid " + borderColor,
-              "--rowhover": hoverBgColor,
-            }}
+            className="row relative z-[1] grid min-h-[5.5rem] flex-1 cursor-pointer grid-cols-1 content-center items-center gap-y-3 border-t border-[color:var(--pm-border)] px-5 py-4 transition-colors duration-300 ease-out hover:bg-[color:var(--pm-hover)] sm:px-8 lg:grid-cols-[auto_1fr] lg:gap-x-[5vw] lg:px-16 lg:py-6 [&.row--current]:z-[11]"
           >
             <div className="relative">
-              <h2 className="cell__title oh relative overflow-hidden m-0 grid grid-rows-[100%_100%] whitespace-nowrap text-[clamp(1.953rem,4vw,3.052rem)] font-normal leading-none">
-                <span className="oh__inner inline-block [will-change:transform]">
+              <h2 className="cell-title oh relative m-0 grid grid-rows-[100%_100%] overflow-hidden whitespace-nowrap text-[clamp(1.5rem,6vw,2.5rem)] font-normal leading-none [font-family:var(--pm-df)] lg:text-[clamp(1.953rem,4vw,3.052rem)] [&.cell-title--switch]:font-bold [&.cell-title--switch]:[font-family:var(--pm-sw)]">
+                <span className="oh-inner inline-block [will-change:transform]">
                   {item.title}
                 </span>
               </h2>
             </div>
 
-            <div
-              className="cell--images ml-auto grid auto-cols-auto grid-flow-col content-center justify-end"
-              style={{ gap: imageGap }}
-            >
+            <div className="cell--images grid auto-cols-auto grid-flow-col content-center justify-start gap-[var(--pm-ig)] lg:ml-auto lg:justify-end [&_.cell-img]:w-[var(--pm-ism)] lg:[&_.cell-img]:w-[var(--pm-is)]">
               {item.images.map((src, j) => (
                 <div
                   key={j}
-                  className="cell__img relative grid grid-cols-[100%] grid-rows-[auto_auto] opacity-0 [will-change:transform,opacity]"
+                  className="cell-img relative grid grid-cols-[100%] grid-rows-[auto_auto] opacity-0 [will-change:transform,opacity]"
                 >
                   <div
-                    className="cell__img-inner aspect-square w-full bg-cover bg-center"
-                    style={{
-                      backgroundImage: "url(" + src + ")",
-                      borderRadius: "calc(" + imageGap + " / 3)",
-                    }}
+                    className="cell-img-inner aspect-square w-full rounded-[calc(var(--pm-ig)/3)] bg-cover bg-center"
+                    style={{ backgroundImage: "url(" + src + ")" }}
                   />
                 </div>
               ))}
@@ -547,7 +500,7 @@ export default function PolaroidMenu({
       <div className="preview pointer-events-none fixed left-0 top-0 z-[200] h-full w-full">
         <button
           type="button"
-          className="preview__close pointer-events-none absolute right-0 top-0 m-0 cursor-pointer border-0 bg-transparent p-8 font-sans text-[2rem] font-normal leading-none opacity-0"
+          className="preview-close pointer-events-none absolute right-0 top-0 m-0 cursor-pointer border-0 bg-transparent p-5 font-sans text-[2rem] font-normal leading-none text-[color:var(--pm-text)] opacity-0 sm:p-8 [&.preview-close--show]:pointer-events-auto"
         >
           {closeLabel}
         </button>
@@ -555,38 +508,23 @@ export default function PolaroidMenu({
         {items.map((item, i) => (
           <div
             key={i}
-            className="preview__item grid h-0 w-full content-center items-center justify-items-center gap-[10vh] overflow-hidden opacity-0"
+            className="preview-item grid h-0 w-full content-center items-center justify-items-center gap-[6vh] overflow-hidden opacity-0 lg:gap-[10vh] [&.preview-item--current]:pointer-events-auto [&.preview-item--current]:h-[100dvh] [&.preview-item--current]:opacity-100"
           >
-            <h2
-              className="preview__item-title oh relative overflow-hidden m-0 whitespace-nowrap text-[clamp(1.563rem,6vw,3.815rem)] font-bold leading-none"
-              style={{ fontFamily: switchFont }}
-            >
-              <span className="oh__inner inline-block [will-change:transform]">
+            <h2 className="preview-item-title oh relative m-0 overflow-hidden whitespace-nowrap text-[clamp(1.25rem,5vw,2rem)] lg:text-[clamp(1.563rem,6vw,3.815rem)] font-bold leading-none [font-family:var(--pm-sw)]">
+              <span className="oh-inner inline-block [will-change:transform]">
                 {item.title}
               </span>
             </h2>
 
-            <div
-              className="preview__grid relative grid w-full max-w-[1200px] justify-center justify-items-center"
-              style={{
-                gap: imageGapLarge,
-                gridTemplateColumns:
-                  "repeat(" + gridColumns + "," + imgSizeLarge + ")",
-                gridTemplateRows:
-                  "repeat(" + gridRows + "," + imgSizeLarge + ")",
-              }}
-            >
+            <div className="preview-grid relative grid w-full max-w-[1200px] auto-rows-[var(--pm-islm)] grid-cols-[repeat(var(--pm-gcm),var(--pm-islm))] justify-center justify-items-center gap-[var(--pm-igl)] lg:auto-rows-auto lg:grid-cols-[repeat(var(--pm-gc),var(--pm-isl))] lg:grid-rows-[repeat(var(--pm-gr),var(--pm-isl))] [&_.cell-img]:w-[var(--pm-islm)] lg:[&_.cell-img]:w-[var(--pm-isl)]">
               {item.previewImages.map((src, j) => (
                 <div
                   key={j}
-                  className="cell__img relative grid grid-cols-[100%] grid-rows-[auto_auto] opacity-0 [will-change:transform,opacity]"
+                  className="cell-img relative grid grid-cols-[100%] grid-rows-[auto_auto] opacity-0 [will-change:transform,opacity]"
                 >
                   <div
-                    className="cell__img-inner aspect-square w-full bg-cover bg-center"
-                    style={{
-                      backgroundImage: "url(" + src + ")",
-                      borderRadius: "calc(" + imageGapLarge + " / 3)",
-                    }}
+                    className="cell-img-inner aspect-square w-full rounded-[calc(var(--pm-igl)/3)] bg-cover bg-center"
+                    style={{ backgroundImage: "url(" + src + ")" }}
                   />
                 </div>
               ))}

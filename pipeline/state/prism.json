@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "prism",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category backgrounds-3d. Variants on animationType. Needs WebGL2; parent needs height; heavy raymarch on weak mobile GPUs.",
-  "updatedAt": "2026-11-01T10:52:59.105Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.250Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/prism/prism.jsx",
+    "metaKey": "components/backgrounds-3d/prism/prism.json",
+    "codeSha256": "ee5dca197f62a6b18d6e72d8fe400fda6ebb0697eaa8c5d6f6722dbeb199e780",
+    "publishedAt": "2026-11-07T18:16:43.182Z",
+    "codeFile": "prism.jsx",
+    "metaHash": "d1e68302b8e38ae5c7891bfd7baf6484f1ac2ba0df575452a3aedf4551897319"
+  }
 }

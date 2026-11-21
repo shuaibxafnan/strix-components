@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "swarm-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category cursor-effects. Needs WebGL2 and sized parent; mouse-oriented. Gates passed.",
-  "updatedAt": "2026-11-01T14:04:02.239Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.248Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/swarm-cursor/swarm-cursor.jsx",
+    "metaKey": "components/cursor-effects/swarm-cursor/swarm-cursor.json",
+    "codeSha256": "a14645ee59d849f4625332d82a16eaaab2196809a22ab8daed03f93fa31b6925",
+    "publishedAt": "2026-11-07T18:30:16.187Z",
+    "codeFile": "swarm-cursor.jsx",
+    "metaHash": "9002d69bf3fc8c9614a39d08b859e3ee79fda1b82ac243ea41cc456c40eacd16"
+  }
 }

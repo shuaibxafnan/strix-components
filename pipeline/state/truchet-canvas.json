@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "truchet-canvas",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed empty controls div, showControls/textControlColor props, SSR placeholder. p5 now loaded via import('p5') (npm dependency). Added className. No frame (full-bleed). No variants. Responsive ok.",
-  "updatedAt": "2026-11-01T15:14:20.914Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:42.190Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/truchet-canvas/truchet-canvas.jsx",
+    "metaKey": "components/backgrounds-3d/truchet-canvas/truchet-canvas.json",
+    "codeSha256": "b0718234b6c61632199adc36512efdbf54bb5869eacc5290d2d826f966f55f69",
+    "codeFile": "truchet-canvas.jsx",
+    "publishedAt": "2026-11-14T11:47:18.351Z",
+    "metaHash": "6f9bd9bb7a031d019e15b6aa13a43c8b5ee5fe69d3719d5dc8b78f6d4dff0365"
+  }
 }

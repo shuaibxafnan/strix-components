@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-multi-curtain",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. className and nav aria-labels added, mobile nav offsets, trialWarn config removed. No variants.",
-  "updatedAt": "2026-11-01T12:46:12.100Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.137Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-multi-curtain/slideshow-multi-curtain.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-multi-curtain/slideshow-multi-curtain.json",
+    "codeSha256": "fed19b464b8fa2fa702bf282c3eb8a602d713a0e2b2e46710db68c752c4013be",
+    "publishedAt": "2026-11-08T19:02:33.085Z",
+    "codeFile": "slideshow-multi-curtain.jsx",
+    "metaHash": "6e412ace0386274a0908b57ff0678ad7253cdd44a35ea77f3588a88302dde695"
+  }
 }

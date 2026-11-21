@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "dock",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Absolutely positioned, parent needs relative and size; menus portal to body z-index 1000; window pointer listeners; shrinks to 40% on narrow; touch magnify via long-press/focus only; no built-in icons; theme variants dark/light.",
-  "updatedAt": "2026-11-01T06:19:02.902Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.673Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/dock/dock.jsx",
+    "metaKey": "components/navigation-menus/dock/dock.json",
+    "codeSha256": "93fdad895f2ef7059c0ee78ecc75e08c09952904a2a3794131eaaae840c8e13e",
+    "publishedAt": "2026-11-07T17:49:35.592Z",
+    "codeFile": "dock.jsx",
+    "metaHash": "20ac2ff5822a161b674656d83a4efbc7fc8c2197b5ceb95632a944b0c9c923ff"
+  }
 }

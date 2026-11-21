@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "slideshow-skew-stretch",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline killed on unmount, className added. Layout unchanged. No variants.",
-  "updatedAt": "2026-11-01T12:49:18.108Z",
+  "updatedAt": "2026-11-08T19:04:55.279Z",
   "gateOutput": "gates passed"
 }

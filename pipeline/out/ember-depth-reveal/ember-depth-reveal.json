@@ -3,44 +3,124 @@
   "name": "Ember Depth Reveal",
   "category": "backgrounds-3d",
   "isReactBits": false,
-  "description": "Full-screen WebGPU image with a depth map: the picture shifts with the pointer while a glowing ember dot scan sweeps through its depth layers, with a bloom glow and an animated title over it.",
+  "description": "Full-screen WebGPU image with a depth map: the picture shifts with the pointer while a glowing ember dot scan sweeps through its depth layers, with a bloom glow and a bottom left hero title with description.",
   "contents": [
     "Full-screen WebGPU canvas showing a texture with a depth map",
-    "Title split by word and a subtitle line over the canvas",
-    "Loader overlay with a pinging dot shown until textures load"
+    "Animated uppercase hero title split by word and a description below it, bottom left",
+    "Black loading screen with a spinner"
   ],
   "behavior": [
     "Pointer movement offsets the image by depth for a parallax effect",
     "A looping scan reveals glowing dots at the current depth level",
     "Bloom post-processing adds glow",
-    "Loader fades out, then title words slide down and subtitle slides up"
+    "Loader fades out, then title words slide down and description slides up"
   ],
   "props": [
-    { "name": "textureSrc", "type": "string", "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon.png" },
-    { "name": "depthSrc", "type": "string", "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon-depth.png" },
-    { "name": "planeWidth", "type": "number", "default": 1600 },
-    { "name": "planeHeight", "type": "number", "default": 900 },
-    { "name": "distortionStrength", "type": "number", "default": 0.01 },
-    { "name": "tiling", "type": "number", "default": 120 },
-    { "name": "scanDuration", "type": "number", "default": 3 },
-    { "name": "maskColor", "type": "number[]", "default": [10, 0, 0] },
-    { "name": "bloomStrength", "type": "number", "default": 1 },
-    { "name": "bloomThreshold", "type": "number", "default": 1 },
-    { "name": "bloomRadius", "type": "number", "default": 0.5 },
-    { "name": "bgColor", "type": "string", "default": "#000" },
-    { "name": "loaderBgColor", "type": "string", "default": "#78350f" },
-    { "name": "loaderDotColor", "type": "string", "default": "#fff" },
-    { "name": "title", "type": "string", "default": "Crown of Fire" },
-    { "name": "subtitle", "type": "string", "default": "The Majesty and Glory of the Young King" },
-    { "name": "titleTextColor", "type": "string", "default": "#fff" },
-    { "name": "descTextColor", "type": "string", "default": "#fff" },
-    { "name": "className", "type": "string", "default": "" }
+    {
+      "name": "textureSrc",
+      "type": "string",
+      "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon.png"
+    },
+    {
+      "name": "depthSrc",
+      "type": "string",
+      "default": "https://raw.githubusercontent.com/shuaibxafnan/vintage-collectibles/refs/heads/main/dungeon-depth.png"
+    },
+    {
+      "name": "planeWidth",
+      "type": "number",
+      "default": 1600
+    },
+    {
+      "name": "planeHeight",
+      "type": "number",
+      "default": 900
+    },
+    {
+      "name": "distortionStrength",
+      "type": "number",
+      "default": 0.01
+    },
+    {
+      "name": "tiling",
+      "type": "number",
+      "default": 120
+    },
+    {
+      "name": "scanDuration",
+      "type": "number",
+      "default": 3
+    },
+    {
+      "name": "maskColor",
+      "type": "number[]",
+      "default": [
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "bloomStrength",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "bloomThreshold",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "bloomRadius",
+      "type": "number",
+      "default": 0.5
+    },
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#000"
+    },
+    {
+      "name": "loaderBgColor",
+      "type": "string",
+      "default": "#000000"
+    },
+    {
+      "name": "loaderDotColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "title",
+      "type": "string",
+      "default": "Embers Rising"
+    },
+    {
+      "name": "subtitle",
+      "type": "string",
+      "default": "Heat moves through the dark and lights each layer of the scene as it passes."
+    },
+    {
+      "name": "titleTextColor",
+      "type": "string",
+      "default": "#fff"
+    },
+    {
+      "name": "descTextColor",
+      "type": "string",
+      "default": "#fff"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
     "Image and depth map sources, plane size",
     "Parallax strength, dot tiling, scan speed and dot color",
     "Bloom strength, threshold and radius",
-    "Title, subtitle and all colors"
+    "Title, description and all colors"
   ],
   "needsCodeEdit": [
     {
@@ -48,8 +128,16 @@
       "where": "tomorrow constant"
     },
     {
+      "change": "Change the title size",
+      "where": "title wrapper className"
+    },
+    {
       "change": "Change the intro animation",
       "where": "useGSAP timeline in EmberDepthReveal"
+    },
+    {
+      "change": "Move the text block",
+      "where": "text overlay wrapper className"
     }
   ],
   "fixed": [
@@ -58,8 +146,28 @@
     "Loader overlay is position fixed over the viewport until textures load",
     "Uses the Tomorrow font loaded through next/font/google, so it needs Next.js"
   ],
-  "mood": ["dramatic", "cinematic", "dark", "immersive"],
-  "industries": ["gaming", "film", "entertainment", "events"],
-  "sections": ["hero", "background"],
-  "dependencies": ["@react-three/fiber", "@react-three/drei", "three", "gsap", "@gsap/react", "next"]
+  "mood": [
+    "dramatic",
+    "cinematic",
+    "dark",
+    "immersive"
+  ],
+  "industries": [
+    "gaming",
+    "film",
+    "entertainment",
+    "events"
+  ],
+  "sections": [
+    "hero",
+    "background"
+  ],
+  "dependencies": [
+    "@react-three/fiber",
+    "@react-three/drei",
+    "three",
+    "gsap",
+    "@gsap/react",
+    "next"
+  ]
 }

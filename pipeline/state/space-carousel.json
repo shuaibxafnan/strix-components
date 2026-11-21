@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "backdrop-image-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to backdrop-image-carousel. Removed empty comments and dead overlay div. Props added: backgroundColor, textColor, altText, className. No frame, no variants.",
-  "updatedAt": "2026-11-07T05:24:58.659Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.697Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/backdrop-image-carousel/backdrop-image-carousel.jsx",
+    "metaKey": "components/sliders-carousels/backdrop-image-carousel/backdrop-image-carousel.json",
+    "codeSha256": "6cda4bc0ce1a1399737894747dc356350e18a893f5dc614b5388404e2d62b689",
+    "publishedAt": "2026-11-08T14:06:21.624Z",
+    "codeFile": "backdrop-image-carousel.jsx",
+    "metaHash": "b0328ecb3f8ff8222758af40749a6025ee67a81cb1555777a0f695977f309f47"
+  }
 }

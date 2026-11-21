@@ -82,23 +82,6 @@ export default function MagneticButtons({
             {fillLabel}
           </span>
         </button>
-
-        <button
-          ref={hollowButtonRef}
-          onMouseMove={(e) => handleButtonMouseMove(e, hollowButtonRef)}
-          onMouseLeave={() => handleButtonMouseLeave(hollowButtonRef)}
-          onMouseEnter={() => setIsHoveredLink(true)}
-          onMouseOut={() => setIsHoveredLink(false)}
-          className="mx-[10px] flex items-center justify-center relative px-[30px] w-auto h-[60px] rounded-[2px] border bg-none outline-none shadow-[0_10px_30px_rgba(65,72,86,0.1)] transition-transform duration-100 ease-linear [cursor:none]"
-          style={{
-            borderColor: buttonBorderColor,
-            color: buttonTextColor,
-          }}
-        >
-          <span className="inline-block relative z-20 text-[16px] font-normal transition-transform duration-150 ease-linear pointer-events-none">
-            {hollowLabel}
-          </span>
-        </button>
       </div>
 
       <div

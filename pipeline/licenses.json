@@ -1,1010 +1,3282 @@
 {
+  "absinthe-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "accordion-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "accordion-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
   "acid-squares": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "action-bar": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "activities-widget": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "adversity-scroller": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Manoela Ilic",
+    "sourceUrl": "https://github.com/codrops/TextClipScroll/tree/main",
+    "notes": ""
+  },
+  "aero-deck": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "alice-scroll-reveal": {
+    "decision": "attribution",
+    "license": "Custom",
+    "licenseId": "custom",
+    "author": "",
+    "sourceUrl": "",
+    "notes": "Component inspired from CodePen"
+  },
+  "animated-check-box": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "animated-content": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "animated-list": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
+  },
+  "animated-sparkle-text": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "animated-text-buttons": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "animation-clip-reveal": {
+    "decision": "attribution",
+    "license": "Custom",
+    "licenseId": "custom",
+    "author": "",
+    "sourceUrl": "",
+    "notes": "Component taken from CodePen"
   },
   "animations-ghost-cursor": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "arch-clip-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "arch-scroll": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "artistry-portfolio": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "atelier-studio-page": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Kaisei",
+    "sourceUrl": "https://github.com/codrops/atelier-north",
+    "notes": ""
+  },
+  "atmospheric-depth-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Houmahani Kane",
+    "sourceUrl": "https://github.com/houmahani/codrops-depth-gallery/",
+    "notes": ""
+  },
+  "audio-wave-visualiser": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "background-scale-effect": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "ballpit": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "beams": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "bell-toggle": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "bento-flip-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "bento-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "bento-unflod": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "bird-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "black-hole-vortex": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "blackhole-visualization": {
+    "decision": "attribution",
+    "license": "Custom",
+    "licenseId": "custom",
+    "author": "",
+    "sourceUrl": "",
+    "notes": "Component taken from CodePen"
+  },
+  "blob-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "blur-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "book-block-calendar": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "book-shelf": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "border-glow": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "bounce-cards": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "branched-menu": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "bubble-menu": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "bubbly-image-reveal": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "call-chip": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "card-nav": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "card-scanner": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "card-stack-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "card-swap": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "carousel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "carousel-patterns": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "chevron-reel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Col' ✦",
+    "sourceUrl": "https://github.com/colindmg/r3f-experimental-carousel",
+    "notes": ""
+  },
+  "cinematic-cylinder-scroll": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Joseph Santamaria",
+    "sourceUrl": "https://github.com/JosephASG/codrops-cinematic-scroll-animations",
     "notes": ""
   },
   "circular-carousel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "circular-showcase-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "circular-stack-intro": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "circular-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "circular-web-gl-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "click-spark": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "climbing-card-swiper": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "clip-slice-cards": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "clipped-image-text": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "clipped-scroll-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "cloth-slideshow": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "code-slots": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "coffee-ratio-slider": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "color-bends": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "column-grid-transition": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "comet-dail": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "components-profile-card": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "concept-insight-matrix": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "confetti-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "contemplative-warp-slideshow-n2": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "contenplative-warp-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "cosmic-warp-slideshow": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "count-up": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "counter": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "course-card-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "crystallized-ball": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "cursor-grid": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "cursor-trail-hero": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "curved-loop": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "custom-video-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "cylinder-carousel3-d": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "dark-veil": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "darkness-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "decay-card": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "deconstructed-carousel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "decrypted-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "deep-space-milky-way": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "destination-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "diagonal-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "diagonal-thumbnails": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "diamond-clip-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "dinosaur-park": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "direction-aware-cube": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "dither": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "dither-veil": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "dock": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "donate-envelope-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "dot-grid": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drag-drop-machine": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drag-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drag-photo-grid": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drag-trail-scatter": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "draggable-image-strip": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "draggable-vase-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drift-rail-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drift-reel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Col' ✦",
+    "sourceUrl": "https://github.com/colindmg/r3f-experimental-carousel",
+    "notes": ""
+  },
+  "drift-skew-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "drinks-showcase": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "dungeon-reveal": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "dynamic-cards": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "dynamic-custom-cursor": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ease-mate": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "elastic-grid-center-lag": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "elastic-grid-scroll": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "elastic-morph-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "elastic-stack": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "electric-border": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "electric-logo": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ember-depth-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ember-scroll-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ember-toggle": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "emoji-reaction-card": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "emoji-reaction-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "fade-content": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "falling-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "faulty-terminal": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "favorite-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "file-compressor-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "firefly-canvas": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "flex-carousel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "flip-card": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "flip-deck-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "flip-disc-diagnostics": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "flip-grid-size-switch": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "flip-tab-showcase": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "flowing-menu": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "fluid-glass": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "flux-lines": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "fly-plane-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "flying-button": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "focus-showcase-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "fold-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "folder": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "folder-float": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "fruity-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "full-screen-clip-morph": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "futuristic-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "fuzzy-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "galaxy-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "galleryto-overlay": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "generative-wrap-shader": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "ghost-fibers": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "glare-hover": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "glass-shatter": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "glide-select": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "glitch-effect": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "glow-cursor": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "glowing-blob-text": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "glowing3-d-card": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "gooey-nav": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "gradient-ascii": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "gradient-blinds": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "gradient-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "grainient": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "green-sock-scroll": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "grid-flip-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "grid-list-toggle": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "grid-slider-lenis": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "grid-worm": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "gsap-toggle-switches": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "halftone-reveal": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "halloween-parallax": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "heart-fill": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "hero-intro-splash": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "historical-call-letters": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "horizontal-blinds-transition": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "hover-highlight-menu": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "hover-image-nav": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "hover-menu": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-column-show-set": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-distort-hover": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-distortion-grain": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-filter-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-follow-cursor": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-gallery-transition": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-mouse-trail": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-preview-matrix": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-tiles-menu": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "image-tube-gallery3-d": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "impact-freeze-scroll-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "infinite-gradient-carousel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "infinite-inertial-skew-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "infinite-menu-overlay": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "infinite-slider": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "infinite-spiral": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ink-reveal-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "inline-menu-layout": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "interactive-fluid-mask": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "interactive-hover-grid": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "interactive-repulsion-grid": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "interactive-star-field": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "iridescence": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "jelly-radio": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "kalli-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "lanyard": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "laser-flow": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "lattice-loader": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "letters-menu-hover": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "light-pillar": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "light-tunnel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "lightbox-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "lightning": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "like-confetti-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "line-waves": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "liquid-ether": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "liquid-kinetic-stack": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "liquid-tab-bar": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "loading-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "logout-jump-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "magic-bento": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "magic-rings": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "magic-wand-reveal": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "magnet": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "magnet-cursor-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "magnetic-buttons": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "marquee-menu": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "masked-heading": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "masonry": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "menu-grid-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "metallic-paint": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "micro-stats": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "modern-draggale-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "momentum-distortion-slider": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "more-menu": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "morph-slider": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "mountain-menu": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "mouse-flair-trail": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "mouse-trail-drop": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "nature-rhythm-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "neon-horizon-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "neumorphic-wave-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "noise": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "notification-toggle": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "open-prop-bento": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "option-wheel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "orbit-images": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "osmo-parallax-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "pan-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "paper-crumble": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "parallax-drag-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "parallax-showcase": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "particles": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pattern-waves": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "peek-rating": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "perspective-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "perspective3-d-menu": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "pexels-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "pic-grid": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pixel-card": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pixel-snow": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pixel-swap": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pixel-trail": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "pixel-transition": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "plasma": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "plasma-wave": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "play-pause-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "polaroid-menu": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "prism": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "projector-slideshow": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "prompt-bar": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "radial-card-deck": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "radial-text-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "random-grid-transition": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "range-slider": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "reel-wave": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Col' ✦",
+    "sourceUrl": "https://github.com/colindmg/r3f-experimental-carousel",
     "notes": ""
   },
   "refine-frame": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "reverse-clip-menu": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ring-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "ripple-grid": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "ripple-liquid-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "rotating-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "rubber-segment": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "scanner": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "scrambled-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "scroll-book": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "scroll-carousel3-d": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "scroll-expand": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "scroll-graph": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "scroll-parallax-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "scroll-reveal": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "scroll-velocity": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "section-showcase": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "shape-blur": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "shape-grid": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "shape-slideshow-arrow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "shape-slideshow-circle": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "shape-waves": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "shiny-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "shoe-grid": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "shredder": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "shuffle": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "side-rays": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sidebar-tree": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "silk": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slant-reel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Col' ✦",
+    "sourceUrl": "https://github.com/colindmg/r3f-experimental-carousel",
+    "notes": ""
+  },
+  "slanted-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "sliced-waves": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "slide-commit": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-contrast-pop": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-curtain-wipe": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-curtain-zoom": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-diagonal-slide": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-fade-collapse": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-flash-zoom": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-horizontal-stretch": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-multi-curtain": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-panel-blinds": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-perspective-flip": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-scale-x-wipe": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-spin-away": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-tilt-spin": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-vertical": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "slideshow-zoom-fade": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "sling-button": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "smart-mouse-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "snap-scroll-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sneaker-reveal": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "social-dropdown": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "soft-aurora": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "space-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "spatial-split-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "spectral-ghost": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "specular-button": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "spiral-scroll-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "split-flap-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "split-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "split-text-menu-hero": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "split-wave-login": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "spotlight-cursor": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "spotlight-text": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "spring-check": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "stack": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "stagger-cursor-portal": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "staggered-particles-effect": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "star-border": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "star-toggle": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "status-mark": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "stepper": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "sticker-peel": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-cards": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-collapse": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-dim": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-fling": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-slide": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "sticky-sections-stack": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "stratum-drift": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "stratum-veil": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "stroke-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "studio-session-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "submit-confetti-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "survey-gallery": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "swarm-cursor": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "swing-light": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "swipe-row": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "swipe-toast": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "target-cursor": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "team3-d-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "tear-ticket": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "tech-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "text-cursor": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "text-loop": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "text-resolver": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "text-reveal": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "text-sparks": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "text-trail-slideshow": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "text-type": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "theme-picker": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "thought-line": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "threads": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "tilted-card": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "time-progress-bar": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "tinder-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "tip-coin-button": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "truchet-canvas": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "true-focus": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "tube-light-tab-bar": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "user-filter-panel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "velocity-blur-scroll-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "vertical-loop-carousel": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "vertical-split-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "visual-silence": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "voice-pill": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "vortex-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "voyage-menu": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "voyage-slider": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "wake-slider": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "warm-tooltip": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "warp-text": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "watch-slideshow": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "water-image-distortion": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "waves": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "weave-reel": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "Col' ✦",
+    "sourceUrl": "https://github.com/colindmg/r3f-experimental-carousel",
+    "notes": ""
+  },
+  "web-gl-texture-displacement": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   },
   "web-threads": {
     "decision": "attribution",
     "license": "MIT + Commons Clause",
-    "author": "David Haz",
-    "sourceUrl": "https://github.com/DavidHDev/react-bits",
+    "licenseId": "mit-commons-clause",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "week-scheduler": {
+    "decision": "cleared",
+    "license": "CC0",
+    "licenseId": "cc0",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "wind-cloth-frame": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "wormhole-card": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "zoomable-drag-gallery": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
+    "notes": ""
+  },
+  "zoomable-image-stack": {
+    "decision": "attribution",
+    "license": "MIT",
+    "licenseId": "mit",
+    "author": "",
+    "sourceUrl": "",
     "notes": ""
   }
 }

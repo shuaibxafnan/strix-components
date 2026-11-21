@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "elastic-morph-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added (w-full h-screen centered) with className; removed empty comment placeholders; max-w-full on button and placeholder. isMounted placeholder kept; CSS d path transition unsupported in Safari (fixed). No variants.",
-  "updatedAt": "2026-11-01T06:39:17.330Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.279Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/elastic-morph-button/elastic-morph-button.jsx",
+    "metaKey": "components/ui-elements/elastic-morph-button/elastic-morph-button.json",
+    "codeSha256": "87cc17660f112044f1eba08420d80cc4e91b3eec0a9690f015bb27d18cfafb8f",
+    "codeFile": "elastic-morph-button.jsx",
+    "publishedAt": "2026-11-10T17:38:06.510Z",
+    "metaHash": "f1c021f6a3a32e06822f07729b6ee0bb842b33a3b24ff5359f8a69b98e7fa488"
+  }
 }

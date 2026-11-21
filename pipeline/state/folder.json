@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "folder",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category ui-elements. Variants: solid, glass, matte. No deps. Animation engine lines 1276-2040 not read in full by agent. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:16:58.187Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.480Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/folder/folder.jsx",
+    "metaKey": "components/ui-elements/folder/folder.json",
+    "codeSha256": "255bd79decf1c237a0d3bd53ec52c492361c92cd084c66693ebbdb8f5aa8c3d9",
+    "publishedAt": "2026-11-07T17:57:24.280Z",
+    "codeFile": "folder.jsx",
+    "metaHash": "4c98ec4220a4744574351677538f9c032d35a4b17af13390e6770744efc14f82"
+  }
 }

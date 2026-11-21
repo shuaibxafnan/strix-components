@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "text-loop",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category text-effects; dep gsap. Variants from shape prop. Gates passed.",
-  "updatedAt": "2026-11-01T14:13:02.510Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.041Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/text-loop/text-loop.jsx",
+    "metaKey": "components/text-effects/text-loop/text-loop.json",
+    "codeSha256": "a24b7a280e8d3171c869592334b7b995b13ca7aa1e3c232cd68c41f38b48a763",
+    "publishedAt": "2026-11-07T18:28:25.935Z",
+    "codeFile": "text-loop.jsx",
+    "metaHash": "94f31fbef4d32e3315c725c6c3a5ba3012c23be188647a913f4592c688726388"
+  }
 }

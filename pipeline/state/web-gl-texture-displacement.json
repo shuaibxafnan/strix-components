@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-displacement-image",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed web-gl-texture-displacement -> hover-displacement-image. Frame kept, className added, bg to backgroundColor prop, imageAlt prop. Removed dead code. Tween kill on unmount, touch listeners added. Unused uMouse/uReso uniforms kept. No variants.",
-  "updatedAt": "2026-11-01T15:35:55.756Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:16.339Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/hover-displacement-image/hover-displacement-image.jsx",
+    "metaKey": "components/cards-galleries/hover-displacement-image/hover-displacement-image.json",
+    "codeSha256": "eced20622e4a3ae15a66e390a87668df32bf82613e2be186f80dca9699030e04",
+    "codeFile": "hover-displacement-image.jsx",
+    "publishedAt": "2026-11-12T16:57:54.731Z",
+    "metaHash": "1d44dfd3e7e304309864d69f8ec9adafb17a179df7309d731656692537bb5471"
+  }
 }

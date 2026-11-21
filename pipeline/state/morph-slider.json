@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "morph-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. sliders-carousels. Deps ogl, gsap. transition variants: melt, ripple, shear, swirl. Needs WebGL, CORS images, parent height; pass stable items array.",
-  "updatedAt": "2026-11-01T09:53:30.147Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.381Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/morph-slider/morph-slider.jsx",
+    "metaKey": "components/sliders-carousels/morph-slider/morph-slider.json",
+    "codeSha256": "880a803eb8e59ab39c307bc93e488e9f8401fb8493affdba7e85234cef798bee",
+    "publishedAt": "2026-11-07T18:10:15.432Z",
+    "codeFile": "morph-slider.jsx",
+    "metaHash": "cc5b5836fbbde40419861248143a9d07b0e0f2d4a8a8740a934dc771d4dee878"
+  }
 }

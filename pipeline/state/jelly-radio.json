@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "jelly-radio",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category ui-elements, no variants. Needs Tailwind and motion. Fixed: single non-wrapping chip row may overflow on narrow screens; keyboard selection instant, only clicks animate.",
-  "updatedAt": "2026-11-01T09:08:45.414Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.855Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/jelly-radio/jelly-radio.jsx",
+    "metaKey": "components/ui-elements/jelly-radio/jelly-radio.json",
+    "codeSha256": "5c3b30d4297ee63d16e8182a09e78f16b20682fc54842a547c275353a3bbc4b0",
+    "publishedAt": "2026-11-07T18:03:57.311Z",
+    "codeFile": "jelly-radio.jsx",
+    "metaHash": "4802d584a2683f46e18f135ef2ee97808a1eb3f5cf958dde50cae7b34a1b1ed0"
+  }
 }

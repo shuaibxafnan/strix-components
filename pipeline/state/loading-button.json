@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "loading-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Root set to w-full h-screen flex center, demo bg dropped (fixed). Added readyLabel, loadingLabel, pauseLabel, resumeLabel, resetLabel, surfaceColor, checkColor props. Removed empty placeholders and Plus_Jakarta_Sans class (no font import). No variants, responsive ok. Kept autoStart effect with empty deps.",
-  "updatedAt": "2026-11-01T09:27:46.824Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.159Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/loading-button/loading-button.jsx",
+    "metaKey": "components/ui-elements/loading-button/loading-button.json",
+    "codeSha256": "255518f05d8dcabeb78c82ff876ddabd8c143c4edc0d150fb25b7ae0b3ebd757",
+    "codeFile": "loading-button.jsx",
+    "publishedAt": "2026-11-10T17:40:49.383Z",
+    "metaHash": "002e964a8effa215e372dc45c3532d57e7f646daa12466a2909abf2892fa11b2"
+  }
 }

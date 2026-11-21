@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sneaker-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Ambiguous removal: brand name The Clean Industry, default brand now Professional Cleaning. Dead pctX state removed. Alt, label, color props and className added. Google Fonts import kept. No variants.",
-  "updatedAt": "2026-11-01T12:57:35.499Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:57.813Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/sneaker-reveal/sneaker-reveal.jsx",
+    "metaKey": "components/cards-galleries/sneaker-reveal/sneaker-reveal.json",
+    "codeSha256": "6cb1c94c59dbd017c84c7827901c1960310e7edaec62c01122f98b853b925fb7",
+    "codeFile": "sneaker-reveal.jsx",
+    "publishedAt": "2026-11-15T09:42:34.626Z",
+    "metaHash": "f1e824d6dcd438eedcf6fac2cf320591e86523a4c837bf50bed157e5eeed5662"
+  }
 }

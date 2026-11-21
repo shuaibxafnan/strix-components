@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "stroke-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Gates passed. Requires gsap and ScrollTrigger; hover trigger not usable on touch; no variants block.",
-  "updatedAt": "2026-11-01T13:58:34.001Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.155Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/stroke-text/stroke-text.jsx",
+    "metaKey": "components/text-effects/stroke-text/stroke-text.json",
+    "codeSha256": "150aec51bf1ee54a94d6854832385e260c4649fa2153e3d7c29c8abf1749a886",
+    "publishedAt": "2026-11-07T18:30:35.742Z",
+    "codeFile": "stroke-text.jsx",
+    "metaHash": "21f3c13b86199c1c07ea94c73fcae52e464ab89d3a315631d5b4ee337378cf60"
+  }
 }

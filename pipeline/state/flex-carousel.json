@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "flex-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category sliders-carousels. Variants: liquid, ribbon, vortex, arch. Dep: ogl. Needs WebGL2 and parent height. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:04:08.567Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:31.576Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/flex-carousel/flex-carousel.jsx",
+    "metaKey": "components/sliders-carousels/flex-carousel/flex-carousel.json",
+    "codeSha256": "867f9050cfc21e7e9081ce54bff10ea81380a7ce9f9f4b03015f86c614ef5e0d",
+    "publishedAt": "2026-11-07T17:53:19.538Z",
+    "codeFile": "flex-carousel.jsx",
+    "metaHash": "a0cd3f5b033f672b5bcd7c59a825aec6c023e66556ecb0f318c56ecf3cb8ba6a"
+  }
 }

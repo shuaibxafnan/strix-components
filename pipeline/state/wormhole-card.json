@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "wormhole-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Root min-h-screen to h-screen. Kept Manrope next/font/google (in fixed). Nothing removed. No variants.",
-  "updatedAt": "2026-11-01T15:39:34.522Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T09:03:34.833Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/wormhole-card/wormhole-card.jsx",
+    "metaKey": "components/cards-galleries/wormhole-card/wormhole-card.json",
+    "codeSha256": "10361bd994fe0b58969f0f8a6518b1bb98df652cba7d28bdbe3daaf5bca3a3c5",
+    "codeFile": "wormhole-card.jsx",
+    "publishedAt": "2026-11-14T09:03:33.624Z",
+    "metaHash": "56d9151073e26fe865256935d7e1262461db8683149042621ce0662f86bc20f8"
+  }
 }

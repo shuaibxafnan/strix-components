@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "flip-disc-checklist",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to flip-disc-checklist. Removed containerBg and demo background, added className, frame kept. No variants. Invalid cubic-bezier class kept from source.",
-  "updatedAt": "2026-11-01T07:07:05.740Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:39:57.269Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/flip-disc-checklist/flip-disc-checklist.jsx",
+    "metaKey": "components/ui-elements/flip-disc-checklist/flip-disc-checklist.json",
+    "codeSha256": "4792e0987eaa5941580d62fd215e958a148d215297699df0a6b8436640e0c6cd",
+    "codeFile": "flip-disc-checklist.jsx",
+    "publishedAt": "2026-11-15T10:39:56.380Z",
+    "metaHash": "fb0d38b6899d5e73c579a506a39f4b252d4b9c08c96a9e4b276166b5fb90de55"
+  }
 }

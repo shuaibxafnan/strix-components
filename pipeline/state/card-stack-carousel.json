@@ -4,12 +4,21 @@
   "sourceHash": "cbe02a3e6f1c5ee6f802f1a4a15afff3ed556608c23984e0d93644985c0b1da1",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "card-stack-carousel",
+  "slug": "horizontal-card-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className and cardBg props (cardBg replaces bg-[#131926]/90); swap timeouts cleared on unmount; empty placeholders removed. Root frame kept as in source; reviewer may revisit. Gates passed.",
-  "updatedAt": "2026-11-01T04:57:57.368Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.433Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/horizontal-card-stack/horizontal-card-stack.jsx",
+    "metaKey": "components/sliders-carousels/horizontal-card-stack/horizontal-card-stack.json",
+    "codeSha256": "0089f23beadce517f0db38501e764d539bf2f296fbc2b385e2d5e0e3384c76da",
+    "codeFile": "horizontal-card-stack.jsx",
+    "publishedAt": "2026-11-15T13:03:37.463Z",
+    "metaHash": "f2abe4491d9d379c540b01b6123ad0f7780250a9e8ec8bdb1afd0ec024acb3d5"
+  }
 }

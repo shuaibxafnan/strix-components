@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "dark-veil",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs WebGL2, no fallback; parent needs height; window pointermove; heavy shader, quality prop; light pages need lightMode; rest div props not documented.",
-  "updatedAt": "2026-11-01T06:08:34.128Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.162Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/dark-veil/dark-veil.jsx",
+    "metaKey": "components/backgrounds-3d/dark-veil/dark-veil.json",
+    "codeSha256": "b60bf03e79e15f6e5f2fdbd6733f96138b6e1cdd3a0517be1a34c5a66481f469",
+    "publishedAt": "2026-11-07T17:47:31.943Z",
+    "codeFile": "dark-veil.jsx",
+    "metaHash": "1315ffd2588af0d77d8b810762f1615b7da1b63bb9f3197e83fd8aef3163a96e"
+  }
 }

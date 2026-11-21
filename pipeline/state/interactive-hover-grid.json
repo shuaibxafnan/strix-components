@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "interactive-hover-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed showCitation prop and Reference link block, empty placeholders. No frame added, className merged on root. No variants. mousemove changed to pointermove for touch. Kept window-level pointer tracking (fixed).",
-  "updatedAt": "2026-11-01T09:04:17.339Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:41.676Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/interactive-hover-grid/interactive-hover-grid.jsx",
+    "metaKey": "components/cursor-effects/interactive-hover-grid/interactive-hover-grid.json",
+    "codeSha256": "a15d19e9669c37180650f33e544ca02eb594d5c97afa68abbd2d9fce8b3147e5",
+    "codeFile": "interactive-hover-grid.jsx",
+    "publishedAt": "2026-11-14T11:29:38.487Z",
+    "metaHash": "249d9ee1913764477ecb735456b47925fc997e1e40cdd6c52b36a1fce40e4ca9"
+  }
 }

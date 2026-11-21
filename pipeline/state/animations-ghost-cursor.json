@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "animations-ghost-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cursor-effects. Needs WebGL2 + EXT_color_buffer_float; pointer listeners on window/document; theme documented as variants. Gates passed.",
-  "updatedAt": "2026-10-31T19:52:37.383Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.083Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/animations-ghost-cursor/animations-ghost-cursor.jsx",
+    "metaKey": "components/cursor-effects/animations-ghost-cursor/animations-ghost-cursor.json",
+    "codeSha256": "a66ad0569591f8a1370c6145e18ec4aa4c2306d3775b363a4cdcc6dc27d4370f",
+    "publishedAt": "2026-11-07T17:59:00.043Z",
+    "codeFile": "animations-ghost-cursor.jsx",
+    "metaHash": "e4f50eaec72fc7ad0241041c0997543b293bad8415271b3fb25a987a4aab8573"
+  }
 }

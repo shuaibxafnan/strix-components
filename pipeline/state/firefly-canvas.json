@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "firefly-canvas",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className prop; trail color uses fireflyColor with globalAlpha. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:03:28.461Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:06:59.958Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/firefly-canvas/firefly-canvas.jsx",
+    "metaKey": "components/backgrounds-3d/firefly-canvas/firefly-canvas.json",
+    "codeSha256": "6e509c20924e06232f6c103350190fa38cd5a479e51a8fac442edeae46bb77f3",
+    "codeFile": "firefly-canvas.jsx",
+    "publishedAt": "2026-11-14T10:49:55.016Z",
+    "metaHash": "25f0e00969f3ff91191ba0ef2b3386f366257f422f7a9656a17712ba23d65f7e"
+  }
 }

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "coverflow-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed, 1 warning: orientationchange setTimeout without clearTimeout. Added className, ariaLabel props; goTo raf cleanup. showDots/showProgress false throws on null element (in fixed). Root 100vh. No frame; no variants.",
-  "updatedAt": "2026-11-01T06:01:20.562Z",
+  "updatedAt": "2026-11-11T16:09:10.056Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

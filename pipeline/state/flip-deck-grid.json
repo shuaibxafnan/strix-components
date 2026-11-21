@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "flip-deck-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed unused scope prop. Arrows always visible on touch. No frame change, no variants. Gate warning: rAF without cancel kept from source.",
-  "updatedAt": "2026-11-01T07:06:23.679Z",
-  "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed"
+  "updatedAt": "2026-11-12T16:38:09.856Z",
+  "gateOutput": "WARN  requestAnimationFrame without cancelAnimationFrame\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/flip-deck-grid/flip-deck-grid.jsx",
+    "metaKey": "components/cards-galleries/flip-deck-grid/flip-deck-grid.json",
+    "codeSha256": "848486bbcf57188787dbe68e487ed6e165f05485acbb44ce232a7c65168948ee",
+    "codeFile": "flip-deck-grid.jsx",
+    "publishedAt": "2026-11-12T16:38:07.393Z",
+    "metaHash": "e86688606799aa470d61e4a4b623afcbd79dbc01dd756b469042de75158cbac1"
+  }
 }

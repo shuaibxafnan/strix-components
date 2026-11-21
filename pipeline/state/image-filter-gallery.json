@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "image-filter-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. Filter side effects moved from useMemo to useEffect with cleanup. baguetteBox CDN replaced by npm dynamic import (baguettebox.js, css path unverified). Hardcoded strings made props, className added, highlightColor now hex via inline style. Removed empty comment braces, unused animate-fadeIn, unused useMemo import.",
-  "updatedAt": "2026-11-01T08:31:05.351Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T18:02:04.728Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/image-filter-gallery/image-filter-gallery.jsx",
+    "metaKey": "components/cards-galleries/image-filter-gallery/image-filter-gallery.json",
+    "codeSha256": "7209803ec458ef02e0c3807d644008a20834f8177fd563723665193fb27fa719",
+    "codeFile": "image-filter-gallery.jsx",
+    "publishedAt": "2026-11-10T18:02:03.711Z",
+    "metaHash": "cd0f261f6806510ce142e8ee5228f0144bcdbb5803cd1dc057a4bb2f9ee2959b"
+  }
 }

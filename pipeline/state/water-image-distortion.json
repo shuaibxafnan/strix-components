@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "water-image-distortion",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Nothing removed. Added className. No frame change, no variants. Canvas fixed and window-sized (in fixed).",
-  "updatedAt": "2026-11-01T15:29:42.723Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:34:50.687Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/water-image-distortion/water-image-distortion.jsx",
+    "metaKey": "components/backgrounds-3d/water-image-distortion/water-image-distortion.json",
+    "codeSha256": "74151458f46638e40e500bb301f97db9170bda80d52f4726c4099f644eba0809",
+    "codeFile": "water-image-distortion.jsx",
+    "publishedAt": "2026-11-14T10:47:11.998Z",
+    "metaHash": "bf56ea5352dba25ad5c54d660d40dab1f6e563d14e162e7862b32626d763d206"
+  }
 }

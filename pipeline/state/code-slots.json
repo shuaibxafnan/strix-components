@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "code-slots",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements, section other. No variants. Digits only; needs motion, @hugeicons packages, Tailwind 4. Click behavior wording clumsy; mood/industries/sections tags are agent-written. Gates passed.",
-  "updatedAt": "2026-11-01T05:09:59.226Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.101Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/code-slots/code-slots.jsx",
+    "metaKey": "components/ui-elements/code-slots/code-slots.json",
+    "codeSha256": "9fce4c5d83198c176afb07021b1be63258c250a214d5fab96774f444359d3694",
+    "publishedAt": "2026-11-07T17:44:06.844Z",
+    "codeFile": "code-slots.jsx",
+    "metaHash": "0df1f8d8a37bd29185aa401dacb51f51d77eb439d83835ae88511b632905c0a1"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "call-chip",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. No variants (status selects states). Needs @hugeicons packages and Tailwind. Gates passed.",
-  "updatedAt": "2026-11-01T04:55:21.948Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.468Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/call-chip/call-chip.jsx",
+    "metaKey": "components/ui-elements/call-chip/call-chip.json",
+    "codeSha256": "f7f2dfa8998681d6777a4b4cd6147788a4c54ddb2ff4436ab669004f3e183544",
+    "publishedAt": "2026-11-07T17:26:07.493Z",
+    "codeFile": "call-chip.jsx",
+    "metaHash": "90faa98cc772d7937949aa7cb6e703a76bd69e1406b7f9e078a02781dcf644c0"
+  }
 }

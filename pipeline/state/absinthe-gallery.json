@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "absinthe-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className, title/titleAccent props; removed empty placeholders. Gates passed.",
-  "updatedAt": "2026-10-31T19:42:51.995Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:20:14.881Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/absinthe-gallery/absinthe-gallery.jsx",
+    "metaKey": "components/cards-galleries/absinthe-gallery/absinthe-gallery.json",
+    "codeSha256": "adb5ea594df6a285f85155076810030326221d50db062de24a75c780d88f5859",
+    "publishedAt": "2026-11-07T16:59:06.773Z",
+    "codeFile": "absinthe-gallery.jsx",
+    "metaHash": "4a2ff0683e28c1ed1206d94a0ff752c3b60770d2d9bc4beb3f58dcc27842442e"
+  }
 }

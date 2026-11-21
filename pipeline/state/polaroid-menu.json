@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "polaroid-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed, warning: style tag without template literal (scoped CSS by concatenation, kept). Removed demo header, intro, footer, unused .hover-line. GSAP/Flip now dynamic imports; gsap added to dependencies. No variants.",
-  "updatedAt": "2026-11-01T10:50:31.794Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-14T10:14:24.912Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/polaroid-menu/polaroid-menu.jsx",
+    "metaKey": "components/navigation-menus/polaroid-menu/polaroid-menu.json",
+    "codeSha256": "7d6233f2546040672df7fce0dadd17087e55fbbc1080b84366a3e0cb34df1e9e",
+    "codeFile": "polaroid-menu.jsx",
+    "publishedAt": "2026-11-14T10:11:07.697Z",
+    "metaHash": "b8144e9eb02ac075a2bce2687ccb0dedd22444333c4814ed885f878cd3fbe295"
+  }
 }

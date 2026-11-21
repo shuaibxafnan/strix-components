@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "card-scanner",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN three -> import('three'); backgroundColor/className props; body userSelect/cursor reset on unmount; console.error removed. Google Fonts links kept (template 1.5 vs no-font-imports rule, reviewer to decide). Gate warning: setTimeout without clearTimeout (600ms scan flash).",
-  "updatedAt": "2026-11-01T04:57:21.932Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T13:06:46.439Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/card-scanner/card-scanner.jsx",
+    "metaKey": "components/cards-galleries/card-scanner/card-scanner.json",
+    "codeSha256": "7ca7cf33e2e5e4ad3a8d94fb7cbdf443bd6f5d15bb1d4470c4c78b3c2ecf47d5",
+    "publishedAt": "2026-11-08T18:49:21.781Z",
+    "codeFile": "card-scanner.jsx",
+    "metaHash": "8e294d16b6dde4ff6887ceacde74ad324ff2c2ccae40ca72c58bd81d8b6c0f5a"
+  }
 }

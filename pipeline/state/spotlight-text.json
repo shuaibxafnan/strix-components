@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "spotlight-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className added. Button offset made responsive. No frame, no variants. Kept @font-face with fontFamily/fontUrl props. WORD_PATHS needs code edit. Category text-effects.",
-  "updatedAt": "2026-11-01T13:14:05.054Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.523Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/spotlight-text/spotlight-text.jsx",
+    "metaKey": "components/text-effects/spotlight-text/spotlight-text.json",
+    "codeSha256": "13f5575ef604a6a4aee01eb5501b01d6739df6768daa5b74dbc6e4613761a0d5",
+    "codeFile": "spotlight-text.jsx",
+    "publishedAt": "2026-11-14T11:56:48.535Z",
+    "metaHash": "fc7cde2bc76f56fd0703e3088c8b3fd1a0d06f1ae7e7e78cc35b7a6f49fef33f"
+  }
 }

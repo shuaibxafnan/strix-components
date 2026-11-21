@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "gradient-blinds",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits describe-only. Category backgrounds-3d. Variants: none. Needs WebGL2; parent needs size. Pointer listeners on window. Max 8 colors, 4 ripples.",
-  "updatedAt": "2026-11-01T07:50:53.007Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.204Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/gradient-blinds/gradient-blinds.jsx",
+    "metaKey": "components/backgrounds-3d/gradient-blinds/gradient-blinds.json",
+    "codeSha256": "da406ebd00dc0fefdca6ff38cdee7fff0584d660d7460757765102d8a2ab62e6",
+    "publishedAt": "2026-11-07T18:01:31.711Z",
+    "codeFile": "gradient-blinds.jsx",
+    "metaHash": "8dc84441a068b52b85c4c9a4af7cb4dbd4e8e0b734cbf84ed1fa7f57f5dccb2e"
+  }
 }

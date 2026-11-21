@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "glass-shatter",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Comments stripped only. Category ui-elements. Space keydown preventDefault blocks page scroll while mounted. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:32:20.546Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:43:36.275Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/glass-shatter/glass-shatter.jsx",
+    "metaKey": "components/ui-elements/glass-shatter/glass-shatter.json",
+    "codeSha256": "545779e9b1c14e51418d40bb52d9a7f482e7b269118fe95d7b40d5297687e2a9",
+    "codeFile": "glass-shatter.jsx",
+    "publishedAt": "2026-11-12T16:43:33.872Z",
+    "metaHash": "ef6187dd9181bc7d7c543f3d08e83c217d4b2dd138862c013bf4f1fd0639726f"
+  }
 }

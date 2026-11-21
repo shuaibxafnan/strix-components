@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "animated-content",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category scroll-section-layouts. Wrapper invisible until effect runs; registers ScrollTrigger globally. Gates passed.",
-  "updatedAt": "2026-10-31T19:49:27.920Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:24.669Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/animated-content/animated-content.jsx",
+    "metaKey": "components/scroll-section-layouts/animated-content/animated-content.json",
+    "codeSha256": "3e173b561644562afb7d484e2763d4d00f772cdf91de75b748ccd6a3e64e5a82",
+    "publishedAt": "2026-11-07T17:20:05.051Z",
+    "codeFile": "animated-content.jsx",
+    "metaHash": "847bf93e77d477db62cc9b8c990f66b93ef43c3171d561cdb63b981e35e8dff0"
+  }
 }

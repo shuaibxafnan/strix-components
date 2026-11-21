@@ -1,6 +1,8 @@
 "use client";
 
-import { useId } from "react";
+import { Outfit } from "next/font/google";
+
+const font = Outfit({ subsets: ["latin"], weight: ["400", "900"] });
 
 const DEFAULT_ITEMS = [
   {
@@ -41,66 +43,8 @@ const GRAIN_URI =
     `<svg xmlns="http://www.w3.org/2000/svg" width="220" height="220"><filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter><rect width="220" height="220" filter="url(#n)" opacity="0.55"/></svg>`,
   );
 
-export default function MarqueeMenu({
-  items = DEFAULT_ITEMS,
-  bgColor = "#f8ecde",
-  textColor = "#111",
-  strokeColor = "#000",
-  strokeWidth = 1.5,
-  fontFamily = "'Sofia Pro', 'Helvetica Neue', Helvetica, Arial, sans-serif",
-  itemFontSize = "10vw",
-  itemFontWeight = 900,
-  menuPaddingTop = "10vh",
-  menuPaddingBottom = "25vh",
-  itemPaddingX = "5vw",
-  marqueeWidth = "100vw",
-  marqueeOffset = "20vw",
-  marqueeDuration = 5,
-  marqueeRepeat = 4,
-  marqueeItalic = true,
-  marqueeBlendMode = "color-burn",
-  linkFadeDuration = 0.1,
-  linkResetDuration = 0.4,
-  imageHeight = "50vh",
-  imageMaxHeight = "400px",
-  imageOffsetX = "6vw",
-  imageRotation = 4,
-  imageTransition = 0.4,
-  showCounter = true,
-  counterFontSize = "1rem",
-  showGrain = true,
-  grainOpacity = 0.6,
-  grainDuration = 8,
-  className = "",
-}) {
-  const rawId = useId();
-  const uid = `mm-${rawId.replace(/[^a-zA-Z0-9]/g, "")}`;
-
-  const css = `
-#${uid} {
-  --mm-marquee-width: ${marqueeWidth};
-  --mm-offset: ${marqueeOffset};
-  --mm-move-initial: calc(-25% + var(--mm-offset));
-  --mm-move-final: calc(-50% + var(--mm-offset));
-  --mm-font-size: ${itemFontSize};
-  font-family: ${fontFamily};
-  color: ${textColor};
-  background-color: ${bgColor};
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-#${uid} .mm-grain {
-  position: absolute;
-  top: -100%;
-  left: -50%;
-  width: 300%;
-  height: 300%;
-  background-image: url("${GRAIN_URI}");
-  opacity: ${grainOpacity};
-  pointer-events: none;
-  animation: ${uid}-grain ${grainDuration}s steps(10) infinite;
-}
-@keyframes ${uid}-grain {
+const KEYFRAMES = `
+@keyframes mm-grain {
   0%, 100% { transform: translate(0, 0); }
   10% { transform: translate(-5%, -10%); }
   20% { transform: translate(-15%, 5%); }
@@ -112,116 +56,102 @@ export default function MarqueeMenu({
   80% { transform: translate(3%, 35%); }
   90% { transform: translate(-10%, 10%); }
 }
-#${uid} .mm-menu {
-  padding: ${menuPaddingTop} 0 ${menuPaddingBottom};
-  -webkit-touch-callout: none;
-  user-select: none;
-}
-#${uid} .mm-item { padding: 0 ${itemPaddingX}; }
-#${uid} .mm-link,
-#${uid} .mm-marquee span {
-  white-space: nowrap;
-  font-size: var(--mm-font-size);
-  padding: 0 1vw;
-  font-weight: ${itemFontWeight};
-  line-height: 1.15;
-}
-#${uid} .mm-link {
-  -webkit-text-stroke: ${strokeWidth}px ${strokeColor};
-  -webkit-text-fill-color: transparent;
-  color: transparent;
-  transition: opacity ${linkResetDuration}s;
-}
-#${uid} .mm-link:hover,
-#${uid} .mm-link:focus-visible {
-  transition-duration: ${linkFadeDuration}s;
-  opacity: 0;
-}
-#${uid} .mm-counter {
-  all: initial;
-  font-family: ${fontFamily};
-  font-size: ${counterFontSize};
-  color: ${textColor};
-  position: absolute;
-  bottom: 60%;
-  left: 0;
-  pointer-events: none;
-}
-#${uid} .mm-img {
-  position: absolute;
-  height: ${imageHeight};
-  max-height: ${imageMaxHeight};
-  width: auto;
-  opacity: 0;
-  left: 100%;
-  top: 50%;
-  pointer-events: none;
-  object-fit: cover;
-  transform: translate3d(calc(-100% - ${imageOffsetX}), -30%, 0) translate3d(0, 20px, 0);
-}
-#${uid} .mm-link:hover + .mm-img,
-#${uid} .mm-link:focus-visible + .mm-img {
-  opacity: 1;
-  transform: translate3d(calc(-100% - ${imageOffsetX}), -30%, 0) rotate3d(0, 0, 1, ${imageRotation}deg);
-  transition: all ${imageTransition}s;
-}
-#${uid} .mm-marquee {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: var(--mm-marquee-width);
-  overflow: hidden;
-  pointer-events: none;
-  mix-blend-mode: ${marqueeBlendMode};
-}
-#${uid} .mm-marquee-inner {
-  width: fit-content;
-  display: flex;
-  position: relative;
-  transform: translate3d(var(--mm-move-initial), 0, 0);
-  animation: ${uid}-marquee ${marqueeDuration}s linear infinite;
-  animation-play-state: paused;
-  opacity: 0;
-  transition: opacity ${linkFadeDuration}s;
-}
-#${uid} .mm-link:hover ~ .mm-marquee .mm-marquee-inner,
-#${uid} .mm-link:focus-visible ~ .mm-marquee .mm-marquee-inner {
-  animation-play-state: running;
-  opacity: 1;
-  transition-duration: ${imageTransition}s;
-}
-#${uid} .mm-marquee span {
-  text-align: center;
-  font-style: ${marqueeItalic ? "italic" : "normal"};
-}
-@keyframes ${uid}-marquee {
-  0% { transform: translate3d(var(--mm-move-initial), 0, 0); }
-  100% { transform: translate3d(var(--mm-move-final), 0, 0); }
-}
-@media (prefers-reduced-motion: reduce) {
-  #${uid} .mm-grain { animation: none; }
-  #${uid} .mm-marquee-inner { animation-duration: 0s; }
+@keyframes mm-marquee {
+  0% { transform: translate3d(var(--mm-mi), 0, 0); }
+  100% { transform: translate3d(var(--mm-mf), 0, 0); }
 }
 `;
 
+export default function MarqueeMenu({
+  items = DEFAULT_ITEMS,
+  bgColor = "#000",
+  textColor = "#fff",
+  strokeColor = "#fff",
+  strokeWidth = 1.5,
+  itemFontSize = "clamp(2.25rem, 10vw, 9rem)",
+  itemFontWeight = 900,
+  menuPaddingTop = "4rem",
+  menuPaddingBottom = "4rem",
+  itemPaddingX = "5vw",
+  marqueeWidth = "100%",
+  marqueeOffset = "20vw",
+  marqueeDuration = 5,
+  marqueeRepeat = 4,
+  marqueeItalic = true,
+  marqueeBlendMode = "normal",
+  linkFadeDuration = 0.1,
+  linkResetDuration = 0.4,
+  imageHeight = "50vh",
+  imageMaxHeight = "400px",
+  imageOffsetX = "6vw",
+  imageRotation = 4,
+  imageTransition = 0.4,
+  showCounter = true,
+  counterFontSize = "1rem",
+  showGrain = true,
+  grainOpacity = 0.1,
+  grainDuration = 8,
+  className = "",
+}) {
+  const vars = {
+    backgroundColor: bgColor,
+    color: textColor,
+    "--mm-text": textColor,
+    "--mm-stroke": strokeColor,
+    "--mm-sw": `${strokeWidth}px`,
+    "--mm-fs": itemFontSize,
+    "--mm-fw": itemFontWeight,
+    "--mm-pt": menuPaddingTop,
+    "--mm-pb": menuPaddingBottom,
+    "--mm-px": itemPaddingX,
+    "--mm-mw": marqueeWidth,
+    "--mm-offset": marqueeOffset,
+    "--mm-mi": `calc(-25% + ${marqueeOffset})`,
+    "--mm-mf": `calc(-50% + ${marqueeOffset})`,
+    "--mm-dur": `${marqueeDuration}s`,
+    "--mm-fade": `${linkFadeDuration}s`,
+    "--mm-reset": `${linkResetDuration}s`,
+    "--mm-ih": imageHeight,
+    "--mm-imh": imageMaxHeight,
+    "--mm-ix": imageOffsetX,
+    "--mm-ir": `${imageRotation}deg`,
+    "--mm-it": `${imageTransition}s`,
+    "--mm-cfs": counterFontSize,
+    "--mm-gop": grainOpacity,
+    "--mm-gd": `${grainDuration}s`,
+  };
+
   return (
     <div
-      id={uid}
-      className={`relative min-h-screen w-full overflow-hidden ${className}`}
+      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden antialiased ${font.className} ${className}`}
+      style={vars}
     >
-      <style dangerouslySetInnerHTML={{ __html: css }} />
+      <style dangerouslySetInnerHTML={{ __html: KEYFRAMES }} />
 
-      {showGrain ? <div className="mm-grain" aria-hidden="true" /> : null}
+      {showGrain ? (
+        <div
+          aria-hidden="true"
+          className="pointer-events-none absolute -left-1/2 -top-full h-[300%] w-[300%] [animation:mm-grain_var(--mm-gd)_steps(10)_infinite] [opacity:var(--mm-gop)] motion-reduce:[animation:none]"
+          style={{ backgroundImage: `url("${GRAIN_URI}")` }}
+        />
+      ) : null}
 
-      <nav className="mm-menu relative z-10">
+      <nav className="relative z-10 w-full select-none pb-[var(--mm-pb)] pt-[var(--mm-pt)] [-webkit-touch-callout:none]">
         {items.map((item, i) => (
-          <div className="mm-item relative" key={`${item.label}-${i}`}>
+          <div
+            className="relative px-[var(--mm-px)]"
+            key={`${item.label}-${i}`}
+          >
             <a
               href={item.href || undefined}
-              className="mm-link relative inline-block cursor-pointer"
+              tabIndex={item.href ? undefined : 0}
+              className="peer/link relative inline-block cursor-pointer whitespace-nowrap px-[1vw] text-left leading-[1.15] text-transparent outline-none [font-size:var(--mm-fs)] [font-weight:var(--mm-fw)] [-webkit-text-fill-color:transparent] [-webkit-text-stroke:var(--mm-sw)_var(--mm-stroke)] [transition:opacity_var(--mm-reset)] hover:opacity-0 hover:[transition:opacity_var(--mm-fade)] focus-visible:opacity-0 focus-visible:[transition:opacity_var(--mm-fade)]"
             >
               {showCounter ? (
-                <span className="mm-counter" aria-hidden="true">
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute bottom-[60%] left-0 font-normal not-italic leading-normal tracking-normal [font-size:var(--mm-cfs)] [-webkit-text-fill-color:var(--mm-text)] [-webkit-text-stroke:0]"
+                >
                   {i + 1}
                 </span>
               ) : null}
@@ -233,14 +163,25 @@ export default function MarqueeMenu({
                 src={item.image}
                 alt=""
                 aria-hidden="true"
-                className="mm-img"
+                className="pointer-events-none absolute left-full top-1/2 h-[min(var(--mm-ih),22vh)] max-h-[var(--mm-imh)] w-auto max-w-[45vw] sm:h-[var(--mm-ih)] sm:max-w-[40vw] object-cover opacity-0 [transform:translate3d(calc(-100%_-_var(--mm-ix)),-30%,0)_translate3d(0,20px,0)] peer-hover/link:opacity-100 peer-hover/link:[transform:translate3d(calc(-100%_-_var(--mm-ix)),-30%,0)_rotate3d(0,0,1,var(--mm-ir))] peer-hover/link:[transition:all_var(--mm-it)] peer-focus-visible/link:opacity-100 peer-focus-visible/link:[transform:translate3d(calc(-100%_-_var(--mm-ix)),-30%,0)_rotate3d(0,0,1,var(--mm-ir))] peer-focus-visible/link:[transition:all_var(--mm-it)]"
               />
             ) : null}
 
-            <div className="mm-marquee">
-              <div className="mm-marquee-inner" aria-hidden="true">
+            <div
+              className="pointer-events-none absolute left-0 top-0 w-[var(--mm-mw)] overflow-hidden peer-hover/link:[&>div]:opacity-100 peer-hover/link:[&>div]:[animation-play-state:running] peer-hover/link:[&>div]:[transition:opacity_var(--mm-it)] peer-focus-visible/link:[&>div]:opacity-100 peer-focus-visible/link:[&>div]:[animation-play-state:running] peer-focus-visible/link:[&>div]:[transition:opacity_var(--mm-it)]"
+              style={{ mixBlendMode: marqueeBlendMode }}
+            >
+              <div
+                aria-hidden="true"
+                className="relative flex w-fit opacity-0 [animation-duration:var(--mm-dur)] [animation-iteration-count:infinite] [animation-name:mm-marquee] [animation-play-state:paused] [animation-timing-function:linear] [transform:translate3d(var(--mm-mi),0,0)] [transition:opacity_var(--mm-fade)] motion-reduce:[animation:none]"
+              >
                 {Array.from({ length: marqueeRepeat }).map((_, k) => (
-                  <span key={k}>{item.marquee || item.label}</span>
+                  <span
+                    key={k}
+                    className={`whitespace-nowrap px-[1vw] text-center leading-[1.15] [font-size:var(--mm-fs)] [font-weight:var(--mm-fw)] ${marqueeItalic ? "italic" : "not-italic"}`}
+                  >
+                    {item.marquee || item.label}
+                  </span>
                 ))}
               </div>
             </div>

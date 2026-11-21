@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "pattern-waves",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs ogl and WebGL2. Fills parent, needs sized parent. Pointer events on window. Heavy on low-power mobile. preset prop documented as variants (silk default, ocean, pond, lines, terminal, mesh).",
-  "updatedAt": "2026-11-01T10:28:15.196Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.371Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/pattern-waves/pattern-waves.jsx",
+    "metaKey": "components/backgrounds-3d/pattern-waves/pattern-waves.json",
+    "codeSha256": "48e438c4e0c10bfdf7d912a88e85134af36442e355e821f9bd02ced65ca8b102",
+    "publishedAt": "2026-11-07T18:13:14.912Z",
+    "codeFile": "pattern-waves.jsx",
+    "metaHash": "d99f73662a316855429aa7a5373bb6355ab0151f0ee211d790a09ff7a3c9521a"
+  }
 }

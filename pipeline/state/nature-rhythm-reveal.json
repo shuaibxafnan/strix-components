@@ -4,12 +4,21 @@
   "sourceHash": "f4a018cd533702c4c56fd59a6904b11a89e1d9fe7b722c03ba48b329eb6cf8b5",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "depth-scan-reveal",
+  "slug": "lattice-depth-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed nature-rhythm-reveal -> depth-scan-reveal. className added; comments stripped; logic unchanged. next/font Tomorrow import and fixed loader overlay kept (fixed). Needs WebGPU and matching depth map. No frame, no variants.",
-  "updatedAt": "2026-11-01T10:03:00.900Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:21:48.738Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/lattice-depth-reveal/lattice-depth-reveal.jsx",
+    "metaKey": "components/backgrounds-3d/lattice-depth-reveal/lattice-depth-reveal.json",
+    "codeSha256": "5ec683203d39baa8578167531f9496cb64a8de5517443409f98a90f422447f15",
+    "codeFile": "lattice-depth-reveal.jsx",
+    "publishedAt": "2026-11-13T19:33:17.536Z",
+    "metaHash": "f524c4f2fd4d01bd7a032a4ab2084158b980c794623caff8f1a29063bda7c7af"
+  }
 }

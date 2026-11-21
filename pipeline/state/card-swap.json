@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "card-swap",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cards-galleries. 24 props documented; theme not in variants. Agent did not read lines ~400-700, behavior entries partly from grep. Needs @hugeicons packages. Gates passed.",
-  "updatedAt": "2026-11-01T04:58:32.558Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:28.575Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/card-swap/card-swap.jsx",
+    "metaKey": "components/cards-galleries/card-swap/card-swap.json",
+    "codeSha256": "d2c00b2f7796ab55d6a55f1fb2124aefc6637af5fd6b9636c0a30b0511a141f3",
+    "publishedAt": "2026-11-07T17:27:13.443Z",
+    "codeFile": "card-swap.jsx",
+    "metaHash": "eba419a26a01a0b349555c5f654b60c5a1820b13fafb13c86ba4a6d2951977f7"
+  }
 }

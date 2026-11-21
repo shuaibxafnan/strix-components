@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "tech-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category text-effects, no variants. Needs sized parent; single line; pointer-driven. Gates passed.",
-  "updatedAt": "2026-11-01T14:09:55.359Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.862Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/tech-text/tech-text.jsx",
+    "metaKey": "components/text-effects/tech-text/tech-text.json",
+    "codeSha256": "d54c739d3cc09424090be4dec24b2ce23adc52ab6c63c9d2ee673efab0045b9a",
+    "publishedAt": "2026-11-07T18:29:01.637Z",
+    "codeFile": "tech-text.jsx",
+    "metaHash": "a4b17cb3f48e91b54f55f7f24fcb337bef16440f8f90f067ffe90b0cf08ed662"
+  }
 }

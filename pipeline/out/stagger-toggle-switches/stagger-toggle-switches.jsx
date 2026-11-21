@@ -1,8 +1,8 @@
 "use client";
 
-import { useEffect, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 
-const DEFAULT_SWITCHES = [
+const PRESETS = [
   {
     id: "elastic-slide-toggle-control",
     label: "Elastic",
@@ -45,6 +45,13 @@ const DEFAULT_SWITCHES = [
   },
 ];
 
+const VARIANT_INDEX = {
+  elastic: 0,
+  "elastic-2": 1,
+  glitch: 2,
+  "glitch-2": 3,
+};
+
 function shuffleArray(array) {
   const copy = [...array];
   for (let i = copy.length - 1; i > 0; i--) {
@@ -55,7 +62,9 @@ function shuffleArray(array) {
 }
 
 export default function StaggerToggleSwitches({
-  switches = DEFAULT_SWITCHES,
+  variant = "elastic",
+  label,
+  switches,
   rows = 12,
   railWidth = 84,
   railHeight = 36,
@@ -74,6 +83,12 @@ export default function StaggerToggleSwitches({
 }) {
   const containerRef = useRef(null);
 
+  const resolved = useMemo(() => {
+    if (switches) return switches;
+    const preset = PRESETS[VARIANT_INDEX[variant] ?? 0];
+    return [label ? { ...preset, label } : preset];
+  }, [switches, variant, label]);
+
   useEffect(() => {
     let cancelled = false;
     const changeHandlers = [];
@@ -85,19 +100,18 @@ export default function StaggerToggleSwitches({
 
       gsap.registerPlugin(EasePack);
 
-      switches.forEach((cfg) => {
+      resolved.forEach((cfg) => {
         const inputEl = containerRef.current.querySelector(`#${cfg.id}`);
         if (!inputEl) return;
 
         const ease =
           cfg.easeType === "rough"
             ? RoughEase.ease.config({
-                strength: cfg.easeStrength ?? 5,
-                points: cfg.easePoints ?? 20,
-              })
-            : `elastic.out(${cfg.elasticAmplitude ?? 1.4}, ${
-                cfg.elasticPeriod ?? 0.4
-              })`;
+              strength: cfg.easeStrength ?? 5,
+              points: cfg.easePoints ?? 20,
+            })
+            : `elastic.out(${cfg.elasticAmplitude ?? 1.4}, ${cfg.elasticPeriod ?? 0.4
+            })`;
 
         const handler = () => {
           let nodes = [
@@ -129,7 +143,7 @@ export default function StaggerToggleSwitches({
         gsap.killTweensOf(nodes());
       });
     };
-  }, [switches, travelDistance]);
+  }, [resolved, travelDistance]);
 
   return (
     <div
@@ -137,7 +151,7 @@ export default function StaggerToggleSwitches({
       style={{ color: labelColor }}
     >
       <div ref={containerRef} className="m-2.5 flex flex-wrap justify-center">
-        {switches.map((cfg, idx) => (
+        {resolved.map((cfg, idx) => (
           <div
             key={cfg.id}
             className="relative m-2.5 mx-5 flex cursor-pointer flex-col items-center rounded-lg"

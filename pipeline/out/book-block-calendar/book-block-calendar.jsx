@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useId, useMemo, useRef } from "react";
+import { useEffect, useMemo, useRef } from "react";
 
 const DEFAULT_IMAGES = [
   "https://images.unsplash.com/photo-1749330513873-09ffa91b0aae?auto=format&fit=crop&w=1000&q=80",
@@ -17,7 +17,7 @@ const DEFAULT_IMAGES = [
   "https://images.unsplash.com/photo-1781935307999-e8bb5e62ebb1?auto=format&fit=crop&w=1000&q=80",
 ];
 
-const MONTHS = [
+const DEFAULT_MONTHS = [
   "January",
   "February",
   "March",
@@ -32,11 +32,33 @@ const MONTHS = [
   "December",
 ];
 
-const WEEKDAYS_SHORT = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+const DEFAULT_WEEKDAYS = ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"];
+
+const HIDE_BACK = "[backface-visibility:hidden]";
+const KEEP_3D = "[transform-style:preserve-3d]";
+
+const C = {
+  page: `bb-page absolute top-1/2 h-1/2 w-full origin-top transition-transform ${KEEP_3D} motion-reduce:![transition-duration:1ms]`,
+  front: `bb-front absolute inset-0 ${HIDE_BACK} ${KEEP_3D}`,
+  back: `bb-back absolute inset-0 ${HIDE_BACK} ${KEEP_3D} [transform:rotateX(-180deg)]`,
+  backFlipped: `bb-back absolute inset-0 ${HIDE_BACK} ${KEEP_3D} [transform:rotateX(180deg)]`,
+  outer: `bb-outer absolute inset-0 z-[999] overflow-hidden ${HIDE_BACK}`,
+  content: `bb-content absolute left-0 h-[200%] w-full ${HIDE_BACK}`,
+  inner: `bb-inner absolute inset-0 ${HIDE_BACK}`,
+  overlay: "bb-overlay absolute inset-0 bg-black/40 opacity-0",
+  flipOverlay: "bb-flipoverlay absolute inset-0 bg-black/15 opacity-0",
+};
+
+const FLIP = {
+  initial: "[transform:rotateX(180deg)]",
+  next: "[transform:rotateX(180deg)]",
+  prev: "[transform:rotateX(0deg)]",
+  nextEnd: "[transform:rotateX(15deg)]",
+  prevEnd: "[transform:rotateX(165deg)]",
+};
 
 function createBookBlock(el, options) {
   const opts = {
-    orientation: "vertical",
     direction: "ltr",
     speed: 1000,
     easing: "ease-in-out",
@@ -44,12 +66,10 @@ function createBookBlock(el, options) {
     shadowSides: 0.2,
     shadowFlip: 0.1,
     circular: false,
-    onEndFlip: () => {},
-    onBeforeFlip: () => {},
+    onEndFlip: () => { },
+    onBeforeFlip: () => { },
     ...options,
   };
-
-  el.classList.add(`bb-${opts.orientation}`);
 
   const items = Array.from(el.children).filter((n) =>
     n.classList.contains("bb-item"),
@@ -79,28 +99,29 @@ function createBookBlock(el, options) {
 
   function addSide(side, dir) {
     const page = document.createElement("div");
-    page.className = "bb-page";
+    page.className =
+      side === "left" ? `${C.page} ${FLIP.next}` : C.page;
     const cur = s.current.innerHTML;
     const nxt = s.nextItem.innerHTML;
 
     if (side === "left") {
       const inner = dir === "next" ? cur : nxt;
       page.innerHTML =
-        `<div class="bb-back"><div class="bb-outer"><div class="bb-content">` +
-        `<div class="bb-inner">${inner}</div></div><div class="bb-overlay"></div></div></div>`;
+        `<div class="${C.backFlipped}"><div class="${C.outer}"><div class="${C.content} top-0">` +
+        `<div class="${C.inner}">${inner}</div></div><div class="${C.overlay}"></div></div></div>`;
     } else if (side === "middle") {
       const front = dir === "next" ? cur : nxt;
       const back = dir === "next" ? nxt : cur;
       page.innerHTML =
-        `<div class="bb-front"><div class="bb-outer"><div class="bb-content">` +
-        `<div class="bb-inner">${front}</div></div><div class="bb-flipoverlay"></div></div></div>` +
-        `<div class="bb-back"><div class="bb-outer"><div class="bb-content" style="width:${s.elWidth}px">` +
-        `<div class="bb-inner">${back}</div></div><div class="bb-flipoverlay"></div></div></div>`;
+        `<div class="${C.front}"><div class="${C.outer}"><div class="${C.content} -top-full">` +
+        `<div class="${C.inner}">${front}</div></div><div class="${C.flipOverlay}"></div></div></div>` +
+        `<div class="${C.back}"><div class="${C.outer}"><div class="${C.content} top-0" style="width:${s.elWidth}px">` +
+        `<div class="${C.inner}">${back}</div></div><div class="${C.flipOverlay}"></div></div></div>`;
     } else {
       const inner = dir === "next" ? nxt : cur;
       page.innerHTML =
-        `<div class="bb-front"><div class="bb-outer"><div class="bb-content">` +
-        `<div class="bb-inner">${inner}</div></div><div class="bb-overlay"></div></div></div>`;
+        `<div class="${C.front}"><div class="${C.outer}"><div class="${C.content} -top-full">` +
+        `<div class="${C.inner}">${inner}</div></div><div class="${C.overlay}"></div></div></div>`;
     }
     return page;
   }
@@ -148,7 +169,7 @@ function createBookBlock(el, options) {
       opts.onEndFlip(s.previous, s.currentIdx, isLimit);
     });
 
-    if (dir === "prev") middle.classList.add("bb-flip-initial");
+    if (dir === "prev") middle.classList.add(FLIP.initial);
 
     if (opts.shadows && !s.end) {
       if (dir === "next") {
@@ -177,7 +198,9 @@ function createBookBlock(el, options) {
     }
 
     setTimeout(() => {
-      middle.classList.add(s.end ? `bb-flip-${dir}-end` : `bb-flip-${dir}`);
+      if (dir === "prev") middle.classList.remove(FLIP.initial);
+      const key = s.end ? (dir === "next" ? "nextEnd" : "prevEnd") : dir;
+      middle.classList.add(FLIP[key]);
       if (opts.shadows && !s.end) {
         if (oMidFront)
           oMidFront.style.opacity = dir === "next" ? `${opts.shadowFlip}` : "0";
@@ -245,7 +268,6 @@ function createBookBlock(el, options) {
       window.removeEventListener("resize", onResize);
       if (resizeTimer) clearTimeout(resizeTimer);
       Array.from(el.querySelectorAll(".bb-page")).forEach((p) => p.remove());
-      el.classList.remove(`bb-${opts.orientation}`);
       items.forEach((it) => (it.style.display = "none"));
       if (items[0]) items[0].style.display = "block";
     },
@@ -269,6 +291,10 @@ function buildMonth(year, monthIndex) {
 export default function BookBlockCalendar({
   images = DEFAULT_IMAGES,
   year = new Date().getFullYear(),
+  monthNames = DEFAULT_MONTHS,
+  weekdays = DEFAULT_WEEKDAYS,
+  prevLabel = "Previous month",
+  nextLabel = "Next month",
   width = 580,
   height = 640,
   calendarHeight = 310,
@@ -276,6 +302,9 @@ export default function BookBlockCalendar({
   shadows = true,
   circular = false,
   keyboard = true,
+  swipe = true,
+  mobileAspect = 0.66,
+  mobileCalendarShare = 0.55,
   caption = "",
   pageColor = "#ffffff",
   textColor = "#3f3f46",
@@ -286,25 +315,22 @@ export default function BookBlockCalendar({
   captionColor = "#71717a",
   className = "",
 }) {
-  const uid = useId().replace(/[^a-zA-Z0-9]/g, "");
-  const scope = `bbc-${uid}`;
   const blockRef = useRef(null);
   const apiRef = useRef(null);
 
   const months = useMemo(
     () =>
       Array.from({ length: 12 }, (_, m) => ({
-        label: `${MONTHS[m]}`,
+        label: monthNames[m],
         year: `${year}`,
         rows: buildMonth(year, m),
       })),
-    [year],
+    [year, monthNames],
   );
 
   useEffect(() => {
     if (!blockRef.current) return;
     const api = createBookBlock(blockRef.current, {
-      orientation: "horizontal",
       speed,
       shadows,
       circular,
@@ -332,213 +358,187 @@ export default function BookBlockCalendar({
     return () => document.removeEventListener("keydown", onKey);
   }, [keyboard]);
 
-  const engineCss = `
-.${scope} .bb-bookblock {
-  perspective: 1300px;
-  backface-visibility: hidden;
-}
-.${scope} .bb-item {
-  display: none;
-}
-.${scope} .bb-page {
-  position: absolute;
-  transform-style: preserve-3d;
-  transition-property: transform;
-}
-.${scope} .bb-horizontal .bb-page {
-  width: 100%;
-  height: 50%;
-  top: 50%;
-  transform-origin: center top;
-}
-.${scope} .bb-page > div,
-.${scope} .bb-outer,
-.${scope} .bb-content,
-.${scope} .bb-inner {
-  position: absolute;
-  height: 100%;
-  width: 100%;
-  top: 0;
-  left: 0;
-  backface-visibility: hidden;
-}
-.${scope} .bb-page > div { width: 100%; transform-style: preserve-3d; }
-.${scope} .bb-horizontal .bb-content { height: 200%; }
-.${scope} .bb-horizontal .bb-back { transform: rotateX(-180deg); }
-.${scope} .bb-outer { width: 100%; overflow: hidden; z-index: 999; }
-.${scope} .bb-horizontal .bb-front .bb-content { top: -100%; }
-.${scope} .bb-overlay,
-.${scope} .bb-flipoverlay {
-  background-color: rgba(0,0,0,0.4);
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  opacity: 0;
-}
-.${scope} .bb-flipoverlay { background-color: rgba(0,0,0,0.15); }
-.${scope} .bb-bookblock.bb-horizontal > div.bb-page:first-child,
-.${scope} .bb-bookblock.bb-horizontal > div.bb-page:first-child .bb-back {
-  transform: rotateX(180deg);
-}
-.${scope} .bb-horizontal .bb-flip-next,
-.${scope} .bb-horizontal .bb-flip-initial { transform: rotateX(180deg); }
-.${scope} .bb-horizontal .bb-flip-prev { transform: rotateX(0deg); }
-.${scope} .bb-horizontal .bb-flip-next-end { transform: rotateX(15deg); }
-.${scope} .bb-horizontal .bb-flip-prev-end { transform: rotateX(165deg); }
+  useEffect(() => {
+    const el = blockRef.current;
+    if (!el || !swipe) return;
+    let x = 0;
+    let y = 0;
+    const onStart = (e) => {
+      x = e.touches[0].clientX;
+      y = e.touches[0].clientY;
+    };
+    const onEnd = (e) => {
+      const dx = e.changedTouches[0].clientX - x;
+      const dy = e.changedTouches[0].clientY - y;
+      if (Math.abs(dx) < 50 || Math.abs(dx) < Math.abs(dy)) return;
+      if (dx < 0) apiRef.current?.next();
+      else apiRef.current?.prev();
+    };
+    el.addEventListener("touchstart", onStart, { passive: true });
+    el.addEventListener("touchend", onEnd, { passive: true });
+    return () => {
+      el.removeEventListener("touchstart", onStart);
+      el.removeEventListener("touchend", onEnd);
+    };
+  }, [swipe]);
 
-@media (prefers-reduced-motion: reduce) {
-  .${scope} .bb-page { transition-duration: 1ms !important; }
-}
-`;
+  const vars = {
+    "--w": `${width}px`,
+    "--ar": `${width} / ${height}`,
+    "--ar-m": mobileAspect,
+    "--photo": `${((height - calendarHeight) / height) * 100}%`,
+    "--cal": `${(calendarHeight / height) * 100}%`,
+    "--photo-m": `${(1 - mobileCalendarShare) * 100}%`,
+    "--cal-m": `${mobileCalendarShare * 100}%`,
+  };
 
   return (
     <div
-      className={`${scope} relative mx-auto my-6 flex flex-col items-center justify-center font-sans ${className}`}
-      style={{ width: `${width}px`, maxWidth: "100%" }}
+      className={`flex min-h-screen w-full items-center justify-center overflow-x-clip px-4 py-6 font-sans ${className}`}
     >
-      <style dangerouslySetInnerHTML={{ __html: engineCss }} />
-
       <div
-        ref={blockRef}
-        className="bb-bookblock relative z-30 w-full shadow-2xl ring-1 ring-black/5"
-        style={{ backgroundColor: pageColor, width: `${width}px`, height: `${height}px` }}
+        className="relative flex w-full max-w-[var(--w)] flex-col items-center justify-center"
+        style={vars}
       >
-        {months.map((month, i) => (
-          <div
-            className="bb-item absolute left-0 top-0 h-full w-full overflow-hidden"
-            style={{ backgroundColor: pageColor }}
-            key={month.label}
-          >
+        <div
+          ref={blockRef}
+          className="bb-bookblock relative z-30 w-full touch-pan-y shadow-2xl ring-1 ring-black/5 [aspect-ratio:var(--ar-m)] [backface-visibility:hidden] [perspective:900px] sm:[aspect-ratio:var(--ar)] sm:[perspective:1300px]"
+          style={{ backgroundColor: pageColor }}
+        >
+          {months.map((month, i) => (
             <div
-              className="relative w-full overflow-hidden"
-              style={{ height: `${height - calendarHeight}px` }}
+              className="bb-item absolute left-0 top-0 hidden h-full w-full overflow-hidden"
+              style={{ backgroundColor: pageColor }}
+              key={month.label}
             >
-              <img
-                className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
-                src={images[i % images.length]}
-                alt={`${month.label} ${month.year}`}
+              <div className="relative h-[var(--photo-m)] w-full overflow-hidden sm:h-[var(--photo)]">
+                <img
+                  className="h-full w-full object-cover transition-transform duration-700 hover:scale-105"
+                  src={images[i % images.length]}
+                  alt={`${month.label} ${month.year}`}
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+
+                <div className="absolute bottom-3 right-3 flex items-baseline gap-2 rounded-xl bg-white/20 px-3 py-1.5 shadow-lg ring-1 ring-white/30 backdrop-blur-md sm:bottom-4 sm:right-5 sm:px-4 sm:py-2">
+                  <span className="text-xl font-light sm:text-2xl uppercase tracking-wide text-white drop-shadow-sm">
+                    {month.label}
+                  </span>
+                  <span className="text-sm font-semibold text-white/80">
+                    {month.year}
+                  </span>
+                </div>
+              </div>
+
+              <div
+                className="relative h-[var(--cal-m)] w-full sm:h-[var(--cal)]"
+                style={{ backgroundColor: pageColor }}
+              >
+                <div className="flex h-full w-full flex-col justify-between p-3 sm:p-4">
+                  <div
+                    className="grid grid-cols-7 border-b pb-2"
+                    style={{ borderColor: lineColor }}
+                  >
+                    {weekdays.map((d) => (
+                      <div
+                        key={d}
+                        className="text-center text-[10px] font-bold uppercase tracking-wider sm:text-[11px]"
+                        style={{ color: mutedColor }}
+                      >
+                        {d}
+                      </div>
+                    ))}
+                  </div>
+
+                  <div className="flex flex-1 flex-col justify-around pt-2">
+                    {month.rows.map((row, r) => (
+                      <div className="grid flex-1 grid-cols-7" key={r}>
+                        {row.map((day, c) => (
+                          <div
+                            key={c}
+                            className="flex items-center justify-center p-0.5 sm:p-1"
+                          >
+                            {day ? (
+                              <span
+                                className="flex h-7 w-7 items-center justify-center rounded-full text-[13px] font-medium transition-colors hover:bg-black/5 sm:h-8 sm:w-8 sm:text-sm"
+                                style={{ color: textColor }}
+                              >
+                                {day}
+                              </span>
+                            ) : null}
+                          </div>
+                        ))}
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </div>
+          ))}
+        </div>
+
+        <nav className="z-10 mt-5 flex sm:mt-6 items-center justify-center gap-3">
+          <button
+            type="button"
+            aria-label={prevLabel}
+            className="flex h-11 w-11 items-center justify-center rounded-full shadow-md sm:h-10 sm:w-10 ring-1 ring-black/10 transition-all hover:scale-105 active:scale-95"
+            style={{ backgroundColor: buttonColor, color: buttonTextColor }}
+            onClick={(e) => {
+              e.preventDefault();
+              apiRef.current?.prev();
+            }}
+          >
+            <svg
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2.5}
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M15 19l-7-7 7-7"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
+            </svg>
+          </button>
 
-              <div className="absolute bottom-4 right-5 flex items-baseline gap-2 rounded-xl bg-white/20 px-4 py-2 backdrop-blur-md ring-1 ring-white/30 shadow-lg">
-                <span className="text-2xl font-light tracking-wide text-white uppercase drop-shadow-sm">
-                  {month.label}
-                </span>
-                <span className="text-sm font-semibold text-white/80">
-                  {month.year}
-                </span>
-              </div>
-            </div>
-
-            <div
-              className="relative w-full"
-              style={{ height: `${calendarHeight}px`, backgroundColor: pageColor }}
+          <button
+            type="button"
+            aria-label={nextLabel}
+            className="flex h-11 w-11 items-center justify-center rounded-full shadow-md sm:h-10 sm:w-10 ring-1 ring-black/10 transition-all hover:scale-105 active:scale-95"
+            style={{ backgroundColor: buttonColor, color: buttonTextColor }}
+            onClick={(e) => {
+              e.preventDefault();
+              apiRef.current?.next();
+            }}
+          >
+            <svg
+              className="h-5 w-5"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke="currentColor"
+              strokeWidth={2.5}
+              aria-hidden="true"
             >
-              <div className="flex h-full w-full flex-col justify-between p-4">
-                <div
-                  className="grid grid-cols-7 border-b pb-2"
-                  style={{ borderColor: lineColor }}
-                >
-                  {WEEKDAYS_SHORT.map((d) => (
-                    <div
-                      key={d}
-                      className="text-center text-[11px] font-bold tracking-wider uppercase"
-                      style={{ color: mutedColor }}
-                    >
-                      {d}
-                    </div>
-                  ))}
-                </div>
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                d="M9 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+        </nav>
 
-                <div className="flex flex-1 flex-col justify-around pt-2">
-                  {month.rows.map((row, r) => (
-                    <div className="grid flex-1 grid-cols-7" key={r}>
-                      {row.map((day, c) => (
-                        <div
-                          key={c}
-                          className="flex items-center justify-center p-1"
-                        >
-                          {day ? (
-                            <span
-                              className="flex h-8 w-8 items-center justify-center rounded-full text-sm font-medium transition-colors hover:bg-black/5"
-                              style={{ color: textColor }}
-                            >
-                              {day}
-                            </span>
-                          ) : null}
-                        </div>
-                      ))}
-                    </div>
-                  ))}
-                </div>
-              </div>
-            </div>
-          </div>
-        ))}
+        {caption && (
+          <p
+            className="mt-3 text-center text-sm font-medium tracking-wide"
+            style={{ color: captionColor }}
+          >
+            {caption}
+          </p>
+        )}
       </div>
-
-      <nav className="z-10 mt-6 flex items-center justify-center gap-3">
-        <button
-          type="button"
-          aria-label="Previous month"
-          className="flex h-10 w-10 items-center justify-center rounded-full shadow-md ring-1 ring-black/10 transition-all hover:scale-105 active:scale-95"
-          style={{ backgroundColor: buttonColor, color: buttonTextColor }}
-          onClick={(e) => {
-            e.preventDefault();
-            apiRef.current?.prev();
-          }}
-        >
-          <svg
-            className="h-5 w-5"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2.5}
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M15 19l-7-7 7-7"
-            />
-          </svg>
-        </button>
-
-        <button
-          type="button"
-          aria-label="Next month"
-          className="flex h-10 w-10 items-center justify-center rounded-full shadow-md ring-1 ring-black/10 transition-all hover:scale-105 active:scale-95"
-          style={{ backgroundColor: buttonColor, color: buttonTextColor }}
-          onClick={(e) => {
-            e.preventDefault();
-            apiRef.current?.next();
-          }}
-        >
-          <svg
-            className="h-5 w-5"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2.5}
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              d="M9 5l7 7-7 7"
-            />
-          </svg>
-        </button>
-      </nav>
-
-      {caption && (
-        <p
-          className="mt-3 text-center text-sm font-medium tracking-wide"
-          style={{ color: captionColor }}
-        >
-          {caption}
-        </p>
-      )}
     </div>
   );
 }

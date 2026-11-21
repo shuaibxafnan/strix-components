@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "iridescence",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no deps, no variants. Fixed: parent needs defined height; needs WebGL2; window pointer listeners; reduced-motion disables animation; heavy shader on low-end phones.",
-  "updatedAt": "2026-11-01T09:07:24.121Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.800Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/iridescence/iridescence.jsx",
+    "metaKey": "components/backgrounds-3d/iridescence/iridescence.json",
+    "codeSha256": "0426d1539f4836921119ed6fd6800c848b3bc9adc2a22814f581f9101f4c2841",
+    "publishedAt": "2026-11-07T18:03:36.520Z",
+    "codeFile": "iridescence.jsx",
+    "metaHash": "631abf86959ef0b7af892cbbd998be5032108d889b861794cb12ff8803151eef"
+  }
 }

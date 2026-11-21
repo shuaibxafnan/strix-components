@@ -3,7 +3,7 @@
   "name": "Book Block Calendar",
   "category": "ui-elements",
   "isReactBits": false,
-  "description": "Wall calendar with a photo and a month grid on each page. Pages flip like a book with 3D half-page folds and shadows, using arrow buttons or the keyboard.",
+  "description": "Wall calendar centered in the viewport with a photo and a month grid on each page. Pages flip like a book with 3D half-page folds and shadows, using arrow buttons, the keyboard or a horizontal swipe. The calendar scales to the screen width and switches to a taller proportion on phones. All styling is Tailwind, with no injected stylesheet.",
   "contents": [
     "Twelve month pages, each with a photo, a month and year badge and a Monday-first day grid",
     "Previous and next round arrow buttons",
@@ -11,57 +11,193 @@
   ],
   "behavior": [
     "Pages flip horizontally in 3D around the middle fold with animated shadows",
-    "Arrow keys flip pages when keyboard is enabled",
+    "Arrow keys flip pages when keyboard is enabled, a horizontal swipe flips pages on touch screens",
     "At the first or last page without circular mode, the page bounces back",
     "Photo zooms slightly on hover",
-    "Reduced motion preference shortens the flip"
+    "Reduced motion preference shortens the flip",
+    "Below 640px the page is as wide as the screen and taller, with a larger photo share and smaller badge and day cells"
   ],
   "props": [
-    { "name": "images", "type": "string[]", "default": "12 sample photo URLs" },
-    { "name": "year", "type": "number", "default": "current year" },
-    { "name": "width", "type": "number", "default": 580 },
-    { "name": "height", "type": "number", "default": 640 },
-    { "name": "calendarHeight", "type": "number", "default": 310 },
-    { "name": "speed", "type": "number", "default": 700 },
-    { "name": "shadows", "type": "boolean", "default": true },
-    { "name": "circular", "type": "boolean", "default": false },
-    { "name": "keyboard", "type": "boolean", "default": true },
-    { "name": "caption", "type": "string", "default": "" },
-    { "name": "pageColor", "type": "string", "default": "#ffffff" },
-    { "name": "textColor", "type": "string", "default": "#3f3f46" },
-    { "name": "mutedColor", "type": "string", "default": "#a1a1aa" },
-    { "name": "lineColor", "type": "string", "default": "#f4f4f5" },
-    { "name": "buttonColor", "type": "string", "default": "#ffffff" },
-    { "name": "buttonTextColor", "type": "string", "default": "#3f3f46" },
-    { "name": "captionColor", "type": "string", "default": "#71717a" },
-    { "name": "className", "type": "string", "default": "" }
+    {
+      "name": "images",
+      "type": "string[]",
+      "default": "12 sample photo URLs"
+    },
+    {
+      "name": "year",
+      "type": "number",
+      "default": "current year"
+    },
+    {
+      "name": "monthNames",
+      "type": "string[]",
+      "default": "English month names, 12 items"
+    },
+    {
+      "name": "weekdays",
+      "type": "string[]",
+      "default": [
+        "Mon",
+        "Tue",
+        "Wed",
+        "Thu",
+        "Fri",
+        "Sat",
+        "Sun"
+      ]
+    },
+    {
+      "name": "prevLabel",
+      "type": "string",
+      "default": "Previous month"
+    },
+    {
+      "name": "nextLabel",
+      "type": "string",
+      "default": "Next month"
+    },
+    {
+      "name": "width",
+      "type": "number (maximum width in px)",
+      "default": 580
+    },
+    {
+      "name": "height",
+      "type": "number (height at the desktop proportion)",
+      "default": 640
+    },
+    {
+      "name": "calendarHeight",
+      "type": "number (grid height at the desktop proportion)",
+      "default": 310
+    },
+    {
+      "name": "speed",
+      "type": "number",
+      "default": 700
+    },
+    {
+      "name": "shadows",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "circular",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "keyboard",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "swipe",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "mobileAspect",
+      "type": "number",
+      "default": 0.66
+    },
+    {
+      "name": "mobileCalendarShare",
+      "type": "number",
+      "default": 0.55
+    },
+    {
+      "name": "caption",
+      "type": "string",
+      "default": ""
+    },
+    {
+      "name": "pageColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "textColor",
+      "type": "string",
+      "default": "#3f3f46"
+    },
+    {
+      "name": "mutedColor",
+      "type": "string",
+      "default": "#a1a1aa"
+    },
+    {
+      "name": "lineColor",
+      "type": "string",
+      "default": "#f4f4f5"
+    },
+    {
+      "name": "buttonColor",
+      "type": "string",
+      "default": "#ffffff"
+    },
+    {
+      "name": "buttonTextColor",
+      "type": "string",
+      "default": "#3f3f46"
+    },
+    {
+      "name": "captionColor",
+      "type": "string",
+      "default": "#71717a"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
-    "Year, photos, caption, size and photo-to-grid height split",
-    "Flip speed, shadows, circular looping and keyboard control",
+    "Year, photos, month names, weekday labels, button labels, caption, maximum width and the photo-to-grid split",
+    "Phone proportion and phone grid share",
+    "Flip speed, shadows, circular looping, keyboard and swipe control",
     "Page, text, line, button and caption colors"
   ],
   "needsCodeEdit": [
     {
-      "change": "Change the first day of the week or weekday labels",
-      "where": "WEEKDAYS_SHORT constant and the lead calculation in buildMonth"
-    },
-    {
-      "change": "Change month names or language",
-      "where": "MONTHS constant"
+      "change": "Change the first day of the week",
+      "where": "lead calculation in buildMonth, and the order of the weekdays prop"
     },
     {
       "change": "Change the month badge style over the photo",
       "where": "Month badge div with backdrop-blur-md inside the bb-item"
+    },
+    {
+      "change": "Change the flip perspective or fold angles",
+      "where": "perspective class on the bb-bookblock div and the FLIP constant"
     }
   ],
   "fixed": [
+    "Root fills the viewport height and centers the calendar both ways. Override with className using an important modifier such as !min-h-0.",
     "Always shows twelve months, photos repeat if fewer than twelve are given",
     "Listens for arrow keys on the document while keyboard is enabled and removes the listener on unmount",
-    "Flip uses a fixed horizontal fold with 1300px perspective"
+    "Page layers are built at runtime from Tailwind class strings in the C and FLIP constants, so keep those strings as complete literals",
+    "Elements keep bb- class names only as selector hooks for the flip script",
+    "Flip uses a fixed horizontal fold with 1300px perspective, 900px below 640px",
+    "Page size follows the width of its container up to the width prop, height comes from the aspect ratio",
+    "Mobile layout starts below the sm breakpoint (640px)"
   ],
-  "mood": ["elegant", "tactile", "playful", "editorial"],
-  "industries": ["travel", "photography", "stationery", "lifestyle", "events"],
-  "sections": ["features", "other"],
+  "mood": [
+    "elegant",
+    "tactile",
+    "playful",
+    "editorial"
+  ],
+  "industries": [
+    "travel",
+    "photography",
+    "stationery",
+    "lifestyle",
+    "events"
+  ],
+  "sections": [
+    "features",
+    "other"
+  ],
   "dependencies": []
 }

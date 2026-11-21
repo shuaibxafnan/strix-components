@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "horizontal-zoom-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to horizontal-zoom-gallery. Removed credit line. Fixed 0$1 label bug. items replaces images; added hintText, backgroundColor, textColor, className. Needs CSS scroll-timeline support. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:38:19.913Z",
+  "updatedAt": "2026-11-11T14:41:09.907Z",
   "gateOutput": "gates passed"
 }

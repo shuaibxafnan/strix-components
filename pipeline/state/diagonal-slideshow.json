@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "diagonal-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. GSAP CDN loader replaced with import(gsap), listed in dependencies. rAF for mousemove/mouseleave cancelled on unmount. Added prevLabel, nextLabel, closeLabel props. Needs at least 4 slides (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:13:48.769Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:19.145Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/diagonal-slideshow/diagonal-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/diagonal-slideshow/diagonal-slideshow.json",
+    "codeSha256": "95cc4b433d621f1af885c327acc6924ddb08d6a532d04eb9a38fb5f8d3b5bd38",
+    "codeFile": "diagonal-slideshow.jsx",
+    "publishedAt": "2026-11-15T05:56:55.213Z",
+    "metaHash": "55070383f7ef1aa9c51dc4c50fccf1c74b75074679661e85e62b00ba23eb165c"
+  }
 }

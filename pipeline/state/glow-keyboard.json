@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "glow-keyboard",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Theme select removed, now variant prop (spring, summer, autumn, winter, custom; default winter). Frame added. Demo bg/text removed. Mounted gate kept for client-only random colors. Key text small at 360px (cqi units).",
-  "updatedAt": "2026-11-01T07:46:57.041Z",
+  "updatedAt": "2026-11-12T17:08:39.620Z",
   "gateOutput": "gates passed"
 }

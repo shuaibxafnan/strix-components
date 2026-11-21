@@ -3,7 +3,7 @@
   "name": "Vertical Loop Carousel",
   "category": "sliders-carousels",
   "isReactBits": false,
-  "description": "3D cascading card stack carousel where images tilt back above and below the active card, with name and role beside it, arrows, dots, and swipe navigation in an endless loop.",
+  "description": "3D cascading card stack carousel where images tilt back above and below the active card, with an animated name and role beside it, arrows, dots, and swipe navigation in an endless loop.",
   "contents": [
     "Stack of image cards with perspective depth",
     "Name and role heading for the active item",
@@ -11,28 +11,75 @@
   ],
   "behavior": [
     "Cards above and below tilt, scale and fade by distance from the active one",
+    "Cards glide between positions with an eased transition when the slide changes",
+    "Name and role fade and slide in from below when going forward and from above when going back",
     "Loops endlessly in both directions",
     "Click a side card or dot to jump to it",
     "Vertical swipe on touch moves to next or previous",
-    "Optional autoplay at a set interval"
+    "Optional autoplay at a set interval",
+    "On small screens the cards are portrait and the arrows and dots share one row under the text"
   ],
   "props": [
-    { "name": "items", "type": "{id,name,role,img}[]", "default": "6 sample members" },
-    { "name": "autoPlay", "type": "boolean", "default": false },
-    { "name": "interval", "type": "number", "default": 5000 },
-    { "name": "bgColor", "type": "string", "default": "#0a0a0a" },
-    { "name": "textColor", "type": "string", "default": "#f5f5f5" },
-    { "name": "className", "type": "string", "default": "" }
+    {
+      "name": "items",
+      "type": "{id,name,role,img}[]",
+      "default": "6 sample team members"
+    },
+    {
+      "name": "autoPlay",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "interval",
+      "type": "number",
+      "default": 5000
+    },
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#0a0a0a"
+    },
+    {
+      "name": "textColor",
+      "type": "string",
+      "default": "#f5f5f5"
+    },
+    {
+      "name": "prevLabel",
+      "type": "string",
+      "default": "Previous frame"
+    },
+    {
+      "name": "nextLabel",
+      "type": "string",
+      "default": "Next frame"
+    },
+    {
+      "name": "jumpLabel",
+      "type": "string",
+      "default": "Jump to slide"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
   ],
   "editableByProps": [
     "Cards: image, name and role, any count",
     "Autoplay and its interval",
-    "Background and text color"
+    "Background and text color",
+    "Button and dot accessibility labels"
   ],
   "needsCodeEdit": [
     {
       "change": "Change card tilt, depth or spacing",
-      "where": "positionClasses assignments inside the items.map block"
+      "where": "CARD_POSITIONS and CARD_STATES constants"
+    },
+    {
+      "change": "Change transition speed or easing",
+      "where": "duration and ease classes on the card, image and text elements"
     },
     {
       "change": "Change swipe sensitivity",
@@ -41,11 +88,25 @@
   ],
   "fixed": [
     "Fills at least the viewport height",
-    "Card sizes are fixed per breakpoint",
+    "Card sizes are fixed per breakpoint, mobile height follows the viewport",
     "Renders a blank placeholder until mounted"
   ],
-  "mood": ["sleek", "dark", "dimensional", "modern"],
-  "industries": ["portfolio", "team", "agency", "entertainment"],
-  "sections": ["gallery", "portfolio", "about"],
+  "mood": [
+    "sleek",
+    "dark",
+    "dimensional",
+    "modern"
+  ],
+  "industries": [
+    "portfolio",
+    "team",
+    "agency",
+    "entertainment"
+  ],
+  "sections": [
+    "gallery",
+    "portfolio",
+    "about"
+  ],
   "dependencies": []
 }

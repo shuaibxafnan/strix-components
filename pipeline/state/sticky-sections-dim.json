@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sticky-sections-dim",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Lenis -> npm dynamic imports. Removed lenisUrl prop, Lenis fallback, unused outroImage prop (ambiguous). className added. No frame, no variants. Kept fontFaces/fontFamily, hero, outro, loader overlay, spacing.",
-  "updatedAt": "2026-11-01T13:30:06.716Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:37:03.610Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-dim/sticky-sections-dim.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-dim/sticky-sections-dim.json",
+    "codeSha256": "f67b1b611b775ff39b88d147c160a3b0f8a11817a4e8c5402cd9c50540398b8a",
+    "codeFile": "sticky-sections-dim.jsx",
+    "publishedAt": "2026-11-14T11:17:49.109Z",
+    "metaHash": "663519cc22a1fbc7c5042fb8181bb8c745c3b945bdb296064db29f42177207a9"
+  }
 }

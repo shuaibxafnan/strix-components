@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "gooey-nav",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits describe-only. Category navigation-menus, section navbar. No dependencies. Variants: none. Needs WebGL2 (CSS pill fallback). Canvas overflows nav by 72px; parent overflow hidden clips droplets.",
-  "updatedAt": "2026-11-01T07:49:32.145Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.148Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/gooey-nav/gooey-nav.jsx",
+    "metaKey": "components/navigation-menus/gooey-nav/gooey-nav.json",
+    "codeSha256": "1694a8d3981eb40096e25ca0b1791cf0c10874ac72fca3291a0ac81eb8f19be9",
+    "publishedAt": "2026-11-07T18:00:23.884Z",
+    "codeFile": "gooey-nav.jsx",
+    "metaHash": "50a4c470cdf83cfb36c889595afbf0eaf423bdc64887bef72b783eead4619d1e"
+  }
 }

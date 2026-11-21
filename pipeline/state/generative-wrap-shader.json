@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "warp-shader-background",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to warp-shader-background. Three.js CDN replaced with import, dependency three (untested vs r128). Removed isClient placeholder, width/heightClass replaced by className. Resize reads container. Dispose on unmount. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:25:54.838Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:06:59.935Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/warp-shader-background/warp-shader-background.jsx",
+    "metaKey": "components/backgrounds-3d/warp-shader-background/warp-shader-background.json",
+    "codeSha256": "121e484e146df3043b34e92064b57fd71aca80d0db78218ba7d4441e95f4b6a5",
+    "codeFile": "warp-shader-background.jsx",
+    "publishedAt": "2026-11-14T09:09:10.506Z",
+    "metaHash": "054e783aa6ae64a166f1b5007739fcb1c90302e1f837372b32d73672708c5b96"
+  }
 }

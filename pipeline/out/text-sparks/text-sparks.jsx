@@ -3,11 +3,11 @@
 import { useEffect, useRef } from "react";
 
 const DEFAULT_TEXT_ITEMS = [
-  { text: "D", hue: 197, saturation: 100, lightness: 50 },
-  { text: "E", hue: 0, saturation: 100, lightness: 50 },
-  { text: "V", hue: 197, saturation: 100, lightness: 50 },
+  { text: "S", hue: 197, saturation: 100, lightness: 50 },
+  { text: "T", hue: 0, saturation: 100, lightness: 50 },
+  { text: "R", hue: 197, saturation: 100, lightness: 50 },
   { text: "I", hue: 197, saturation: 100, lightness: 50 },
-  { text: "L", hue: 45, saturation: 100, lightness: 50 },
+  { text: "X", hue: 45, saturation: 100, lightness: 50 },
 ];
 
 export default function TextSparks({

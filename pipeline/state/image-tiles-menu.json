@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "image-tiles-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. gsap, Flip, imagesloaded CDN scripts replaced by npm dynamic imports; gsap and imagesloaded in dependencies. Unmount now kills tweens and item timelines. className added. Font link kept. Menu items are anchors without href; touch claim in fixed unverified.",
-  "updatedAt": "2026-11-01T08:39:56.798Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.164Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/image-tiles-menu/image-tiles-menu.jsx",
+    "metaKey": "components/navigation-menus/image-tiles-menu/image-tiles-menu.json",
+    "codeSha256": "12d4219b85efc1d37f38db70d6f8e7c17ba394f848f842aa79ee75c0b6f5382c",
+    "codeFile": "image-tiles-menu.jsx",
+    "publishedAt": "2026-11-12T06:49:14.814Z",
+    "metaHash": "648591c1f46d77ec80ea153f770e30bba30971bb6f40e6889b0c0dce0922c172"
+  }
 }

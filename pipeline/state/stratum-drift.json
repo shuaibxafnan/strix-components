@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "stratum-drift",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN Lenis loader replaced with dynamic import of lenis; smoothScrollSources prop and fallback chain removed; duplicate clearTimeout removed; disposed guard added. Gates passed; warning: style tag without template literal, left as source.",
-  "updatedAt": "2026-11-01T13:57:17.622Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-09T17:53:42.792Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/stratum-drift/stratum-drift.jsx",
+    "metaKey": "components/scroll-section-layouts/stratum-drift/stratum-drift.json",
+    "codeSha256": "bab70052fe950140abe96461fac38d6ad9f2c8d1558440fc27eb2b9dbb497ba6",
+    "publishedAt": "2026-11-08T19:13:37.088Z",
+    "codeFile": "stratum-drift.jsx",
+    "metaHash": "63f5dcf64665d86de6a9c20bf42b831112720bd7ec70434a0891e61f623fa5a9"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "inline-menu-layout",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed, warning: style tag without template literal. gsap cdnjs script replaced by import(gsap), in dependencies. Count sup size now clamp(0.625rem,1.5vw,1.5rem). New backArrowColor prop replaces fill class. Google Fonts link kept and left in head on unmount. Hover image reveal needs mouse, custom cursor fine-pointer only, in fixed.",
-  "updatedAt": "2026-11-01T08:57:41.735Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-14T10:14:24.385Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/inline-menu-layout/inline-menu-layout.jsx",
+    "metaKey": "components/navigation-menus/inline-menu-layout/inline-menu-layout.json",
+    "codeSha256": "9488b45be0e79dff0e9b0af833e78629cc83739b80dbb14656048da79f7d3eef",
+    "codeFile": "inline-menu-layout.jsx",
+    "publishedAt": "2026-11-12T06:49:44.606Z",
+    "metaHash": "70754276828f45cba8da9bb45755bd250a3a85dadc2ea064d2f9b6e2f04d0c8a"
+  }
 }

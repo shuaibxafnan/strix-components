@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "flux-lines",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Category backgrounds-3d. No variants, no deps. Needs WebGL2 and parent height. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:13:30.429Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.254Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/flux-lines/flux-lines.jsx",
+    "metaKey": "components/backgrounds-3d/flux-lines/flux-lines.json",
+    "codeSha256": "cca98c0e485bb75ca31af8c7e5aba691bcf112e4c870e3451002dad0f99ca22e",
+    "publishedAt": "2026-11-07T17:56:09.084Z",
+    "codeFile": "flux-lines.jsx",
+    "metaHash": "5eb368443da01c86a94c3f9d05baa7864379cf43eef47276abb8a9533dc5227d"
+  }
 }

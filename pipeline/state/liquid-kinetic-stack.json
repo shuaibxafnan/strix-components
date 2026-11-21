@@ -4,12 +4,21 @@
   "sourceHash": "d5eb1ef3d4b022897364fec4f0d53952e5905a3389ccc48acb4427afbfe0ed53",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "swipe-card-stack",
+  "slug": "vertical-card-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from liquid-kinetic-stack; component SwipeCardStack. Removed empty comment placeholders. Added textColor, metaLabel, hintLabel, className props; Guest Preview label kept as metaLabel prop (possibly demo-only). Card-cycle timeout cleared on unmount. No frame, no variants, responsive ok. No deps.",
-  "updatedAt": "2026-11-01T09:25:04.037Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.859Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/vertical-card-stack/vertical-card-stack.jsx",
+    "metaKey": "components/sliders-carousels/vertical-card-stack/vertical-card-stack.json",
+    "codeSha256": "fbf18808044ee1ca070def06ea37bba3509a56e54fd06ecabbd1b553d158a48a",
+    "codeFile": "vertical-card-stack.jsx",
+    "publishedAt": "2026-11-15T13:06:01.771Z",
+    "metaHash": "1c7e3799a94924953b27a945efcd4e085c9139d33d23f59db7cdeeff2bb7c411"
+  }
 }

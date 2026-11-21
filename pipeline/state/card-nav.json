@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "card-nav",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category navigation-menus. Variants: theme only (surface, cardEffect, openOn under editableByProps). Needs @hugeicons packages. Gates passed.",
-  "updatedAt": "2026-11-01T04:56:41.209Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.489Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/card-nav/card-nav.jsx",
+    "metaKey": "components/navigation-menus/card-nav/card-nav.json",
+    "codeSha256": "f3d11a1bcba80cabba21947b5bf789d3ea290292b0ab5070b778d58cd0f6a8f8",
+    "publishedAt": "2026-11-07T17:26:27.316Z",
+    "codeFile": "card-nav.jsx",
+    "metaHash": "7255a8de74fd3644726efd53fb42bf2bd64d1deef311439fc0073337b85422a6"
+  }
 }

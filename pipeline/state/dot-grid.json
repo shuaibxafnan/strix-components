@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "dot-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs WebGL2; parent needs height; window pointer listeners; hex colors only; intro read at mount; reduced motion disables effects; CPU physics per dot, heavy on low-end mobile.",
-  "updatedAt": "2026-11-01T06:20:25.029Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.918Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/dot-grid/dot-grid.jsx",
+    "metaKey": "components/backgrounds-3d/dot-grid/dot-grid.json",
+    "codeSha256": "6af8227352b1c77aa7e636cff0138c436ac3866bdae93ba608b210e6291fd480",
+    "publishedAt": "2026-11-07T17:50:06.339Z",
+    "codeFile": "dot-grid.jsx",
+    "metaHash": "79034233586fd9c673d2f4c7b4b8792d0833a24dbc22c39cac1cd400b577c6b4"
+  }
 }

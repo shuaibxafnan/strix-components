@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "masonry",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. cards-galleries. No variants block. Needs items prop and hugeicons deps; lightbox portal sets overflow hidden on html; drag reorder off for touch.",
-  "updatedAt": "2026-11-01T09:42:26.193Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.987Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/masonry/masonry.jsx",
+    "metaKey": "components/cards-galleries/masonry/masonry.json",
+    "codeSha256": "8bd0c2134cd5dccbfaa638c8e9b9180f551dcb2b6fde610d3590f34839755d93",
+    "publishedAt": "2026-11-07T18:08:39.747Z",
+    "codeFile": "masonry.jsx",
+    "metaHash": "91406ec32ade040d24b3e7dae7bcef5877a5b65fbdc1c04ddd2a56a4c5105c65"
+  }
 }

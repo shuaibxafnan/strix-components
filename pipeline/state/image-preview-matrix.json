@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-image-preview",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed image-preview-matrix -> hover-image-preview. Category cursor-effects (judgement call). Hardcoded text now intro and links props; added backgroundColor, dotColor, className. Removed dead isLogoActive state and overlay, empty comment placeholders. Lens capped with min() against viewport; touch start/move and tap toggle added. Root min-h-screen kept.",
-  "updatedAt": "2026-11-01T08:37:36.830Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.565Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/hover-image-preview/hover-image-preview.jsx",
+    "metaKey": "components/cursor-effects/hover-image-preview/hover-image-preview.json",
+    "codeSha256": "72bd0d5c7d0f051979569bedd96d0d54884ea4e3fe95d3a67e69b38bfc974d10",
+    "codeFile": "hover-image-preview.jsx",
+    "publishedAt": "2026-11-12T16:58:39.235Z",
+    "metaHash": "b9a5166f718b11387d53bae35137d822564cf4d257f8ef15e5e6113cb45d34fb"
+  }
 }

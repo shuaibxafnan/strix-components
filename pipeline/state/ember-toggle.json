@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ember-toggle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added; unused thumbOnHoverShadow removed. Agent gates not run (missing ajv, @babel/parser).",
-  "updatedAt": "2026-10-31T19:15:55.114Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T18:41:06.608Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/ember-toggle/ember-toggle.jsx",
+    "metaKey": "components/ui-elements/ember-toggle/ember-toggle.json",
+    "codeSha256": "8a68773500b958f194da8e8872eca70b3a2e54e6162af8f67eeeca250a79f3c6",
+    "codeFile": "ember-toggle.jsx",
+    "publishedAt": "2026-11-14T18:08:13.545Z",
+    "metaHash": "0da9bc9e9e9b3c4007babb65b918ce906b0ae3d96c8fc55512fe80c093898d05"
+  }
 }

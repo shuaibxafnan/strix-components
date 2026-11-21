@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "count-up",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Required prop to; no frame; view trigger once; roll mode fixed 1.2em cell; reduced motion skips animation.",
-  "updatedAt": "2026-11-01T05:58:53.446Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.582Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/count-up/count-up.jsx",
+    "metaKey": "components/text-effects/count-up/count-up.json",
+    "codeSha256": "3e33bb4b0302d88a436b688c358ec2c3775ceaf723e31b0c9fedbeeae79dbe7b",
+    "publishedAt": "2026-11-07T17:45:25.282Z",
+    "codeFile": "count-up.jsx",
+    "metaHash": "b3354bb64f12f6481d678906c5e2c3f313d13193acdd0cf4847065fac9394182"
+  }
 }

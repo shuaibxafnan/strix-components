@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "animation-clip-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/CustomEase -> npm imports; tweens in gsap.context with revert; className/textColor/lineColor/prevLabel/nextLabel props; logic fixed to 3 slides. Gates passed.",
-  "updatedAt": "2026-10-31T19:51:58.658Z",
+  "updatedAt": "2026-11-08T15:21:58.055Z",
   "gateOutput": "gates passed"
 }

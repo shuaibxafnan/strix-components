@@ -12,8 +12,8 @@
     "Tiles beyond the seventh load lazily"
   ],
   "props": [
-    {"name": "itemWidth", "type": "number", "default": 45},
-    {"name": "itemHeight", "type": "number", "default": 45},
+    {"name": "itemWidth", "type": "number", "default": 50},
+    {"name": "itemHeight", "type": "number", "default": 50},
     {"name": "itemGap", "type": "number", "default": 5},
     {"name": "perspective", "type": "number", "default": 250},
     {"name": "translateZ", "type": "number", "default": -100},

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "dynamic-custom-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gsap via dynamic import replacing CDN loader; removed SSR placeholder; card copy moved to cards prop; added labelColor, className; frame h-screen added. No variants.",
-  "updatedAt": "2026-11-01T06:34:46.235Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:27:18.775Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/dynamic-custom-cursor/dynamic-custom-cursor.jsx",
+    "metaKey": "components/cursor-effects/dynamic-custom-cursor/dynamic-custom-cursor.json",
+    "codeSha256": "0b8fff77612e7cfeca712e6ff2d9b304fc5f95ffd01d2b5e67175e2e150d60ab",
+    "codeFile": "dynamic-custom-cursor.jsx",
+    "publishedAt": "2026-11-12T16:27:17.327Z",
+    "metaHash": "9a3a414849a94fe62002a787d5e3810c4c3f8d23d00ef5ad73ee3b1624050828"
+  }
 }

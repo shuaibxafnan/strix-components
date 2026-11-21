@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "more-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. Frame added as root with inner relative inline-block div kept for dropdown positioning (extra div vs frame rule). className and ariaLabel props added; duplicate width keys removed. No variants.",
-  "updatedAt": "2026-11-01T09:52:51.274Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T09:16:30.182Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/more-menu/more-menu.jsx",
+    "metaKey": "components/navigation-menus/more-menu/more-menu.json",
+    "codeSha256": "4c0daa1cac2fb8a4e510a8347d6da89f0893b1184bcbbc16e259af56cb44dc94",
+    "codeFile": "more-menu.jsx",
+    "publishedAt": "2026-11-14T09:16:28.954Z",
+    "metaHash": "19b438dd09e4077d36261bf5777571ed3ce8b9604f2bc9bcd429bfb0a3981643"
+  }
 }

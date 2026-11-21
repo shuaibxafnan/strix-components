@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "color-bends",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category backgrounds-3d. No variants. Needs three; parent needs defined height; render loop never pauses offscreen; className has no default so omitting it renders 'undefined' in class string. Gates passed.",
-  "updatedAt": "2026-11-01T05:11:48.627Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.248Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/color-bends/color-bends.jsx",
+    "metaKey": "components/backgrounds-3d/color-bends/color-bends.json",
+    "codeSha256": "bf5410b8fb44091d258c448d96947be2ee628962661b2c5fe108ebfd92d46533",
+    "publishedAt": "2026-11-07T17:44:26.547Z",
+    "codeFile": "color-bends.jsx",
+    "metaHash": "1e3358e42fd3eabe9ae1fcfd260974c14bd4f8cbc4fd8553f8efbe592023bc7b"
+  }
 }

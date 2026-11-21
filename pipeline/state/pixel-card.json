@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "pixel-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Fixed 300x400 unless className overrides. Document-level pointerdown listener while mounted. Client-only; needs canvas, ResizeObserver, IntersectionObserver. variant prop documented as variants (default, blue, yellow, pink). No deps.",
-  "updatedAt": "2026-11-01T10:35:09.716Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.680Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/pixel-card/pixel-card.jsx",
+    "metaKey": "components/cards-galleries/pixel-card/pixel-card.json",
+    "codeSha256": "d339ee438086f702ba8a672151af92a63b973d57722a80589408f435a701b4dd",
+    "publishedAt": "2026-11-07T18:13:54.428Z",
+    "codeFile": "pixel-card.jsx",
+    "metaHash": "b7ad9c138d4e6bb9bf4141c1ed6a99c18857d6de6b5bdc23afdcdc75d2cb20ec"
+  }
 }

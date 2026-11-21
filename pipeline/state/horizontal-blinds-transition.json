@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "horizontal-blinds-transition",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Removed demo intro/outro blocks, chevron keyframes, showIntro, introTitle, introHint, showOutro, outroText props (ambiguous). CDN loaders replaced with dynamic imports; deps gsap, lenis. Added className. w-screen -> w-full. loadFont helper kept (Google Fonts link): conflicts with no-font-imports rule, reviewer to decide. Lenis takes over scroll. Variants: none.",
-  "updatedAt": "2026-11-01T08:08:25.175Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:29:59.282Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/horizontal-blinds-transition/horizontal-blinds-transition.jsx",
+    "metaKey": "components/scroll-section-layouts/horizontal-blinds-transition/horizontal-blinds-transition.json",
+    "codeSha256": "1f54ce0a073606cfed94f43febe91dca6df247064cf071c5e8e1f440cbf2d77f",
+    "codeFile": "horizontal-blinds-transition.jsx",
+    "publishedAt": "2026-11-13T18:37:14.307Z",
+    "metaHash": "7af2bf0907bcfc9e281ceaebae4d4b3d4a3252a62f39259d7ace394e63dfb4ae"
+  }
 }

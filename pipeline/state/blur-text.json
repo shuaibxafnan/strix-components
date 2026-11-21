@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "blur-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category text-effects. Variants: effect (blur, zoom, tilt, focus, drift). Needs motion. Gates passed.",
-  "updatedAt": "2026-10-31T20:04:56.973Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:26.736Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/blur-text/blur-text.jsx",
+    "metaKey": "components/text-effects/blur-text/blur-text.json",
+    "codeSha256": "6e7ba39ce19e98bead7a86517f6a92963e6e4afabc18cda3a59d5f275f6abb27",
+    "publishedAt": "2026-11-07T17:24:30.717Z",
+    "codeFile": "blur-text.jsx",
+    "metaHash": "a0f8a55112d66e4b1b8a0117256b87a0b1941831bd146079e41e823f3c4b18ee"
+  }
 }

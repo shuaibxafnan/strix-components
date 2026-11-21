@@ -65,6 +65,8 @@ export default function VaseShowcase({
   items = DEFAULT_ITEMS,
   autoPlayDuration = 4500,
   dotLabel = "Show vase",
+  titleFont = "Cormorant Garamond",
+  bodyFont = "Jost",
   backgroundColor = "bg-black",
   textColor = "text-white",
   panelBgColor = "bg-white",
@@ -103,10 +105,17 @@ export default function VaseShowcase({
 
   const fade = sliding ? "opacity-0 -translate-y-4" : "opacity-100 translate-y-0";
 
+  const fontHref = `https://fonts.googleapis.com/css2?family=${titleFont.replace(/ /g, "+")}:ital,wght@0,300;0,400;1,300;1,400&family=${bodyFont.replace(/ /g, "+")}:wght@300;400&display=swap`;
+
   return (
     <div
-      className={`flex h-screen w-full items-center justify-center p-6 antialiased ${backgroundColor} ${textColor} ${className}`}
+      className={`flex h-screen w-full items-center justify-center p-6 font-[family-name:var(--body-font)] antialiased ${backgroundColor} ${textColor} ${className}`}
+      style={{
+        "--title-font": `"${titleFont}", serif`,
+        "--body-font": `"${bodyFont}", sans-serif`,
+      }}
     >
+      <link rel="stylesheet" href={fontHref} />
       <div
         className="relative h-[520px] w-full max-w-[640px] select-none overflow-hidden rounded-md transition-colors duration-300"
         style={{ backgroundColor: current.color }}
@@ -122,13 +131,11 @@ export default function VaseShowcase({
           <div
             className={`mt-2 text-center transition-all duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] motion-reduce:transition-none ${fade}`}
           >
-            <h2 className="m-0 text-3xl font-black uppercase tracking-tight sm:text-4xl">
+            <h2 className="m-0 font-[family-name:var(--title-font)] text-2xl font-light tracking-wide sm:text-3xl">
               {current.name[0]}{" "}
-              <span className="font-light italic opacity-80">
-                {current.name[1]}
-              </span>
+              <span className="italic opacity-80">{current.name[1]}</span>
             </h2>
-            <p className="mt-1.5 text-xs font-medium uppercase tracking-wide opacity-60">
+            <p className="mt-2 text-[0.65rem] font-light uppercase tracking-[0.2em] opacity-60">
               {current.tagline}
             </p>
           </div>
@@ -153,12 +160,12 @@ export default function VaseShowcase({
                 className="flex-1 border-r border-black/10 text-center last:border-r-0"
               >
                 <div
-                  className={`text-xs font-black tracking-tight sm:text-base md:text-lg ${panelTextColor}`}
+                  className={`font-[family-name:var(--title-font)] text-[0.8rem] font-normal italic sm:text-sm md:text-base ${panelTextColor}`}
                 >
                   {spec.val}
                 </div>
                 <div
-                  className={`mt-1 text-[9px] font-bold uppercase tracking-widest ${labelTextColor}`}
+                  className={`mt-1 text-[9px] font-normal uppercase tracking-[0.2em] ${labelTextColor}`}
                 >
                   {spec.desc}
                 </div>
@@ -167,7 +174,7 @@ export default function VaseShowcase({
           </div>
         </div>
 
-        <div className="absolute right-6 top-6 z-30 flex flex-col gap-1 sm:right-8 sm:top-8">
+        <div className="absolute right-6 top-1/2 z-30 flex -translate-y-1/2 flex-col gap-1 sm:right-8">
           {items.map((item, i) => (
             <button
               key={i}

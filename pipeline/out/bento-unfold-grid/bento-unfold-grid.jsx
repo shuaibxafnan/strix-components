@@ -1,6 +1,6 @@
 "use client";
 
-import { useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 const DEFAULT_CARDS = [
   {
@@ -62,97 +62,57 @@ const DEFAULT_CARDS = [
 function Card({
   card,
   index,
-  isFeatured,
-  onClick,
-  onClose,
+  isHidden,
+  onOpen,
   accentColor,
   accentColorRgb,
   cardBg,
   cardBorder,
-  featuredBg,
   iconColor,
   iconColorHover,
-  iconFeaturedColor,
   titleColor,
   textColor,
   hoverTranslateY,
   transitionDuration,
-  activeLabel,
-  exploreLabel,
-  closeLabel,
   detailsLabel,
 }) {
   const [hovered, setHovered] = useState(false);
 
   const cardStyle = {
-    background: isFeatured ? featuredBg : cardBg,
-    borderColor: isFeatured
-      ? `${accentColor}55`
-      : hovered
-        ? `${accentColor}30`
-        : cardBorder,
-    boxShadow: isFeatured
-      ? `0 0 0 1px ${accentColor}22, 0 20px 60px -12px rgba(${accentColorRgb},0.18), inset 0 1px 0 rgba(${accentColorRgb},0.08)`
-      : hovered
-        ? `0 20px 40px -12px rgba(0,0,0,0.5), 0 0 0 1px ${accentColor}18`
-        : "0 1px 3px rgba(0,0,0,0.3)",
-    transform: isFeatured
-      ? "none"
-      : hovered
-        ? `translateY(${hoverTranslateY})`
-        : "translateY(0)",
-    transition: `transform ${transitionDuration} cubic-bezier(0.34,1.56,0.64,1), box-shadow ${transitionDuration} ease, border-color ${transitionDuration} ease, background ${transitionDuration} ease`,
+    background: cardBg,
+    borderColor: hovered ? `${accentColor}30` : cardBorder,
+    boxShadow: hovered
+      ? `0 20px 40px -12px rgba(0,0,0,0.5), 0 0 0 1px ${accentColor}18`
+      : "0 1px 3px rgba(0,0,0,0.3)",
+    transform: hovered ? `translateY(${hoverTranslateY})` : "translateY(0)",
+    opacity: isHidden ? 0 : 1,
+    transition: `transform ${transitionDuration} cubic-bezier(0.34,1.56,0.64,1), box-shadow ${transitionDuration} ease, border-color ${transitionDuration} ease`,
   };
 
   const iconWrapStyle = {
-    background: isFeatured
-      ? `rgba(${accentColorRgb},0.1)`
-      : hovered
-        ? `rgba(${accentColorRgb},0.06)`
-        : "rgba(255,255,255,0.04)",
-    borderColor: isFeatured
-      ? `rgba(${accentColorRgb},0.3)`
-      : hovered
-        ? `rgba(${accentColorRgb},0.18)`
-        : "rgba(255,255,255,0.07)",
+    background: hovered
+      ? `rgba(${accentColorRgb},0.06)`
+      : "rgba(255,255,255,0.04)",
+    borderColor: hovered
+      ? `rgba(${accentColorRgb},0.18)`
+      : "rgba(255,255,255,0.07)",
     transition: `background ${transitionDuration} ease, border-color ${transitionDuration} ease`,
   };
 
   const iconStyle = {
-    fill: isFeatured ? iconFeaturedColor : hovered ? iconColorHover : iconColor,
+    fill: hovered ? iconColorHover : iconColor,
     transition: `fill ${transitionDuration} ease`,
   };
 
   return (
     <div
-      onClick={() => onClick(card.id)}
-      onMouseEnter={() => !isFeatured && setHovered(true)}
+      onClick={(e) => onOpen(card, e.currentTarget.getBoundingClientRect())}
+      onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      className={[
-        "relative overflow-hidden cursor-pointer select-none rounded-2xl border",
-        isFeatured ? "col-span-full order-first" : "",
-      ]
-        .filter(Boolean)
-        .join(" ")}
+      className="relative overflow-hidden cursor-pointer select-none rounded-2xl border"
       style={cardStyle}
     >
-      {isFeatured && (
-        <div
-          className="absolute inset-x-0 top-0 h-px"
-          style={{
-            background: `linear-gradient(90deg, transparent 0%, ${accentColor}88 40%, ${accentColor} 50%, ${accentColor}88 60%, transparent 100%)`,
-          }}
-        />
-      )}
-      {isFeatured && (
-        <div
-          className="absolute -top-24 -left-24 w-96 h-96 rounded-full pointer-events-none"
-          style={{
-            background: `radial-gradient(circle, rgba(${accentColorRgb},0.07) 0%, transparent 70%)`,
-          }}
-        />
-      )}
-      {!isFeatured && hovered && (
+      {hovered && (
         <div
           className="absolute -bottom-8 -right-8 w-32 h-32 rounded-full pointer-events-none"
           style={{
@@ -161,138 +121,238 @@ function Card({
         />
       )}
 
-      <div
-        className={
-          isFeatured
-            ? "relative z-10 flex flex-col md:flex-row items-start gap-6 p-8 md:p-10"
-            : "relative z-10 flex flex-col justify-between gap-6 p-6 h-full"
-        }
-      >
-        <div
-          className={
-            isFeatured
-              ? "flex flex-col md:flex-row items-start gap-6 flex-1 min-w-0"
-              : "flex flex-col gap-4 flex-1"
-          }
-        >
+      <div className="relative z-10 flex flex-col justify-between gap-6 p-6 h-full">
+        <div className="flex flex-col gap-4 flex-1">
           <div
-            className={[
-              "shrink-0 rounded-xl flex items-center justify-center border",
-              isFeatured ? "w-14 h-14" : "w-11 h-11",
-            ].join(" ")}
+            className="shrink-0 rounded-xl flex items-center justify-center border w-11 h-11"
             style={iconWrapStyle}
           >
             <svg
               viewBox={card.svgViewBox}
-              className={isFeatured ? "w-7 h-7" : "w-5 h-5"}
+              className="w-5 h-5"
               aria-hidden="true"
               style={iconStyle}
             >
               <path d={card.svgPath} />
             </svg>
           </div>
-          <div className="space-y-2 min-w-0 flex flex-col gap-2">
-            {isFeatured && (
-              <span
-                className="inline-flex w-fit items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border"
-                style={{
-                  background: `rgba(${accentColorRgb},0.1)`,
-                  borderColor: `rgba(${accentColorRgb},0.25)`,
-                  color: accentColor,
-                }}
-              >
-                <span
-                  className="w-1 h-1 rounded-full animate-ping"
-                  style={{ background: accentColor }}
-                />
-                {activeLabel}
-              </span>
-            )}
+          <div className="min-w-0 flex flex-col gap-2">
             <h2
-              className={[
-                "font-bold tracking-tight leading-tight",
-                isFeatured ? "text-2xl" : "text-base",
-              ].join(" ")}
+              className="font-bold tracking-tight leading-tight text-base"
               style={{ color: titleColor }}
             >
               {card.title}
             </h2>
-            <p
-              className={[
-                "leading-relaxed",
-                isFeatured ? "text-base max-w-xl" : "text-sm",
-              ].join(" ")}
-              style={{ color: textColor }}
-            >
+            <p className="leading-relaxed text-sm" style={{ color: textColor }}>
               {card.description}
             </p>
           </div>
         </div>
-        {isFeatured ? (
-          <div className="shrink-0 md:self-end">
-            <button
-              className="px-5 py-2.5 rounded-xl text-white text-sm font-semibold tracking-wide transition-all active:scale-95"
+        <div className="flex items-center justify-between">
+          <span
+            className="text-xs font-medium transition-opacity duration-200"
+            style={{ color: accentColor, opacity: hovered ? 1 : 0 }}
+          >
+            {detailsLabel}
+          </span>
+          <span
+            className="text-xs font-mono"
+            style={{ color: `${textColor}77` }}
+          >
+            {String(index + 1).padStart(2, "0")}
+          </span>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function Panel({
+  open,
+  shown,
+  viewport,
+  onClose,
+  accentColor,
+  accentColorRgb,
+  cardBg,
+  cardBorder,
+  featuredBg,
+  iconFeaturedColor,
+  titleColor,
+  textColor,
+  bgColor,
+  backdropColor,
+  panelMaxWidth,
+  panelHeight,
+  panelDuration,
+  panelEasing,
+  activeLabel,
+  exploreLabel,
+  closeLabel,
+}) {
+  const width = Math.min(panelMaxWidth, viewport.w - 32);
+  const height = Math.min(
+    viewport.w < 640 ? panelHeight + 80 : panelHeight,
+    viewport.h - 32,
+  );
+  const target = {
+    left: (viewport.w - width) / 2,
+    top: (viewport.h - height) / 2,
+    width,
+    height,
+  };
+  const box = shown ? target : open.rect;
+  const timing = `${panelDuration}ms ${panelEasing}`;
+
+  return (
+    <>
+      <div
+        className="fixed inset-0 z-40"
+        onClick={onClose}
+        style={{
+          background: backdropColor,
+          backdropFilter: "blur(6px)",
+          WebkitBackdropFilter: "blur(6px)",
+          opacity: shown ? 1 : 0,
+          transition: `opacity ${panelDuration}ms ease`,
+        }}
+      />
+      <div
+        role="dialog"
+        aria-modal="true"
+        aria-label={open.card.title}
+        className="fixed z-50 overflow-hidden border"
+        style={{
+          top: box.top,
+          left: box.left,
+          width: box.width,
+          height: box.height,
+          backgroundColor: shown ? featuredBg : cardBg,
+          borderColor: shown ? `${accentColor}55` : cardBorder,
+          borderRadius: shown ? "1.5rem" : "1rem",
+          boxShadow: shown
+            ? `0 0 0 1px ${accentColor}22, 0 30px 80px -12px rgba(${accentColorRgb},0.25), inset 0 1px 0 rgba(${accentColorRgb},0.08)`
+            : "0 1px 3px rgba(0,0,0,0.3)",
+          transition: `top ${timing}, left ${timing}, width ${timing}, height ${timing}, border-radius ${timing}, background-color ${timing}, border-color ${timing}, box-shadow ${timing}`,
+        }}
+      >
+        <div
+          className="absolute inset-x-0 top-0 h-px"
+          style={{
+            background: `linear-gradient(90deg, transparent 0%, ${accentColor}88 40%, ${accentColor} 50%, ${accentColor}88 60%, transparent 100%)`,
+            opacity: shown ? 1 : 0,
+            transition: `opacity ${panelDuration}ms ease`,
+          }}
+        />
+        <div
+          className="absolute -top-24 -left-24 w-96 h-96 rounded-full pointer-events-none"
+          style={{
+            background: `radial-gradient(circle, rgba(${accentColorRgb},0.1) 0%, transparent 70%)`,
+            opacity: shown ? 1 : 0,
+            transition: `opacity ${panelDuration}ms ease`,
+          }}
+        />
+
+        <div
+          className="absolute top-0 left-0 flex flex-col justify-between p-6 md:p-8"
+          style={{
+            width: target.width,
+            height: target.height,
+            opacity: shown ? 1 : 0,
+            transform: shown ? "translateY(0)" : "translateY(12px)",
+            transition: shown
+              ? `opacity 380ms ease ${panelDuration * 0.4}ms, transform 480ms ${panelEasing} ${panelDuration * 0.4}ms`
+              : "opacity 160ms ease, transform 160ms ease",
+          }}
+        >
+          <div className="flex items-start justify-between gap-4">
+            <div
+              className="w-14 h-14 rounded-xl flex items-center justify-center border"
               style={{
+                background: `rgba(${accentColorRgb},0.1)`,
+                borderColor: `rgba(${accentColorRgb},0.3)`,
+              }}
+            >
+              <svg
+                viewBox={open.card.svgViewBox}
+                className="w-7 h-7"
+                aria-hidden="true"
+                style={{ fill: iconFeaturedColor }}
+              >
+                <path d={open.card.svgPath} />
+              </svg>
+            </div>
+            <button
+              aria-label={closeLabel}
+              onClick={onClose}
+              className="w-9 h-9 flex items-center justify-center rounded-full border transition-all active:scale-90 hover:brightness-125"
+              style={{
+                background: "rgba(255,255,255,0.05)",
+                borderColor: "rgba(255,255,255,0.12)",
+                color: textColor,
+              }}
+            >
+              <svg
+                width="14"
+                height="14"
+                viewBox="0 0 24 24"
+                fill="none"
+                aria-hidden="true"
+              >
+                <path
+                  d="M6 6l12 12M18 6L6 18"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                />
+              </svg>
+            </button>
+          </div>
+
+          <div className="flex flex-col gap-3 min-w-0">
+            <span
+              className="inline-flex w-fit items-center gap-1.5 px-2.5 py-1 rounded-full text-[10px] font-bold uppercase tracking-widest border"
+              style={{
+                background: `rgba(${accentColorRgb},0.1)`,
+                borderColor: `rgba(${accentColorRgb},0.25)`,
+                color: accentColor,
+              }}
+            >
+              <span
+                className="w-1 h-1 rounded-full animate-ping"
+                style={{ background: accentColor }}
+              />
+              {activeLabel}
+            </span>
+            <h2
+              className="font-bold tracking-tight leading-tight text-2xl md:text-3xl"
+              style={{ color: titleColor }}
+            >
+              {open.card.title}
+            </h2>
+            <p
+              className="leading-relaxed text-base max-w-xl"
+              style={{ color: textColor }}
+            >
+              {open.card.description}
+            </p>
+          </div>
+
+          <div>
+            <button
+              className="px-5 py-2.5 rounded-xl text-sm font-semibold tracking-wide transition-all active:scale-95 hover:brightness-110"
+              style={{
+                background: accentColor,
+                color: bgColor,
                 boxShadow: `0 4px 20px rgba(${accentColorRgb},0.35)`,
               }}
-              onMouseEnter={(e) =>
-                (e.currentTarget.style.filter = "brightness(1.12)")
-              }
-              onMouseLeave={(e) =>
-                (e.currentTarget.style.filter = "brightness(1)")
-              }
             >
               {exploreLabel}
             </button>
           </div>
-        ) : (
-          <div className="flex items-center justify-between">
-            <span
-              className="text-xs font-medium transition-opacity duration-200"
-              style={{
-                color: accentColor,
-                opacity: hovered ? 1 : 0,
-              }}
-            >
-              {detailsLabel}
-            </span>
-            <span
-              className="text-xs font-mono"
-              style={{ color: `${textColor}77` }}
-            >
-              {String(index + 1).padStart(2, "0")}
-            </span>
-          </div>
-        )}
+        </div>
       </div>
-      {isFeatured && (
-        <button
-          aria-label={closeLabel}
-          onClick={(e) => {
-            e.stopPropagation();
-            onClose();
-          }}
-          className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full text-xs font-medium transition-all active:scale-90"
-          style={{
-            background: "rgba(255,255,255,0.05)",
-            border: "1px solid rgba(255,255,255,0.1)",
-            color: textColor,
-          }}
-          onMouseEnter={(e) => {
-            e.currentTarget.style.background = `rgba(${accentColorRgb},0.15)`;
-            e.currentTarget.style.borderColor = `rgba(${accentColorRgb},0.4)`;
-            e.currentTarget.style.color = accentColor;
-          }}
-          onMouseLeave={(e) => {
-            e.currentTarget.style.background = "rgba(255,255,255,0.05)";
-            e.currentTarget.style.borderColor = "rgba(255,255,255,0.1)";
-            e.currentTarget.style.color = textColor;
-          }}
-        >
-          ✕
-        </button>
-      )}
-    </div>
+    </>
   );
 }
 
@@ -310,6 +370,7 @@ export default function BentoUnfoldGrid({
   cardBg = "rgba(24,24,27,0.6)",
   cardBorder = "rgba(63,63,70,0.7)",
   featuredBg = "#0f0c1e",
+  backdropColor = "rgba(5,5,8,0.72)",
   iconColor = "#52525b",
   iconColorHover = "#a1a1aa",
   iconFeaturedColor = "#a78bfa",
@@ -317,35 +378,69 @@ export default function BentoUnfoldGrid({
   textColor = "#71717a",
   hoverTranslateY = "-4px",
   transitionDuration = "240ms",
+  panelMaxWidth = 720,
+  panelHeight = 340,
+  panelDuration = 520,
+  panelEasing = "cubic-bezier(0.32, 0.72, 0, 1)",
   showHeader = true,
   headerTagText = "System Architecture",
   headerTitle = "Engineered Core Modality",
   headerSubtitle = "Select a processing partition to scale its operational pipeline, monitor performance threads, and review integration docs.",
 }) {
-  const [featuredId, setFeaturedId] = useState(null);
-  const containerRef = useRef(null);
+  const [open, setOpen] = useState(null);
+  const [shown, setShown] = useState(false);
+  const [viewport, setViewport] = useState({ w: 0, h: 0 });
+  const closeTimer = useRef(null);
 
-  const handleClick = (id) => {
-    const next = featuredId === id ? null : id;
-    if (typeof document !== "undefined" && document.startViewTransition) {
-      document.startViewTransition(() => setFeaturedId(next));
-    } else {
-      setFeaturedId(next);
-    }
+  const readViewport = () => ({
+    w: window.innerWidth,
+    h: window.innerHeight,
+  });
+
+  const handleOpen = (card, rect) => {
+    clearTimeout(closeTimer.current);
+    setViewport(readViewport());
+    setOpen({
+      card,
+      rect: {
+        top: rect.top,
+        left: rect.left,
+        width: rect.width,
+        height: rect.height,
+      },
+    });
+    setShown(false);
+    requestAnimationFrame(() =>
+      requestAnimationFrame(() => setShown(true)),
+    );
   };
 
   const handleClose = () => {
-    if (typeof document !== "undefined" && document.startViewTransition) {
-      document.startViewTransition(() => setFeaturedId(null));
-    } else {
-      setFeaturedId(null);
-    }
+    if (!open) return;
+    setShown(false);
+    clearTimeout(closeTimer.current);
+    closeTimer.current = setTimeout(() => setOpen(null), panelDuration);
   };
+
+  useEffect(() => {
+    if (!open) return;
+    const onKey = (e) => {
+      if (e.key === "Escape") handleClose();
+    };
+    const onResize = () => setViewport(readViewport());
+    window.addEventListener("keydown", onKey);
+    window.addEventListener("resize", onResize);
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      window.removeEventListener("resize", onResize);
+    };
+  }, [open, panelDuration]);
+
+  useEffect(() => () => clearTimeout(closeTimer.current), []);
 
   return (
     <div
-      ref={containerRef}
-      className={`relative min-h-screen w-full overflow-hidden antialiased ${className}`}
+      className={`relative min-h-screen w-full flex items-center justify-center overflow-hidden antialiased ${className}`}
       style={{ background: bgColor, color: titleColor }}
     >
       <div
@@ -407,29 +502,49 @@ export default function BentoUnfoldGrid({
               key={card.id}
               card={card}
               index={i}
-              isFeatured={featuredId === card.id}
-              onClick={handleClick}
-              onClose={handleClose}
+              isHidden={open?.card.id === card.id}
+              onOpen={handleOpen}
               accentColor={accentColor}
               accentColorRgb={accentColorRgb}
               cardBg={cardBg}
               cardBorder={cardBorder}
-              featuredBg={featuredBg}
               iconColor={iconColor}
               iconColorHover={iconColorHover}
-              iconFeaturedColor={iconFeaturedColor}
               titleColor={titleColor}
               textColor={textColor}
               hoverTranslateY={hoverTranslateY}
               transitionDuration={transitionDuration}
-              activeLabel={activeLabel}
-              exploreLabel={exploreLabel}
-              closeLabel={closeLabel}
               detailsLabel={detailsLabel}
             />
           ))}
         </div>
       </div>
+
+      {open && (
+        <Panel
+          open={open}
+          shown={shown}
+          viewport={viewport}
+          onClose={handleClose}
+          accentColor={accentColor}
+          accentColorRgb={accentColorRgb}
+          cardBg={cardBg}
+          cardBorder={cardBorder}
+          featuredBg={featuredBg}
+          iconFeaturedColor={iconFeaturedColor}
+          titleColor={titleColor}
+          textColor={textColor}
+          bgColor={bgColor}
+          backdropColor={backdropColor}
+          panelMaxWidth={panelMaxWidth}
+          panelHeight={panelHeight}
+          panelDuration={panelDuration}
+          panelEasing={panelEasing}
+          activeLabel={activeLabel}
+          exploreLabel={exploreLabel}
+          closeLabel={closeLabel}
+        />
+      )}
     </div>
   );
 }

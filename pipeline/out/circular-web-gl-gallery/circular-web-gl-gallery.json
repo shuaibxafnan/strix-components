@@ -3,12 +3,11 @@
     "name": "Circular Web GL Gallery",
     "category": "cards-galleries",
     "isReactBits": false,
-    "description": "Full-screen WebGL gallery where image planes bend along a circular arc with wavy vertex motion, floating background planes, wheel and drag inertia, snapping and a live caption with counter.",
+    "description": "Full-screen WebGL gallery where image planes bend along a circular arc with wavy vertex motion over a plain solid background, with wheel and drag inertia, snapping and a live caption with counter at the bottom.",
     "contents": [
-        "Heading and tagline overlay",
         "Looping arc of image planes",
-        "Floating colored background planes",
-        "Caption and index counter for the active item"
+        "Solid black or white background",
+        "Caption and index counter for the active item, anchored to the bottom"
     ],
     "behavior": [
         "Wheel and pointer or touch drag move the loop with eased inertia",
@@ -31,17 +30,12 @@
         {
             "name": "bgColor",
             "type": "string",
-            "default": "#cbcabd"
+            "default": "#0a0a0a"
         },
         {
             "name": "textColor",
             "type": "string",
-            "default": "#545050"
-        },
-        {
-            "name": "planeColor",
-            "type": "string",
-            "default": "#c4c3b6"
+            "default": "#fafafa"
         },
         {
             "name": "bendRadius",
@@ -119,29 +113,9 @@
             "default": 20
         },
         {
-            "name": "bgPlaneCount",
-            "type": "number",
-            "default": 50
-        },
-        {
-            "name": "bgPlaneDrift",
-            "type": "number",
-            "default": 0.05
-        },
-        {
             "name": "showCaption",
             "type": "boolean",
             "default": true
-        },
-        {
-            "name": "heading",
-            "type": "string",
-            "default": "Circular Gallery"
-        },
-        {
-            "name": "tagline",
-            "type": "string",
-            "default": "an endless webgl carousel"
         },
         {
             "name": "className",
@@ -150,11 +124,11 @@
         }
     ],
     "editableByProps": [
-        "Items (image and caption), heading, tagline",
-        "Background, text and background plane colors",
+        "Items (image and caption)",
+        "Background and text colors",
         "Arc curvature, plane size, spacing, wave, camera",
         "Scroll easing, wheel and drag strength, snapping",
-        "Caption visibility and background plane count"
+        "Caption visibility"
     ],
     "needsCodeEdit": [
         {
@@ -166,15 +140,16 @@
             "where": "IMAGE_VERTEX constant"
         },
         {
-            "change": "Move the overlay text layout",
-            "where": "Overlay grid div with min-[53em] classes in the returned JSX"
+            "change": "Move the caption",
+            "where": "Overlay div with justify-end in the returned JSX"
         }
     ],
     "fixed": [
         "Requires WebGL and the ogl package",
         "Images must allow cross-origin loading",
         "Section is h-screen and captures wheel and drag input over itself",
-        "Window resize, mouse and touch listeners are attached while mounted and removed on unmount"
+        "Window resize, mouse and touch listeners are attached while mounted and removed on unmount",
+        "Background is a flat color from bgColor, so use a dark bgColor with a light textColor or the reverse"
     ],
     "mood": [
         "elegant",

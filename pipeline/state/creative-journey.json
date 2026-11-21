@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "converging-circles-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "creative-journey -> converging-circles-scroll. Replaced CDN script loading with npm gsap, ScrollTrigger, lenis dynamic imports. Frame: none (full-page scroll piece). Variants: none. Responsive: already ok. Kept loader counter and font links (original).",
-  "updatedAt": "2026-11-01T06:02:02.807Z",
+  "updatedAt": "2026-11-12T16:19:29.486Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

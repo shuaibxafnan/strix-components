@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "swipe-row",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Described only; no variants. Agent gates not run (missing ajv).",
-  "updatedAt": "2026-10-31T19:15:57.060Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.400Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/swipe-row/swipe-row.jsx",
+    "metaKey": "components/ui-elements/swipe-row/swipe-row.json",
+    "codeSha256": "63ebe0824ef58dfbee504ffc42e1990712abd2f306989cf02fb8bd29835a5f9a",
+    "publishedAt": "2026-11-07T18:29:40.509Z",
+    "codeFile": "swipe-row.jsx",
+    "metaHash": "e0c680c5acf273dbe803fd1488a2c819efb5614932368fee636d16eac9cf12aa"
+  }
 }

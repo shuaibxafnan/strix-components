@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "scroll-reveal",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSON only. Gates passed. Category text-effects. Variants from effect prop: fade, rise, flip, scale.",
-  "updatedAt": "2026-11-01T11:32:55.860Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.300Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/scroll-reveal/scroll-reveal.jsx",
+    "metaKey": "components/text-effects/scroll-reveal/scroll-reveal.json",
+    "codeSha256": "39675e9d33b6549bb4c8a91830ffe1404e6a2281f3e6475bc99323ef6b61864f",
+    "publishedAt": "2026-11-07T18:33:44.789Z",
+    "codeFile": "scroll-reveal.jsx",
+    "metaHash": "1fa3a11c0174358b3de3690d234f48feeaec65023b4fcab8d9efe1f362bce42a"
+  }
 }

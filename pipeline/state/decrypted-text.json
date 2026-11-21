@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "decrypted-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs motion; effect variants scramble/fade/flip; 16ms min tick; hover unusable on touch; reduced motion skips animation; client-only; rest props not documented.",
-  "updatedAt": "2026-11-01T06:11:35.469Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.574Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/decrypted-text/decrypted-text.jsx",
+    "metaKey": "components/text-effects/decrypted-text/decrypted-text.json",
+    "codeSha256": "c9e5ead07dc64e1daf804761e2d51289d49ed316b06425d47636745e4a08b781",
+    "publishedAt": "2026-11-07T17:48:25.354Z",
+    "codeFile": "decrypted-text.jsx",
+    "metaHash": "0823b9c65f6f129646f28440907579bc8bded76c93a914f42c6078b021c6861d"
+  }
 }

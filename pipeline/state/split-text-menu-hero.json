@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "split-text-menu-hero",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Comment strip only. Already template-clean. No frame, no variants. Category navigation-menus. Deps gsap, split-type. Requires next/font/google.",
-  "updatedAt": "2026-11-01T13:10:57.887Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:23.603Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/split-text-menu-hero/split-text-menu-hero.jsx",
+    "metaKey": "components/navigation-menus/split-text-menu-hero/split-text-menu-hero.json",
+    "codeSha256": "d67cce725405ab3a513d8a7ae42ff1e620262821ee013b3948698d318b72dd25",
+    "codeFile": "split-text-menu-hero.jsx",
+    "publishedAt": "2026-11-14T10:14:22.762Z",
+    "metaHash": "a77273fcbcd54f288fac7a243dd121800b7f28771fb24d4c9ed14ce3decad636"
+  }
 }

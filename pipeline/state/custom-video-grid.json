@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cursor-video-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "custom-video-grid -> cursor-video-grid. Removed bg-neutral-950, glow blobs, min-h-screen (ambiguous, treated as demo decoration). Root w-full p-4 md:p-8, className added. No frame; no variants. Hardcoded emerald focus ring, ping dot, shadow in needsCodeEdit.",
-  "updatedAt": "2026-11-01T06:07:08.415Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T17:43:02.010Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/cursor-video-grid/cursor-video-grid.jsx",
+    "metaKey": "components/cards-galleries/cursor-video-grid/cursor-video-grid.json",
+    "codeSha256": "d37e192fe4117bd8e60413fcf99aefd90cc5491c1c8992477ffb66092a01c5e6",
+    "codeFile": "cursor-video-grid.jsx",
+    "publishedAt": "2026-11-11T17:43:01.018Z",
+    "metaHash": "165ced0b78aac3a0cb2206c7a2a38e4c15f640069b1668d59e0d33fb6ccbde58"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slant-reel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className on root. Fixed full-bleed canvas, Lenis smooth scroll, Loader kept. No variants.",
-  "updatedAt": "2026-11-01T12:35:38.734Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:19:05.805Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/slant-reel/slant-reel.jsx",
+    "metaKey": "components/scroll-section-layouts/slant-reel/slant-reel.json",
+    "codeSha256": "a0c5da25aa630af9e0b568764d6c40c1b7953078347f044f88f47b6ab60177ac",
+    "publishedAt": "2026-11-08T14:30:31.970Z",
+    "codeFile": "slant-reel.jsx",
+    "metaHash": "7bc4174ec8f1a65649e5adbb52e9bf16fdc8387d53e3a264b116a8449eb3acef"
+  }
 }

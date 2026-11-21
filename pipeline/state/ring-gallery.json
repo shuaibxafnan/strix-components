@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "ring-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. esm.sh injection replaced by dynamic imports of kokomi.js, three, gsap, listed in dependencies (untested). Added heroTitleColor, loadingColor. Mobile text scaling. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:11:22.334Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.537Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/ring-gallery/ring-gallery.jsx",
+    "metaKey": "components/cards-galleries/ring-gallery/ring-gallery.json",
+    "codeSha256": "bd09ae98ec1e1a6b4e075b80e5053d1eeb27715c2abd6397c5a3d7e8017b99c4",
+    "codeFile": "ring-gallery.jsx",
+    "publishedAt": "2026-11-10T17:59:23.607Z",
+    "metaHash": "614d7359084fad8bc602ef3dea10a1bcb83ebfc0312090538b8c8be2ce2a0fcf"
+  }
 }

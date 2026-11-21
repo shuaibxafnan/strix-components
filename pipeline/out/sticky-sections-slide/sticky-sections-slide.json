@@ -8,7 +8,7 @@
     "Hero with title and description",
     "Sticky numbered cards each with image, title and text",
     "Closing outro paragraph",
-    "Loading pulse shown until images load"
+    "Black loader screen with a white spinner shown until images load"
   ],
   "behavior": [
     "Smooth scrolling through Lenis",
@@ -26,22 +26,22 @@
     {
       "name": "heroTitleLead",
       "type": "string",
-      "default": "The"
+      "default": "Selected"
     },
     {
       "name": "heroTitle",
       "type": "string",
-      "default": "Escape"
+      "default": "Work"
     },
     {
       "name": "heroDescription",
       "type": "string",
-      "default": "As data conglomerates reveled in the opulence of cognitive wealth, a silent underclass manifested, condemned to the digital periphery."
+      "default": "Recent projects."
     },
     {
       "name": "outro",
       "type": "string",
-      "default": "Lost in perpetual dependency, inhabitants of the Synthetic Era found solace in cryptic simulations, where pain ebbed and cognitive loads momentarily lightened."
+      "default": "Let's build something together."
     },
     {
       "name": "fontFamily",
@@ -64,9 +64,14 @@
       "default": "text-white"
     },
     {
+      "name": "loaderBackground",
+      "type": "string",
+      "default": "bg-black"
+    },
+    {
       "name": "loaderColor",
       "type": "string",
-      "default": "bg-white/60"
+      "default": "border-t-white"
     },
     {
       "name": "cardRadius",
@@ -194,7 +199,7 @@
   "fixed": [
     "Takes over page scrolling with Lenis, so it should be the only smooth scroll on the page",
     "Full-screen loader overlay covers the page until images load",
-    "Cards are one viewport tall, with a 50vh spacer above the outro for scroll range",
+    "Cards are one viewport tall, with a full-height outro whose text is centered on screen",
     "Loads DM Sans through @font-face rules built from fontFaces"
   ],
   "mood": [

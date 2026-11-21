@@ -3,12 +3,12 @@
     "name": "Vase Showcase",
     "category": "sliders-carousels",
     "isReactBits": false,
-    "description": "Auto-playing product slider card where a colored panel wipes down to switch between items, showing the name, tagline, image and a row of five spec columns, with dot navigation.",
+    "description": "Auto-playing product slider card where a colored panel wipes down to switch between items, showing the name, tagline, image and a row of five spec columns, with dot navigation centered on the right edge. Set in a light serif with italics for the names and spec values.",
     "contents": [
         "Product card with two-part title and tagline",
         "Centered product image",
         "Spec panel with five value and label columns",
-        "Vertical dot navigation"
+        "Vertical dot navigation centered on the right edge"
     ],
     "behavior": [
         "Autoplays to the next item after a delay",
@@ -17,32 +17,102 @@
         "Respects reduced motion"
     ],
     "props": [
-        {"name": "items", "type": "{name:[string,string],tagline,color,image,specs:{val,desc}[]}[]", "default": "4 sample vases"},
-        {"name": "autoPlayDuration", "type": "number", "default": 4500},
-        {"name": "dotLabel", "type": "string", "default": "Show vase"},
-        {"name": "backgroundColor", "type": "string", "default": "bg-black"},
-        {"name": "textColor", "type": "string", "default": "text-white"},
-        {"name": "panelBgColor", "type": "string", "default": "bg-white"},
-        {"name": "panelTextColor", "type": "string", "default": "text-black"},
-        {"name": "labelTextColor", "type": "string", "default": "text-black/60"},
-        {"name": "className", "type": "string", "default": ""}
+        {
+            "name": "items",
+            "type": "{name:[string,string],tagline,color,image,specs:{val,desc}[]}[]",
+            "default": "4 sample vases"
+        },
+        {
+            "name": "autoPlayDuration",
+            "type": "number",
+            "default": 4500
+        },
+        {
+            "name": "dotLabel",
+            "type": "string",
+            "default": "Show vase"
+        },
+        {
+            "name": "titleFont",
+            "type": "string",
+            "default": "Cormorant Garamond"
+        },
+        {
+            "name": "bodyFont",
+            "type": "string",
+            "default": "Jost"
+        },
+        {
+            "name": "backgroundColor",
+            "type": "string",
+            "default": "bg-black"
+        },
+        {
+            "name": "textColor",
+            "type": "string",
+            "default": "text-white"
+        },
+        {
+            "name": "panelBgColor",
+            "type": "string",
+            "default": "bg-white"
+        },
+        {
+            "name": "panelTextColor",
+            "type": "string",
+            "default": "text-black"
+        },
+        {
+            "name": "labelTextColor",
+            "type": "string",
+            "default": "text-black/60"
+        },
+        {
+            "name": "className",
+            "type": "string",
+            "default": ""
+        }
     ],
     "editableByProps": [
         "Items, names, taglines, colors, images and specs",
         "Autoplay delay and dot label",
+        "Title and body fonts (any Google Font name)",
         "Page, text and spec panel colors as Tailwind classes"
     ],
     "needsCodeEdit": [
-        {"change": "Change wipe direction or timing", "where": "The useEffect with the swap and done timeouts and the overlay translate classes"},
-        {"change": "Change card size", "where": "h-[520px] and max-w-[640px] classes on the card div"}
+        {
+            "change": "Change wipe direction or timing",
+            "where": "The useEffect with the swap and done timeouts and the overlay translate classes"
+        },
+        {
+            "change": "Change card size",
+            "where": "h-[520px] and max-w-[640px] classes on the card div"
+        },
+        {
+            "change": "Change font weights or sizes of the name and spec text",
+            "where": "h2 and spec value and label classes"
+        }
     ],
     "fixed": [
         "Root fills the viewport height and centers its content. Override with className using an important modifier such as !h-auto.",
         "Exactly five specs per item fit the spec panel layout",
-        "Colors are Tailwind class strings, not hex values"
+        "Colors are Tailwind class strings, not hex values",
+        "Loads the two fonts from Google Fonts through a link tag, the title font needs light, regular and italic styles"
     ],
-    "mood": ["bold", "clean", "playful"],
-    "industries": ["e-commerce", "home decor", "ceramics", "retail"],
-    "sections": ["features", "portfolio"],
+    "mood": [
+        "bold",
+        "clean",
+        "playful"
+    ],
+    "industries": [
+        "e-commerce",
+        "home decor",
+        "ceramics",
+        "retail"
+    ],
+    "sections": [
+        "features",
+        "portfolio"
+    ],
     "dependencies": []
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "status-mark",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category ui-elements. Dep motion. Hardcoded English screen-reader text. Injects style tag. progress is 0-1.",
-  "updatedAt": "2026-11-01T13:23:58.521Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:41.969Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/status-mark/status-mark.jsx",
+    "metaKey": "components/ui-elements/status-mark/status-mark.json",
+    "codeSha256": "3ba1c43198587a19896502d432cc5ee20fcde68ce81e5b6ad3f79de514f87c07",
+    "publishedAt": "2026-11-07T18:31:32.303Z",
+    "codeFile": "status-mark.jsx",
+    "metaHash": "fce3c953cdefa384c3fff3d19e84dbe26fba5b594c19d74686e232ff2e65b78b"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "stepper",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category ui-elements. Variants indicator numbers/dots/bars. Needs @hugeicons/react and core-free-icons. Children must be Step. Not centered. Titles truncated.",
-  "updatedAt": "2026-11-01T13:24:35.207Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:42.008Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/stepper/stepper.jsx",
+    "metaKey": "components/ui-elements/stepper/stepper.json",
+    "codeSha256": "e22a83fad111dad3b05983a938dfe328353ebc8dd72c61571dc9212db6720b67",
+    "publishedAt": "2026-11-07T18:31:47.623Z",
+    "codeFile": "stepper.jsx",
+    "metaHash": "1e2424c83c65d7ea65eb5f2bfba5b7f67f7278db9f0824040ccf908e8635b066"
+  }
 }

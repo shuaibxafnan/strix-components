@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "like-confetti-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment remnants. Frame added: w-full h-screen flex center root with className (fixed). Placeholder color follows themeBgRest. Added unmount cleanup for timeout and GSAP timelines. style jsx global changed to plain style. No variants, responsive ok.",
-  "updatedAt": "2026-11-01T09:21:21.283Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:54.155Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/like-confetti-button/like-confetti-button.jsx",
+    "metaKey": "components/ui-elements/like-confetti-button/like-confetti-button.json",
+    "codeSha256": "acf5318f319c56f501621d1d0d4e55a5a28ab73dc17bee5c1b976996ecdeda71",
+    "codeFile": "like-confetti-button.jsx",
+    "publishedAt": "2026-11-10T17:40:32.035Z",
+    "metaHash": "faacf7d43916d60cf4c4c5938256790e615bfb833f6a8c80038d241ff3baedf1"
+  }
 }

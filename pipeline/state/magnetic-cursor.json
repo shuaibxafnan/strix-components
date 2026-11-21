@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "magnetic-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. Header comment block removed; frame added; className prop added. Font Awesome CDN link kept. No variants.",
-  "updatedAt": "2026-11-01T09:39:51.052Z",
+  "updatedAt": "2026-11-14T10:59:25.079Z",
   "gateOutput": "gates passed"
 }

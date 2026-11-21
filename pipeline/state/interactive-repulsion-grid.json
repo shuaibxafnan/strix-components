@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "interactive-repulsion-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty placeholders, empty div, isClient/SSR placeholder, unused ref. bgColorClass replaced by bgColor hex prop; added dotColor, className. Helpers moved to module level. No frame, no variants. Canvas sized from window (fixed).",
-  "updatedAt": "2026-11-01T09:05:34.307Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:41.693Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/interactive-repulsion-grid/interactive-repulsion-grid.jsx",
+    "metaKey": "components/backgrounds-3d/interactive-repulsion-grid/interactive-repulsion-grid.json",
+    "codeSha256": "cd52806518c1de8852e3cb2441bebccbd82ac1b80662bbe7c3d182c358d093ee",
+    "codeFile": "interactive-repulsion-grid.jsx",
+    "publishedAt": "2026-11-14T11:29:57.355Z",
+    "metaHash": "10d5f939b845b7737dc71065a935c9f56c9ead435bfb3a98e9c543158df41f60"
+  }
 }

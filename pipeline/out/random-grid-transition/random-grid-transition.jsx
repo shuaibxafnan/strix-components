@@ -44,7 +44,7 @@ export default function RandomGridTransition({
   scrubAmount = 2.5,
   lerp = 0.15,
   showIntro = true,
-  introTitle = "On-Scroll Mask Transitions",
+  introTitle = "Qorvex",
   introHint = "Scroll down",
   showOutro = true,
   outroText = "End of transition",
@@ -267,7 +267,7 @@ export default function RandomGridTransition({
           clearTimeout(resizeTimerRef.current);
         };
       })
-      .catch(() => {});
+      .catch(() => { });
 
     return () => {
       cancelled = true;
@@ -328,7 +328,7 @@ export default function RandomGridTransition({
         className="relative"
         style={{ height: `${slides.length * 100}vh` }}
       >
-        <div className="sticky top-0 h-screen w-full overflow-hidden">
+        <div className="sticky top-0 h-dvh w-screen overflow-hidden">
           {slides.map((slide, i) => (
             <svg
               key={i}
@@ -368,7 +368,7 @@ export default function RandomGridTransition({
             <div
               key={i}
               ref={(el) => (textRefs.current[i] = el)}
-              className="absolute inset-0 flex flex-col justify-between p-6 normal-case sm:p-12 lg:p-16"
+              className="absolute inset-0 flex flex-col justify-between p-6 pb-20 normal-case sm:p-12 sm:pb-24 lg:p-16 lg:pb-28"
               style={{
                 clipPath: "inset(100% 0 0 0)",
                 transform: "translateY(40px)",
@@ -416,7 +416,7 @@ export default function RandomGridTransition({
           ))}
 
           {showProgressBar && (
-            <div className="absolute bottom-0 z-20 flex w-full gap-4 p-8">
+            <div className="absolute bottom-0 z-20 flex w-full gap-4 p-8 pb-[max(2rem,env(safe-area-inset-bottom))]">
               {slides.map((_, i) => (
                 <div
                   key={i}
@@ -436,7 +436,7 @@ export default function RandomGridTransition({
       </section>
 
       {showOutro && (
-        <div className="grid h-screen place-items-center px-6 text-center">
+        <div className="grid h-dvh place-items-center px-6 text-center">
           <div className="flex flex-col items-center gap-4">
             <span
               className="text-xs tracking-[0.3em] opacity-40"

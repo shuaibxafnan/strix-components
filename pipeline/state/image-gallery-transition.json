@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "thumbnail-crossfade-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed image-gallery-transition -> thumbnail-crossfade-gallery; frame: none (already min-h-screen full-bleed, w-screen -> w-full to avoid overflow); no variants; responsive: already ok; kept next/font fonts and fixed grain overlay",
-  "updatedAt": "2026-11-01T08:33:05.596Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.077Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/thumbnail-crossfade-gallery/thumbnail-crossfade-gallery.jsx",
+    "metaKey": "components/cards-galleries/thumbnail-crossfade-gallery/thumbnail-crossfade-gallery.json",
+    "codeSha256": "d6ed0412c3b3d9bd4587aa553b91350adb664fc828428689962baac86e6ce106",
+    "codeFile": "thumbnail-crossfade-gallery.jsx",
+    "publishedAt": "2026-11-10T17:54:58.605Z",
+    "metaHash": "6a1f88215c2040ed240e7db605abd86412a115357540cba53b1c6f6e5a0a423a"
+  }
 }

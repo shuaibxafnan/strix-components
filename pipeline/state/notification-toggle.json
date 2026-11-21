@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "notification-toggle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders. Added frame (w-full h-screen flex center) and className. Added timeout ref with unmount cleanup. Inline style block kept for switch pseudo-elements. Centering may shift if switchWidth changes.",
-  "updatedAt": "2026-11-01T10:15:56.262Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T18:41:06.633Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/notification-toggle/notification-toggle.jsx",
+    "metaKey": "components/ui-elements/notification-toggle/notification-toggle.json",
+    "codeSha256": "70f58321538f757042d1ba5ebdc14c98bba15cdaab997fab9b9d1960d9c7a13d",
+    "codeFile": "notification-toggle.jsx",
+    "publishedAt": "2026-11-14T18:09:06.722Z",
+    "metaHash": "c401901559f6a04e83b4653bd95417c053528dec82e665a818a19255650283ab"
+  }
 }

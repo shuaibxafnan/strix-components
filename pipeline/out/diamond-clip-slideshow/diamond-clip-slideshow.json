@@ -1,0 +1,285 @@
+{
+  "slug": "diamond-clip-slideshow",
+  "name": "Diamond Clip Slideshow",
+  "category": "sliders-carousels",
+  "isReactBits": false,
+  "description": "Full-screen image slideshow where each slide collapses into a diamond clip shape and slides diagonally away while the next one arrives. The headline, a short caption and an outlined link sit at the bottom left, round arrow buttons sit at the bottom right, and a progress counter runs along the top right.",
+  "contents": [
+    "Slides with a background image, a sentence case two-row headline with italic and regular serif accent words, a short caption and an outlined pill link with an arrow",
+    "Counter with a progress line at the top right",
+    "Round previous and next arrow buttons at the bottom right"
+  ],
+  "behavior": [
+    "Slide change animates a diamond clip-path collapse, diagonal slide with image parallax and staggered text",
+    "Headline rows and the caption slide in with a stagger and the link fades in",
+    "Link and arrow buttons fill on hover",
+    "Counter progress line grows with the current slide",
+    "Arrow keys navigate, optional wheel navigation and autoplay"
+  ],
+  "props": [
+    {
+      "name": "slides",
+      "type": "{image,rows:{text,style}[][],caption,linkLabel,linkHref}[]",
+      "default": "4 sample slides"
+    },
+    {
+      "name": "bgColor",
+      "type": "string",
+      "default": "#000"
+    },
+    {
+      "name": "textColor",
+      "type": "string",
+      "default": "#fff"
+    },
+    {
+      "name": "frameColor",
+      "type": "string",
+      "default": "#ff5ba4"
+    },
+    {
+      "name": "prevLabel",
+      "type": "string",
+      "default": "Previous slide"
+    },
+    {
+      "name": "nextLabel",
+      "type": "string",
+      "default": "Next slide"
+    },
+    {
+      "name": "showNav",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "showIndex",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "clipInitial",
+      "type": "string",
+      "default": "polygon(0% 0%, 100% 0%, 100% 100%, 0% 100%)"
+    },
+    {
+      "name": "clipFinal",
+      "type": "string",
+      "default": "polygon(50% 10%, 60% 50%, 50% 90%, 40% 50%)"
+    },
+    {
+      "name": "clipFinalMobile",
+      "type": "string",
+      "default": "polygon(50% 31%, 90% 50%, 50% 69%, 10% 50%)"
+    },
+    {
+      "name": "mobileBreakpoint",
+      "type": "number",
+      "default": 768
+    },
+    {
+      "name": "clipOutDuration",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "clipOutEase",
+      "type": "string",
+      "default": "expo"
+    },
+    {
+      "name": "clipInDuration",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "clipInEase",
+      "type": "string",
+      "default": "expo.inOut"
+    },
+    {
+      "name": "clipInDelay",
+      "type": "number",
+      "default": 0.9
+    },
+    {
+      "name": "slideOutDuration",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "slideOutEase",
+      "type": "string",
+      "default": "expo.inOut"
+    },
+    {
+      "name": "slideOutDelay",
+      "type": "number",
+      "default": 0.4
+    },
+    {
+      "name": "slideInDuration",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "slideInEase",
+      "type": "string",
+      "default": "expo"
+    },
+    {
+      "name": "slideInDelay",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "textOutDuration",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "textOutEase",
+      "type": "string",
+      "default": "power3"
+    },
+    {
+      "name": "textInDuration",
+      "type": "number",
+      "default": 0.7
+    },
+    {
+      "name": "textInEase",
+      "type": "string",
+      "default": "power3.inOut"
+    },
+    {
+      "name": "textInDelay",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "textStagger",
+      "type": "number",
+      "default": 0.1
+    },
+    {
+      "name": "linkFadeDuration",
+      "type": "number",
+      "default": 0.2
+    },
+    {
+      "name": "linkFadeDelay",
+      "type": "number",
+      "default": 1.3
+    },
+    {
+      "name": "imgParallax",
+      "type": "number",
+      "default": 100
+    },
+    {
+      "name": "autoplay",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "autoplayDelay",
+      "type": "number",
+      "default": 5000
+    },
+    {
+      "name": "enableKeyboard",
+      "type": "boolean",
+      "default": true
+    },
+    {
+      "name": "enableWheel",
+      "type": "boolean",
+      "default": false
+    },
+    {
+      "name": "headlineSize",
+      "type": "string",
+      "default": "clamp(2.25rem,6vw,5.5rem)"
+    },
+    {
+      "name": "accentSize",
+      "type": "string",
+      "default": "clamp(2.5rem,7.5vw,6.75rem)"
+    },
+    {
+      "name": "serifFamily",
+      "type": "string",
+      "default": "'Instrument Serif', Georgia, serif"
+    },
+    {
+      "name": "sansFamily",
+      "type": "string",
+      "default": "'Geist', system-ui, sans-serif"
+    },
+    {
+      "name": "fontUrl",
+      "type": "string",
+      "default": "Google Fonts stylesheet URL for Instrument Serif and Geist"
+    },
+    {
+      "name": "height",
+      "type": "string",
+      "default": "100vh"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
+  ],
+  "editableByProps": [
+    "Slides, images, headline rows with emphasis styles, captions, link labels and hrefs",
+    "Background, text and accent colors, button labels and visibility of nav and counter",
+    "Diamond clip shapes, durations, easings, parallax and stagger",
+    "Autoplay, keyboard and wheel input, headline sizes, fonts and height"
+  ],
+  "needsCodeEdit": [
+    {
+      "change": "Change arrow button icons",
+      "where": "The two svg elements inside the showNav block"
+    },
+    {
+      "change": "Move the headline, link or buttons",
+      "where": "figcaption classes on each slide and the absolute positioned nav and counter divs in the overlay"
+    },
+    {
+      "change": "Change the link or button shape",
+      "where": "rounded-full classes on the link and in the circleBtn constant"
+    }
+  ],
+  "fixed": [
+    "Loads gsap through a dynamic import and listens for keydown on window while mounted, removed on unmount",
+    "Slide height defaults to 100vh and the component fills the full width",
+    "Headline rows do not wrap, so very long lines can clip on narrow screens",
+    "Headline, caption and link are anchored to the bottom left and the arrow buttons to the bottom right, both at 9vh from the bottom on desktop",
+    "Appends a Google Fonts link for Instrument Serif and Geist",
+    "Below mobileBreakpoint the clip shapes switch to their Mobile props, which are sized for a portrait screen so the shape keeps natural proportions"
+  ],
+  "mood": [
+    "editorial",
+    "bold",
+    "dramatic",
+    "modern"
+  ],
+  "industries": [
+    "fashion",
+    "photography",
+    "travel",
+    "agency",
+    "art"
+  ],
+  "sections": [
+    "hero",
+    "gallery",
+    "portfolio"
+  ],
+  "dependencies": [
+    "gsap"
+  ]
+}

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "dither",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Needs WebGL2; parent needs height; window pointer listeners; honors reduced motion; pauses offscreen; DPR capped 2; ditherMode 8 variants default bayer.",
-  "updatedAt": "2026-11-01T06:17:39.553Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:30.597Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/dither/dither.jsx",
+    "metaKey": "components/backgrounds-3d/dither/dither.json",
+    "codeSha256": "57540da6d401f78942900eb6c85269e8a836d442c4fad45b18cb896f3fd90a2b",
+    "publishedAt": "2026-11-07T17:48:53.970Z",
+    "codeFile": "dither.jsx",
+    "metaHash": "c6351bf6dcd01a35ba51bc04bdf03a969eaa0c085e232eeb59f04e748f5e6c48"
+  }
 }

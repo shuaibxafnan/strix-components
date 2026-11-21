@@ -6,7 +6,7 @@
   "bitsFolder": null,
   "slug": "atelier-studio-page",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 1,
   "comments": [
     {
@@ -15,6 +15,15 @@
     }
   ],
   "note": "Retry: all 51 props listed in JSON; listeners paired with removers in effect cleanup. Gates passed.",
-  "updatedAt": "2026-10-31T19:42:13.357Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.456Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/atelier-studio-page/atelier-studio-page.jsx",
+    "metaKey": "components/scroll-section-layouts/atelier-studio-page/atelier-studio-page.json",
+    "codeSha256": "15e7b1aaff9e11170d05c4a8345b4fa5baad23b517e22ef8f4a5c21318cd8018",
+    "publishedAt": "2026-11-08T10:04:48.454Z",
+    "codeFile": "atelier-studio-page.jsx",
+    "metaHash": "4f2c0a906288ed5eed41781b855a68650091b67730ae42db6b653c6ee1971cf7"
+  }
 }

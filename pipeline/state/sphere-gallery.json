@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "sphere-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Hammer.js CDN loader replaced by dynamic import of hammerjs npm. No frame, no variants. Kept touch-none, DOM-built enlarged image, uncleaned click timeouts.",
-  "updatedAt": "2026-11-01T13:08:19.683Z",
+  "updatedAt": "2026-11-14T11:58:03.814Z",
   "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
 }

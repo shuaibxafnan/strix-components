@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "favorite-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gsap via dynamic import replacing CDN loader; click listener and timeout now cleaned on unmount; removed mounted state, empty comments, invalid height-[119px] class; added className. Frame is root div wrapping button (deviation, fixed). Toggle state in DOM classes (fixed). No variants.",
-  "updatedAt": "2026-11-01T06:52:58.649Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.784Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/favorite-button/favorite-button.jsx",
+    "metaKey": "components/ui-elements/favorite-button/favorite-button.json",
+    "codeSha256": "23df05d4dc1e0902631f6724a4376a54f7fcfcaf6e9786a9f1bfc0dec4035427",
+    "codeFile": "favorite-button.jsx",
+    "publishedAt": "2026-11-10T17:38:51.740Z",
+    "metaHash": "3c8e87b4b781028682ff12546c432069e6e0fbf021d350c66da01178323ed841"
+  }
 }

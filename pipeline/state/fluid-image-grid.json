@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "fluid-image-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed component to FluidImageGrid. Removed demo header label, canvas id, Poppins class. CDN imports replaced with three and @fancyapps/ui packages. accentColor now hex. Added backgroundColor, hintText, className. No frame change, no variants.",
-  "updatedAt": "2026-11-01T07:12:54.246Z",
+  "updatedAt": "2026-11-14T10:50:44.465Z",
   "gateOutput": "gates passed"
 }

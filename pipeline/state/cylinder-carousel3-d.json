@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "cylinder-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "cylinder-carousel3-d -> cylinder-carousel. pageBgColor class became bgColor hex prop; added tipColor, imageAlt, className. Removed unused containerRef. No frame; no variants. Non-passive touchmove on body kept; 468px drag track and 120px drag zone in fixed/needsCodeEdit.",
-  "updatedAt": "2026-11-01T06:07:55.521Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.433Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/cylinder-carousel/cylinder-carousel.jsx",
+    "metaKey": "components/sliders-carousels/cylinder-carousel/cylinder-carousel.json",
+    "codeSha256": "dc0e4a34da649ec4e73b08704f49e10be8f56def5e0ceb78feb11159e4cd35bc",
+    "codeFile": "cylinder-carousel.jsx",
+    "publishedAt": "2026-11-14T08:49:53.016Z",
+    "metaHash": "e44ed228d807dffa8b458efd736015edc401830d7568b83fe23f6b7bae1a618e"
+  }
 }

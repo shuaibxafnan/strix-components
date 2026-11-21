@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fan-card-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed from aero-deck. Removed isMounted state and hidden placeholder; className prop; empty placeholders removed. Agent could not run gates.",
-  "updatedAt": "2026-10-31T19:47:32.710Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:46.507Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/fan-card-carousel/fan-card-carousel.jsx",
+    "metaKey": "components/sliders-carousels/fan-card-carousel/fan-card-carousel.json",
+    "codeSha256": "f56cde71f199bbb5bd3e243af906668267db844d11f744656bb0a8673b66cc7d",
+    "codeFile": "fan-card-carousel.jsx",
+    "publishedAt": "2026-11-12T16:35:31.898Z",
+    "metaHash": "8f274df25ff78225333a0c143c798ced5fda7a93fba21caac8a4546dac4436ad"
+  }
 }

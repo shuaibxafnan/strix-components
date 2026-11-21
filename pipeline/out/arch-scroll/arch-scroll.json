@@ -3,16 +3,20 @@
     "name": "Arch Scroll",
     "category": "scroll-section-layouts",
     "isReactBits": false,
-    "description": "Pinned scroll showcase where text sections scroll on the left while images reveal one by one on the right, with the page background shifting color between sections.",
+    "description": "Editorial scroll showcase with a sticky arch shaped image on the left that wipes from one photo to the next while text sections scroll on the right. The page background shifts color between sections and a segmented progress bar with a live counter tracks position.",
     "contents": [
-        "Sections list, each with title, description, colored link button with leaf icon",
-        "Pinned image column with one image frame per section"
+        "Sections list, each with a title with italic last word, description and an accent colored arrow link",
+        "Sticky arch frame with one stacked photo per section and a thin outline arch behind it",
+        "Counter and segmented progress bar under the arch"
     ],
     "behavior": [
         "Smooth scrolling through Lenis",
-        "Images reveal by clip-path wipe from bottom while the image position shifts",
+        "Photos reveal by a bottom up clip-path wipe while the incoming photo settles from a slight zoom and the image position shifts",
         "Page body background animates between section colors",
-        "Desktop pins the image column, screens 768px and below stack text and image per section with a parallax shift"
+        "Counter and progress segments follow scroll progress",
+        "Text blocks rise and fade in as each section enters the viewport",
+        "Arrow chip rotates on link hover",
+        "Screens 768px and below stack the arch photo above each text block, with a parallax shift on the photo and no progress bar"
     ],
     "props": [
         {
@@ -40,19 +44,43 @@
             "default": "#121212"
         },
         {
+            "name": "displayFont",
+            "type": "string",
+            "default": "'Fraunces', Georgia, serif"
+        },
+        {
+            "name": "bodyFont",
+            "type": "string",
+            "default": "'Hanken Grotesk', system-ui, sans-serif"
+        },
+        {
+            "name": "fontUrl",
+            "type": "string",
+            "default": "Google Fonts stylesheet URL for Fraunces and Hanken Grotesk"
+        },
+        {
             "name": "className",
             "type": "string",
             "default": ""
         }
     ],
     "editableByProps": [
-        "Number of sections, all text, links, images and button colors",
-        "Page background colors and text color"
+        "Number of sections, all text, links, images and accent colors",
+        "Page background colors and text color",
+        "Heading and body fonts and the font stylesheet"
     ],
     "needsCodeEdit": [
         {
+            "change": "Change the frame shape from an arch to a rectangle",
+            "where": "rounded-t-full classes on the frame div and the outline div"
+        },
+        {
             "change": "Reveal images from top or sideways instead of bottom",
             "where": "CLIP_CLOSED constant and the clipPath tween in the min-width 769px block"
+        },
+        {
+            "change": "Swap the image column to the right",
+            "where": "Order of the pin div and the text column div inside data-arch main"
         },
         {
             "change": "Disable smooth scrolling",
@@ -61,23 +89,23 @@
         {
             "change": "Animate a wrapper background instead of the page body",
             "where": "The 'body' targets in the fromTo calls and the document.body.style lines"
-        },
-        {
-            "change": "Swap image column to the left",
-            "where": "Order of the two column divs inside data-arch main"
         }
     ],
     "fixed": [
         "Needs one background color fewer than the number of sections, extra colors are ignored",
         "Changes the page body background while mounted and resets it on unmount",
         "Takes over page scrolling with Lenis, so it should be the only smooth scroll on the page",
-        "Image column is pinned and stacked in a fixed 400px frame on desktop",
-        "Includes 30vh spacers above and below the showcase to give the pin scroll room"
+        "Image column is sticky with a frame of 68vh height capped at 620px and 480px width on desktop",
+        "Each desktop text block is one viewport tall, which sets the scroll distance per photo",
+        "Photos are cropped to a portrait ratio, so landscape images lose their sides",
+        "Appends a Google Fonts link for Fraunces and Hanken Grotesk",
+        "Includes 20vh spacers above and below the showcase"
     ],
     "mood": [
         "editorial",
         "calm",
-        "modern"
+        "modern",
+        "architectural"
     ],
     "industries": [
         "architecture",

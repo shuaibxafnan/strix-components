@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "lightbox-carousel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed empty comment placeholders. Kept w-full h-screen root, merged className (fixed). Added className, overlayColor, closeColor, expandedAlt, per-item alt, aria-label on cards, max-w-full on ring. style jsx global changed to plain style tag. No variants, responsive ok.",
-  "updatedAt": "2026-11-01T09:20:13.269Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T10:52:19.177Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/lightbox-carousel/lightbox-carousel.jsx",
+    "metaKey": "components/sliders-carousels/lightbox-carousel/lightbox-carousel.json",
+    "codeSha256": "de3b59816003491cc7d9d07a3804f29de39020db91aa7d701bbde9c0af024b05",
+    "codeFile": "lightbox-carousel.jsx",
+    "publishedAt": "2026-11-14T10:20:41.963Z",
+    "metaHash": "fe4cb0bcdf5a32e5cb0ac0e817e4d6f01ec4b68cc1db4414ae659ce77a66780c"
+  }
 }

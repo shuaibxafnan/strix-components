@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "glitch-image",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed glitch-effect -> glitch-image. Frame kept (already present). Variants: none. Responsive: canvas scales to container, max-w-full. Added loadingText and className props.",
-  "updatedAt": "2026-11-01T07:43:41.542Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-14T11:34:50.253Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/glitch-image/glitch-image.jsx",
+    "metaKey": "components/ui-elements/glitch-image/glitch-image.json",
+    "codeSha256": "fc1e202ce9bae80262635d98b3299059d5590ed032d290eb093d7f5cd2323571",
+    "codeFile": "glitch-image.jsx",
+    "publishedAt": "2026-11-14T11:34:49.325Z",
+    "metaHash": "703922e7dda34f75b57b80831b5980a30217dc1d1c56834cec163ea556cfc47a"
+  }
 }

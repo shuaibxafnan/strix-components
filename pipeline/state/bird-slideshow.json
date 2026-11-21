@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "thumb-strip-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "bird-slideshow -> thumb-strip-slideshow. No removals. Kept Archivo font links. No frame (full-viewport slider). No variants.",
-  "updatedAt": "2026-10-31T20:01:16.790Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:32:18.848Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/thumb-strip-slideshow/thumb-strip-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/thumb-strip-slideshow/thumb-strip-slideshow.json",
+    "codeSha256": "4e3627916a40d448d0e239a533ddb3a96886d5ea022ff24a4014f15e0e79f6fd",
+    "codeFile": "thumb-strip-slideshow.jsx",
+    "publishedAt": "2026-11-10T12:30:42.708Z",
+    "metaHash": "796d37900a350a730b78a49286973601c8abb234d93ae977371aae99164a2f19"
+  }
 }

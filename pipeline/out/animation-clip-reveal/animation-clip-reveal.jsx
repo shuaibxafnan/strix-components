@@ -79,7 +79,7 @@ export default function AnimationClipReveal({
   centerVideoSrcs = [FLOWER_VIDEO, FLOWER_VIDEO, FLOWER_VIDEO],
   centerVideoPoster = unsplash("1749330513873-09ffa91b0aae", 800, 536),
   secondImgSrc = unsplash("1778789172736-e8ba37c71124", 800, 536),
-  thirdImgSrc = "https://interactive-examples.mdn.mozilla.net/media/cc0-images/painted-hand-298-332.jpg",
+  thirdImgSrc = unsplash("1533387520709-752d83de3630", 800, 536),
   leftColumnSets = DEFAULT_LEFT_COLUMN_SETS,
   leftLoopRepeats = 2,
   rightImageSet = trio(unsplash("1634325232058-e7b8f80cc20b", 356, 482)),

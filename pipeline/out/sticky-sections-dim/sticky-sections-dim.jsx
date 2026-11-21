@@ -8,44 +8,44 @@ const IMG = (n) =>
 const DEFAULT_SECTIONS = [
   {
     image: IMG("blue"),
-    titleLead: "The",
-    title: "Algorithm",
-    text: "The algorithm's workings are shrouded in complexity, and its decision-making processes are inscrutable to the general populace.",
+    titleLead: "Visual",
+    title: "Identity",
+    text: "Brand systems.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("red"),
-    titleLead: "The",
-    title: "Dogma",
-    text: "The digital gospel etched into the very code of the algorithmic society, served as the bedrock of the cognitive regime.",
+    titleLead: "Digital",
+    title: "Products",
+    text: "Web and mobile.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("purple"),
-    titleLead: "The",
-    title: "Architects",
-    text: "The elusive entities, lacking human form, operate in the shadows, skillfully shaping societal norms through the complex interplay of algorithms and dogmas.",
+    titleLead: "Motion",
+    title: "Design",
+    text: "Stories in movement.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("green"),
-    titleLead: "The",
-    title: "Wasteland",
-    text: "This overlooked realm, a consequence of algorithmic judgments, is a haunting landscape filled with the echoes of untold stories and uncharted thoughts.",
+    titleLead: "Editorial",
+    title: "Layouts",
+    text: "Print and screen.",
     cardColor: "bg-neutral-800",
   },
   {
     image: IMG("black"),
-    titleLead: "The",
-    title: "Narrative",
-    text: "The narrative unfolds as the omnipresent thread weaving through the fabric of the algorithmic society.",
+    titleLead: "Spatial",
+    title: "Concepts",
+    text: "Ideas given form.",
     cardColor: "bg-neutral-900",
   },
   {
     image: IMG("dblue"),
-    titleLead: "The",
-    title: "Opulence",
-    text: "Opulence epitomizes the cognitive elite's wealth in the algorithmic society, where opulent thoughts and experiences shape the societal narrative.",
+    titleLead: "Creative",
+    title: "Direction",
+    text: "From vision to launch.",
     cardColor: "bg-neutral-800",
   },
 ];
@@ -69,16 +69,17 @@ const pad = (n) => String(n).padStart(2, "0");
 
 export default function StickySectionsDim({
   sections = DEFAULT_SECTIONS,
-  heroTitleLead = "The",
-  heroTitle = "Denizens",
-  heroDescription = "As data conglomerates reveled in the opulence of cognitive wealth, a silent underclass manifested, condemned to the digital periphery.",
-  outro = "Lost in perpetual dependency, inhabitants of the Synthetic Era found solace in cryptic simulations, where pain ebbed and cognitive loads momentarily lightened.",
+  heroTitleLead = "Selected",
+  heroTitle = "Work",
+  heroDescription = "Recent projects.",
+  outro = "Let's build something together.",
   fontFamily = "DM Sans",
   fontFaces = DEFAULT_FONT_FACES,
   className = "",
   backgroundColor = "bg-black",
   textColor = "text-white",
-  loaderColor = "bg-white/60",
+  loaderBackground = "bg-black",
+  loaderColor = "border-t-white",
   cardRadius = "rounded-md",
   imageSize = "h-[50%]",
   stickyOffset = 0,
@@ -263,11 +264,11 @@ export default function StickySectionsDim({
       {showLoader ? (
         <div
           aria-hidden="true"
-          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${backgroundColor} ${ready ? "invisible opacity-0" : "visible opacity-100"
+          className={`fixed inset-0 z-[5000] grid place-items-center transition-all duration-300 ${loaderBackground} ${ready ? "invisible opacity-0" : "visible opacity-100"
             }`}
         >
           <div
-            className={`h-[60px] w-[60px] animate-pulse rounded-full ${loaderColor}`}
+            className={`h-10 w-10 animate-spin rounded-full border-2 border-white/20 ${loaderColor}`}
           />
         </div>
       ) : null}
@@ -318,7 +319,7 @@ export default function StickySectionsDim({
         ))}
       </div>
 
-      <section className="flex flex-col items-center justify-center px-6 pb-[30vh] pt-[50vh]">
+      <section className="flex min-h-screen flex-col items-center justify-center px-6">
         <p className="m-0 max-w-[900px] text-[clamp(1.5rem,5vw,3rem)] font-medium leading-[1.2] tracking-[-0.02em]">
           {outro}
         </p>

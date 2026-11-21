@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "drag-trail-scatter",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Source already compliant; comment-stripped only. Title default Marlow Vance is a prop. Body cursor change while dragging reset on release/unmount (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:24:33.319Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:47.378Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/drag-trail-scatter/drag-trail-scatter.jsx",
+    "metaKey": "components/cursor-effects/drag-trail-scatter/drag-trail-scatter.json",
+    "codeSha256": "dd4e7260778b7d2929ab68b50d94a4bfc9a0887e682af158d5fb00af98137694",
+    "codeFile": "drag-trail-scatter.jsx",
+    "publishedAt": "2026-11-12T15:46:19.748Z",
+    "metaHash": "9c18442dfffcf6d8248488a2c8d89df92ad345de2173ea0e3076ad4d074ba92c"
+  }
 }

@@ -1,0 +1,24 @@
+{
+  "sourceSlug": "diamond-clip-slideshow",
+  "sourcePath": "src/app/components/DiamondClipSlideshow.jsx",
+  "sourceHash": "582c0d107a91964db8c2cc10458c3a7a842091d06ffe40bb207f5abc156ff701",
+  "isReactBits": false,
+  "bitsFolder": null,
+  "slug": "diamond-clip-slideshow",
+  "nameLocked": true,
+  "status": "published",
+  "attempt": 0,
+  "comments": [],
+  "note": "No rename. Gates passed, warning: style tag without template literal. CDN gsap replaced with npm dynamic import. Title default Mooz to Featured. Wheel timer cleared on unmount. No frame, no variants.",
+  "updatedAt": "2026-11-10T14:08:17.511Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/diamond-clip-slideshow/diamond-clip-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/diamond-clip-slideshow/diamond-clip-slideshow.json",
+    "codeSha256": "8c5227d6ef867cbe0d4e4011fa21157007d7f918660ca1558fdb4105c4c52d58",
+    "codeFile": "diamond-clip-slideshow.jsx",
+    "publishedAt": "2026-11-10T14:06:57.066Z",
+    "metaHash": "ebca68b3cc753aa4319b292993e12d192543b83bff4b30014ded6e2cc2c8f83e"
+  }
+}

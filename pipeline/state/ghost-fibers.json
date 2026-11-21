@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "ghost-fibers",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No variants, no deps. Needs WebGL2 and parent height. JSX unchanged.",
-  "updatedAt": "2026-11-01T07:27:14.393Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:32.601Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/ghost-fibers/ghost-fibers.jsx",
+    "metaKey": "components/backgrounds-3d/ghost-fibers/ghost-fibers.json",
+    "codeSha256": "6da066e6fe8f0b775d6f318e16b1d42dab6a68edf35e201b2e46ec5ec6688558",
+    "publishedAt": "2026-11-07T17:59:21.513Z",
+    "codeFile": "ghost-fibers.jsx",
+    "metaHash": "8558782a17c9dca1183ccecfdd3f967c78374121d029e2b0bcbff2c28a64f6c6"
+  }
 }

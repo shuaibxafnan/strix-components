@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "chevron-reel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed header/props comment block; className prop. Renders only after mount; Lenis takes over scroll (includeLenis default true). Gates passed.",
-  "updatedAt": "2026-11-01T05:01:27.846Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T14:19:05.694Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/chevron-reel/chevron-reel.jsx",
+    "metaKey": "components/backgrounds-3d/chevron-reel/chevron-reel.json",
+    "codeSha256": "a67958c6f569a7ec0822fd7a13cf2f6988994c88bc0f1327d9dbf7ec2d89e7c9",
+    "publishedAt": "2026-11-08T18:47:54.344Z",
+    "codeFile": "chevron-reel.jsx",
+    "metaHash": "77d071b03ac34bcf75c58e49108503097b22395ac9be9fc8683d675dab037695"
+  }
 }

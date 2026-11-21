@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "falling-text-gravity",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "gsap, ScrollTrigger, SplitText, Physics2DPlugin via dynamic npm import replacing CDN injection; headlines moved to lines prop; textColor now inline color value; added className; responsive headline sizes and px-4. 350vh min-height kept (fixed). No frame, no variants.",
-  "updatedAt": "2026-11-01T06:49:49.542Z",
+  "updatedAt": "2026-11-14T18:04:24.215Z",
   "gateOutput": "gates passed"
 }

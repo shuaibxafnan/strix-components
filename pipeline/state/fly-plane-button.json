@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fly-plane-button",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Export renamed to FlyPlaneButton. Removed unused getVar. Frame added with className. Unmount cleanup added. No variants.",
-  "updatedAt": "2026-11-01T07:14:08.439Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.849Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/fly-plane-button/fly-plane-button.jsx",
+    "metaKey": "components/ui-elements/fly-plane-button/fly-plane-button.json",
+    "codeSha256": "4b1ea08949a25938f916b9218b517b69573184eff2df1e5faf01c7c516d10f85",
+    "codeFile": "fly-plane-button.jsx",
+    "publishedAt": "2026-11-10T17:39:36.452Z",
+    "metaHash": "93e20f720f3398376a738f2bd4b83edbd844cdcde75c895ab161ee42bd149032"
+  }
 }

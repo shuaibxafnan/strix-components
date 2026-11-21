@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "sticky-sections-stack",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. CDN loader replaced with dynamic imports of gsap, ScrollTrigger, lenis; lenisUrl, fontFamily, fontFaces props removed; hero header and outro copy removed as demo copy; className prop and item.alt added. Gates passed; warning: image-preload once listeners have no removeEventListener. Open question: font rule conflict between hard rules and template section 1 item 5.",
-  "updatedAt": "2026-11-01T13:56:32.135Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:37:04.197Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-stack/sticky-sections-stack.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-stack/sticky-sections-stack.json",
+    "codeSha256": "f826649374dba32ed30f58e2f02ac87ad79cdf984b5e6bd52ea5dc229a6502f5",
+    "codeFile": "sticky-sections-stack.jsx",
+    "publishedAt": "2026-11-14T11:13:25.299Z",
+    "metaHash": "2337112c09a7909f5c2bde58667d8c4eaaf5d9b3ad9aaabc9515f0cb07c8ab4a"
+  }
 }

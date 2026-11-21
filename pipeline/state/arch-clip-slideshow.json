@@ -1,0 +1,24 @@
+{
+  "sourceSlug": "arch-clip-slideshow",
+  "sourcePath": "src/app/components/ArchClipSlideshow.jsx",
+  "sourceHash": "f4bf024e81f1f46a1f6495691bd527c063f17e38236f0093d17e6f4694f94b99",
+  "isReactBits": false,
+  "bitsFolder": null,
+  "slug": "arch-clip-slideshow",
+  "nameLocked": true,
+  "status": "published",
+  "attempt": 0,
+  "comments": [],
+  "note": "No rename. Gates passed, warning: style tag without template literal. CDN gsap replaced with npm dynamic import. Removed Mooz title, title, showTitle props. Wheel timer cleared on unmount. Runtime untested. No frame, no variants.",
+  "updatedAt": "2026-11-10T14:08:17.382Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/arch-clip-slideshow/arch-clip-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/arch-clip-slideshow/arch-clip-slideshow.json",
+    "codeSha256": "e2aa25db45192094a9a87f294b3d659eb75a5feaf7bfd70364a9b3fc0bd1606a",
+    "codeFile": "arch-clip-slideshow.jsx",
+    "publishedAt": "2026-11-10T14:05:30.370Z",
+    "metaHash": "75b381c86530cd61692e9409d54bdefb843c1a1fa9cb7474dcc72d442f17de2f"
+  }
+}

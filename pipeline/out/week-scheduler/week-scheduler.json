@@ -3,64 +3,141 @@
     "name": "Week Scheduler",
     "category": "ui-elements",
     "isReactBits": false,
-    "description": "Weekly availability scheduler with a card per day, an on/off toggle that expands time slots, editable from/to times, and add and remove slot actions with animated transitions.",
+    "description": "Monochrome weekly availability scheduler, centered on every screen, with a card per day, an on/off toggle that expands time slots, editable from/to times, and add and remove slot actions with animated transitions.",
     "contents": [
-        "Heading with a row of weekday initial dots",
-        "One expandable card per day with index number, name and toggle",
+        "Heading with a row of weekday initial dots that fill in for enabled days, plus a subtitle",
+        "One expandable card per day with index number, name, slot count or closed label and toggle",
         "Time slot rows with From and To time inputs and a remove button",
         "Add slot button per day"
     ],
     "behavior": [
         "Toggling a day expands its card and creates a random starting slot if empty",
         "Slots can be added, edited and removed with a fade and slide out",
-        "Card background, border and shadow change when a day is enabled"
+        "Card background and border change when a day is enabled, and the toggle and weekday dot invert to white",
+        "Weekday dots at the top fill white for each enabled day",
+        "Day header is a single keyboard accessible button with aria-expanded",
+        "Layout is centered horizontally and vertically and adapts from small phones to large desktops"
     ],
     "props": [
-        {"name": "days", "type": "string[]", "default": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]},
-        {"name": "cardWidth", "type": "string", "default": "min(480px, 94vw)"},
-        {"name": "cardBorderRadius", "type": "string", "default": "16px"},
-        {"name": "cardGap", "type": "string", "default": "10px"},
-        {"name": "backgroundColor", "type": "string", "default": "#0c0c0c"},
-        {"name": "cardBackground", "type": "string", "default": "#141414"},
-        {"name": "cardBorder", "type": "string", "default": "rgba(255,255,255,0.07)"},
-        {"name": "cardExpandedBg", "type": "string", "default": "#161616"},
-        {"name": "accentColor", "type": "string", "default": "#c9a96e"},
-        {"name": "toggleOnColor", "type": "string", "default": "#c9a96e"},
-        {"name": "toggleOffColor", "type": "string", "default": "rgba(255,255,255,0.1)"},
-        {"name": "inputBackground", "type": "string", "default": "#1c1c1c"},
-        {"name": "inputBorder", "type": "string", "default": "rgba(255,255,255,0.08)"},
-        {"name": "addBtnBg", "type": "string", "default": "rgba(255,255,255,0.04)"},
-        {"name": "addBtnBorder", "type": "string", "default": "rgba(255,255,255,0.08)"},
-        {"name": "removeColor", "type": "string", "default": "rgba(255,255,255,0.2)"},
-        {"name": "bodyFont", "type": "string", "default": "'DM Sans', system-ui, sans-serif"},
-        {"name": "dayFont", "type": "string", "default": "'Cormorant Garamond', Georgia, serif"},
-        {"name": "daySize", "type": "string", "default": "1.4rem"},
-        {"name": "titleColor", "type": "string", "default": "#f0ece4"},
-        {"name": "dayColor", "type": "string", "default": "#f0ece4"},
-        {"name": "title", "type": "string", "default": "Schedule"},
-        {"name": "dayInitials", "type": "string[]", "default": ["M","T","W","T","F","S","S"]},
-        {"name": "fromLabel", "type": "string", "default": "From"},
-        {"name": "toLabel", "type": "string", "default": "To"},
-        {"name": "addLabel", "type": "string", "default": "Add slot"},
-        {"name": "removeLabel", "type": "string", "default": "Remove slot"},
-        {"name": "className", "type": "string", "default": ""}
+        {
+            "name": "days",
+            "type": "string[]",
+            "default": [
+                "Monday",
+                "Tuesday",
+                "Wednesday",
+                "Thursday",
+                "Friday",
+                "Saturday",
+                "Sunday"
+            ]
+        },
+        {
+            "name": "dayInitials",
+            "type": "string[]",
+            "default": [
+                "M",
+                "T",
+                "W",
+                "T",
+                "F",
+                "S",
+                "S"
+            ]
+        },
+        {
+            "name": "title",
+            "type": "string",
+            "default": "Schedule"
+        },
+        {
+            "name": "subtitle",
+            "type": "string",
+            "default": "Set the hours you are available each day"
+        },
+        {
+            "name": "closedLabel",
+            "type": "string",
+            "default": "Closed"
+        },
+        {
+            "name": "slotSingular",
+            "type": "string",
+            "default": "slot"
+        },
+        {
+            "name": "slotPlural",
+            "type": "string",
+            "default": "slots"
+        },
+        {
+            "name": "fromLabel",
+            "type": "string",
+            "default": "From"
+        },
+        {
+            "name": "toLabel",
+            "type": "string",
+            "default": "To"
+        },
+        {
+            "name": "addLabel",
+            "type": "string",
+            "default": "Add slot"
+        },
+        {
+            "name": "removeLabel",
+            "type": "string",
+            "default": "Remove slot"
+        },
+        {
+            "name": "className",
+            "type": "string",
+            "default": ""
+        }
     ],
     "editableByProps": [
-        "Day names, heading, weekday initials and all button and label text",
-        "Card, input, toggle and accent colors, fonts, card width, radius and gap"
+        "Day names, weekday initials, heading, subtitle and all button and label text",
+        "Extra classes on the root wrapper through className"
     ],
     "needsCodeEdit": [
-        {"change": "Change the range of random starting times", "where": "randomTime and makeSlot functions"},
-        {"change": "Change the expand animation or maximum height", "where": ".ws-container rules in the style block"},
-        {"change": "Read the schedule out of the component", "where": "schedule state in WeekScheduler"}
+        {
+            "change": "Change the range of random starting times",
+            "where": "randomTime and makeSlot functions"
+        },
+        {
+            "change": "Change the expand animation duration",
+            "where": "grid-rows transition classes on the slot container"
+        },
+        {
+            "change": "Change colors, fonts, card width, radius or gap",
+            "where": "Tailwind classes in the component"
+        },
+        {
+            "change": "Read the schedule out of the component",
+            "where": "schedule state in WeekScheduler"
+        }
     ],
     "fixed": [
+        "Strictly black and white palette, with white at low opacity for borders and muted text",
         "Schedule state is internal and not exposed to the host",
-        "Imports Google Fonts Cormorant Garamond and DM Sans through the style block",
-        "Root has a minimum height of the viewport and paints the backgroundColor"
+        "Imports Google Fonts Cormorant Garamond and DM Sans through a single style block, the only non-Tailwind CSS",
+        "Root has a minimum height of the dynamic viewport and paints a black background"
     ],
-    "mood": ["elegant", "dark", "minimal"],
-    "industries": ["booking", "healthcare", "hospitality", "saas"],
-    "sections": ["other"],
+    "mood": [
+        "elegant",
+        "dark",
+        "minimal",
+        "monochrome"
+    ],
+    "industries": [
+        "booking",
+        "healthcare",
+        "hospitality",
+        "saas"
+    ],
+    "sections": [
+        "other"
+    ],
     "dependencies": []
 }

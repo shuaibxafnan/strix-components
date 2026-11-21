@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "rotating-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Category text-effects. Variants on effect prop. texts required; needs motion.",
-  "updatedAt": "2026-11-01T11:14:11.352Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.784Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/rotating-text/rotating-text.jsx",
+    "metaKey": "components/text-effects/rotating-text/rotating-text.json",
+    "codeSha256": "9d0717176de0570e8d05a89140f6e907215fd54021bffff0341e4d8469d4ff02",
+    "publishedAt": "2026-11-07T18:17:43.894Z",
+    "codeFile": "rotating-text.jsx",
+    "metaHash": "5ed4d7b623694ca790c4560daac656cec6fc0a372f072466b09006d450875300"
+  }
 }

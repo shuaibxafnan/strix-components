@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "full-screen-clip-morph",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Export renamed to FullScreenClipMorph. CDN gsap replaced with import, added as dependency. Unmount kill, className added, console.error removed. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:20:31.542Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T14:13:02.108Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/full-screen-clip-morph/full-screen-clip-morph.jsx",
+    "metaKey": "components/cards-galleries/full-screen-clip-morph/full-screen-clip-morph.json",
+    "codeSha256": "3be6211a9a3f194ef1b9ed0c31617a729d7c595db58c6169c0a3926f080ba0ef",
+    "codeFile": "full-screen-clip-morph.jsx",
+    "publishedAt": "2026-11-10T14:13:00.769Z",
+    "metaHash": "1f8d8334826d27e3268c43495de28e5a682754facb92fc020dad0bac472900d6"
+  }
 }

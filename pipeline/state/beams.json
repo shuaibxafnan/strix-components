@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "beams",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category backgrounds-3d. Needs WebGL2; fills parent; pointer listeners on window; lightMode needed on light pages. Gates passed.",
-  "updatedAt": "2026-10-31T19:57:33.224Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.891Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/beams/beams.jsx",
+    "metaKey": "components/backgrounds-3d/beams/beams.json",
+    "codeSha256": "7cec39ddd23b9ae14dfb1501ff7deb2166d27ef710b2e3fc9548e4a9e3b817ee",
+    "publishedAt": "2026-11-07T17:23:57.026Z",
+    "codeFile": "beams.jsx",
+    "metaHash": "225b74aa276c9e0d3ae1525dd2efc4b67fd248a17166b888776e209fc63e84b6"
+  }
 }

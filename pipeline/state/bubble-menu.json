@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "bubble-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category navigation-menus. No variants. Needs Tailwind and gsap; 900px breakpoint hardcoded; injects global style tag. Gates passed.",
-  "updatedAt": "2026-11-01T04:53:40.614Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.117Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/bubble-menu/bubble-menu.jsx",
+    "metaKey": "components/navigation-menus/bubble-menu/bubble-menu.json",
+    "codeSha256": "55c337438b4bfde5290265280cdd205b29d2664131f064402b5a65b464ee594f",
+    "publishedAt": "2026-11-07T17:25:46.929Z",
+    "codeFile": "bubble-menu.jsx",
+    "metaHash": "9706084ff0c5d95d29ccf315de39f6d416282e2facf214a2fc031df1cc67f30a"
+  }
 }

@@ -4,12 +4,21 @@
   "sourceHash": "6fb028f8fdc39374087351403697d05edf5540cb0d842c473579e4f0ff689661",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "sticky-sections-cards",
+  "slug": "sticky-sections-fade",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Lenis -> npm dynamic imports. Removed lenisUrl prop, Lenis fallback, console calls. className added. No frame, no variants. Kept fontFaces prop, hero, outro, loader overlay. Gate warning: addEventListener once without remove (preload listeners, as source).",
-  "updatedAt": "2026-11-01T13:28:32.579Z",
-  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
+  "updatedAt": "2026-11-15T13:34:40.661Z",
+  "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/sticky-sections-fade/sticky-sections-fade.jsx",
+    "metaKey": "components/scroll-section-layouts/sticky-sections-fade/sticky-sections-fade.json",
+    "codeSha256": "2cab90fe0c6f6854b0cb3f908adcb16756e95353c6851ac4d113646193f2f8dc",
+    "codeFile": "sticky-sections-fade.jsx",
+    "publishedAt": "2026-11-15T13:32:46.881Z",
+    "metaHash": "6cd111b8c7f7ae2e72f92f7f73b95865df97b7916fad50fde3de212c20525dce"
+  }
 }

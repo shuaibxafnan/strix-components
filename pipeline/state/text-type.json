@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "text-type",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category text-effects; dep gsap. No variants. Gates passed.",
-  "updatedAt": "2026-11-01T14:16:02.411Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:44.017Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/text-type/text-type.jsx",
+    "metaKey": "components/text-effects/text-type/text-type.json",
+    "codeSha256": "6ceba56816cebc4e5327fe6086f275bbbe29c1fd5bed4997e6549e8dda9d23c9",
+    "publishedAt": "2026-11-07T18:28:08.045Z",
+    "codeFile": "text-type.jsx",
+    "metaHash": "657dc723ff478cf970a94aec5ad7c18b73c84151b2a4d1d3e835474438779643"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "shape-grid",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSON only. Gates passed. Category backgrounds-3d. Variants from shape prop (8). Parent needs defined height.",
-  "updatedAt": "2026-11-01T11:45:10.868Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.728Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/shape-grid/shape-grid.jsx",
+    "metaKey": "components/backgrounds-3d/shape-grid/shape-grid.json",
+    "codeSha256": "a5c364415006e6c3bb2be9c9c8e4f764d779765568a0d5a06ce7c13e126139c4",
+    "publishedAt": "2026-11-07T18:21:30.144Z",
+    "codeFile": "shape-grid.jsx",
+    "metaHash": "0a5182c118e33b8418d891125298cc68faf0adbab5964f622e98e0277afd2bdb"
+  }
 }

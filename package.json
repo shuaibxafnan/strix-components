@@ -9,18 +9,34 @@
     "lint": "eslint"
   },
   "dependencies": {
+    "@fancyapps/ui": "^6.1.15",
     "@gsap/react": "^2.1.2",
+    "@hugeicons/core-free-icons": "^4.4.0",
+    "@hugeicons/react": "^1.1.10",
     "@lottiefiles/dotlottie-web": "^0.74.0",
     "@react-three/drei": "^10.7.7",
     "@react-three/fiber": "^9.6.1",
     "@studio-freight/lenis": "^1.0.42",
+    "@vfx-js/core": "^1.6.0",
     "animejs": "^4.4.1",
+    "baguettebox.js": "^1.13.0",
+    "cannon": "^0.6.2",
+    "canvas-confetti": "^1.9.4",
     "curtainsjs": "^8.1.6",
+    "easing-utils": "^1.0.0",
     "framer-motion": "^12.42.2",
+    "gridstack": "^14.1.0",
     "gsap": "^3.15.0",
+    "hammerjs": "^2.0.8",
+    "html2canvas": "^1.4.1",
+    "imagesloaded": "^5.0.0",
+    "kokomi.js": "^1.11.0",
     "lenis": "^1.3.23",
+    "locomotive-scroll": "^5.0.1",
     "lucide-react": "^1.18.0",
     "maath": "^0.10.8",
+    "matter-js": "^0.20.0",
+    "motion": "^14.10.1",
     "next": "^16.2.6",
     "ogl": "^1.0.11",
     "p5": "^2.3.0",
@@ -29,8 +45,11 @@
     "react": "^19.2.6",
     "react-dom": "^19.2.6",
     "split-type": "^0.3.4",
+    "splitting": "^1.1.0",
+    "swiper": "^14.4.0",
     "three": "^0.184.0",
-    "vanilla-tilt": "^1.8.1"
+    "vanilla-tilt": "^1.8.1",
+    "vgpu": "^0.3.0"
   },
   "devDependencies": {
     "@babel/generator": "^8.0.10",
@@ -42,7 +61,7 @@
     "babel-plugin-react-compiler": "1.0.0",
     "esbuild": "^0.28.2",
     "eslint": "^9",
-    "eslint-config-next": "16.2.6",
+    "eslint-config-next": "^15.5.29",
     "tailwindcss": "^4"
   }
 }

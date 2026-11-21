@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "gradient-ascii",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits describe-only. Category backgrounds-3d. Variants: horizon, pinch, rise, eclipse via shape prop. Needs WebGL2; parent needs height. Geist Mono must be loaded by host.",
-  "updatedAt": "2026-11-01T07:50:18.107Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.074Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/gradient-ascii/gradient-ascii.jsx",
+    "metaKey": "components/backgrounds-3d/gradient-ascii/gradient-ascii.json",
+    "codeSha256": "afef0a8b12edcdd9e5fc29c84a9ae22fae71f4012c65643268e18dde30a90ec2",
+    "publishedAt": "2026-11-07T18:01:10.651Z",
+    "codeFile": "gradient-ascii.jsx",
+    "metaHash": "e618f23e34f7a6d9668c9c5191ab93cd7b3b240e7318a61a0bca1832a27f97d8"
+  }
 }

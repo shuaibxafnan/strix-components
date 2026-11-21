@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "grain-distortion-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed: Image Distortion Grain -> Grain Distortion Gallery. CDN scripts (gsap, CustomEase, lenis) replaced by dynamic npm imports; added className, hover listener and tween cleanup; removed empty JSX comment and idg-loading class. No frame (full-page gallery). No variants. responsive: already ok (resize handled, grid fluid).",
-  "updatedAt": "2026-11-01T08:30:11.407Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.249Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/grain-distortion-gallery/grain-distortion-gallery.jsx",
+    "metaKey": "components/cards-galleries/grain-distortion-gallery/grain-distortion-gallery.json",
+    "codeSha256": "039f6123db3771812ea536bcaa9a3a4d80c40bbe20533a88f4a3fadcc9d3a5b6",
+    "codeFile": "grain-distortion-gallery.jsx",
+    "publishedAt": "2026-11-10T18:22:58.421Z",
+    "metaHash": "f4d3966a12608bdee4fe6b42b0ff90809b143b1b042e218bfe5c73e35bda1f3e"
+  }
 }

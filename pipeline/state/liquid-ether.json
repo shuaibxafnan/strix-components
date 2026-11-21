@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "liquid-ether",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2 and float color buffers, blank canvas otherwise; window-wide pointer events; parent needs defined height; heavy on low-end mobile GPUs.",
-  "updatedAt": "2026-11-01T09:23:21.889Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.527Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/liquid-ether/liquid-ether.jsx",
+    "metaKey": "components/backgrounds-3d/liquid-ether/liquid-ether.json",
+    "codeSha256": "4c6aec2f552c57e03f515227ea462ac713602858d2032e1b6ba555d3dea9c0d8",
+    "publishedAt": "2026-11-07T18:06:52.949Z",
+    "codeFile": "liquid-ether.jsx",
+    "metaHash": "b557515e79d2edd191272e9f4f854a40a4b8d3b403744d8c2f309ab20c0d51fa"
+  }
 }

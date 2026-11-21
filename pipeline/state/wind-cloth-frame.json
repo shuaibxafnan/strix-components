@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "wind-cloth-frame",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. esm.sh loaders replaced by dynamic imports of three and OrbitControls (dep three). Added className. Kept file upload (enableFileUpload, uploadButtonLabel). No frame change, no variants.",
-  "updatedAt": "2026-11-01T15:38:58.018Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:34:50.731Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/wind-cloth-frame/wind-cloth-frame.jsx",
+    "metaKey": "components/backgrounds-3d/wind-cloth-frame/wind-cloth-frame.json",
+    "codeSha256": "566f1ae7893568b342ce2c941833d04a3f0a83b59e8088a8a23b368e700c4361",
+    "codeFile": "wind-cloth-frame.jsx",
+    "publishedAt": "2026-11-14T10:47:30.351Z",
+    "metaHash": "60b413313292ee6fcd344b5681c68e85d8e057a834a304e0c51e9fe030b50bab"
+  }
 }

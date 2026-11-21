@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "rubber-segment",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Category ui-elements. Dependency motion. Horizontal control only, no hidden input; item values must be unique. No variants.",
-  "updatedAt": "2026-11-01T11:14:44.600Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.912Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/rubber-segment/rubber-segment.jsx",
+    "metaKey": "components/ui-elements/rubber-segment/rubber-segment.json",
+    "codeSha256": "13ba971f6a109977b2a0207512040658996a8f998a94b9ffd91aaf860dcc54c8",
+    "publishedAt": "2026-11-07T18:18:37.511Z",
+    "codeFile": "rubber-segment.jsx",
+    "metaHash": "53e300198d6648fb972727bde08e7661885754b4c65f5d57c3ea0f94b693f9f1"
+  }
 }

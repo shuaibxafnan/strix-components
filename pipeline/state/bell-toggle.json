@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "bell-toggle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category ui-elements. Needs motion, @hugeicons packages. No variants (size is a preset). Gates passed.",
-  "updatedAt": "2026-10-31T19:58:53.618Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.981Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/bell-toggle/bell-toggle.jsx",
+    "metaKey": "components/ui-elements/bell-toggle/bell-toggle.json",
+    "codeSha256": "277c050c9161f894f9b774c46b662362012bb8fb4da31a4ecf8d4d891cae8221",
+    "publishedAt": "2026-11-07T17:23:38.153Z",
+    "codeFile": "bell-toggle.jsx",
+    "metaHash": "4880023ace73312d62ad289bd160e5edbd5b46c900b06091583bd8659093bec6"
+  }
 }

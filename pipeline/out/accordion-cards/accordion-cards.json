@@ -1,0 +1,123 @@
+{
+  "slug": "accordion-cards",
+  "name": "Accordion Cards",
+  "category": "cards-galleries",
+  "isReactBits": false,
+  "description": "Monochrome row of image cards that expands like an accordion. On desktop the active card widens to show a counter, tag pill, icon with meta text, large serif title, description and a solid white call to action button while the others collapse into narrow vertical strips. On mobile the cards stack with fixed strip heights and the active card opens to a comfortable height. Line pagination below.",
+  "contents": [
+    "Row of image cards (column stack on mobile), each with counter, tag pill, icon, meta text, title, description and call to action button",
+    "Line pagination under the row"
+  ],
+  "behavior": [
+    "Click or mouse hover expands a card by animating grid column sizes on desktop and grid row sizes on mobile",
+    "Touch only expands on tap, so scrolling past the cards does not trigger them",
+    "Collapsed cards are dark and grayscale with number, title label and plus button (vertical on desktop, a horizontal row on mobile)",
+    "Active card regains its photo color, gets a brighter border and fades in its content with staggered delays",
+    "Pagination lines switch the active card"
+  ],
+  "props": [
+    {
+      "name": "cards",
+      "type": "{id,tag,meta,title,desc,href,cta,image,icon}[]",
+      "default": "7 sample course cards"
+    },
+    {
+      "name": "initialActive",
+      "type": "number",
+      "default": 0
+    },
+    {
+      "name": "height",
+      "type": "string",
+      "default": "clamp(380px, 56vh, 580px)"
+    },
+    {
+      "name": "mobileActiveHeight",
+      "type": "string",
+      "default": "32rem"
+    },
+    {
+      "name": "mobileCollapsedHeight",
+      "type": "string",
+      "default": "3.75rem"
+    },
+    {
+      "name": "maxWidth",
+      "type": "string",
+      "default": "60rem"
+    },
+    {
+      "name": "gap",
+      "type": "number",
+      "default": 8
+    },
+    {
+      "name": "collapsedFlex",
+      "type": "number",
+      "default": 1
+    },
+    {
+      "name": "activeFlex",
+      "type": "number",
+      "default": 10
+    },
+    {
+      "name": "transitionSpeed",
+      "type": "string",
+      "default": "0.65s"
+    },
+    {
+      "name": "transitionEasing",
+      "type": "string",
+      "default": "cubic-bezier(0.4, 0, 0.2, 1)"
+    },
+    {
+      "name": "goToLabel",
+      "type": "string",
+      "default": "Go to"
+    },
+    {
+      "name": "className",
+      "type": "string",
+      "default": ""
+    }
+  ],
+  "editableByProps": [
+    "Cards, their text, link labels, links, images and icons",
+    "Desktop and mobile row height, max width, gap, expansion ratio and transition timing",
+    "Pagination accessibility label"
+  ],
+  "needsCodeEdit": [
+    {
+      "change": "Change colors, fonts or text sizes",
+      "where": "Tailwind classes in the component"
+    },
+    {
+      "change": "Change the dimming of collapsed cards",
+      "where": "brightness classes on the img element"
+    }
+  ],
+  "fixed": [
+    "Black and white interface palette, with white at low opacity for borders and muted text. Active photos keep their color.",
+    "Google Fonts import for Cormorant Garamond and DM Sans inside the style tag, the only non-Tailwind CSS"
+  ],
+  "mood": [
+    "elegant",
+    "dark",
+    "editorial",
+    "monochrome"
+  ],
+  "industries": [
+    "education",
+    "creative agencies",
+    "portfolios",
+    "media",
+    "courses"
+  ],
+  "sections": [
+    "features",
+    "portfolio",
+    "gallery"
+  ],
+  "dependencies": []
+}

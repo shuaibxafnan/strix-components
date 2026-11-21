@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "sweet-parallax-card",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Demo p-2 removed; root changed to h-screen frame. Kept next/font Bebas Neue and Rubik; open question: conflict between hard rule and template 1.5 on font imports. Gates passed.",
-  "updatedAt": "2026-11-01T14:04:46.314Z",
+  "updatedAt": "2026-11-08T15:01:07.729Z",
   "gateOutput": "gates passed"
 }

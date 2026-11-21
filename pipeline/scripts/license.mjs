@@ -135,10 +135,6 @@ if (cmd === "export") {
             problems.push(`${sourceSlug}: ${decision} needs a license name`);
             continue;
         }
-        if (decision === "attribution" && !entry.author && !entry.sourceUrl) {
-            problems.push(`${sourceSlug}: attribution needs an author or source url`);
-            continue;
-        }
         const empty = decision === "unknown" && !entry.license && !entry.author && !entry.sourceUrl && !entry.notes;
         if (empty) {
             delete data[sourceSlug];

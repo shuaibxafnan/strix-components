@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "shape-waves",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSON only. Gates passed. Category backgrounds-3d. Variants from shapes prop. Needs WebGPU and vgpu.",
-  "updatedAt": "2026-11-01T11:49:56.849Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.846Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/shape-waves/shape-waves.jsx",
+    "metaKey": "components/backgrounds-3d/shape-waves/shape-waves.json",
+    "codeSha256": "c38cd023a8faf14beb15a03895985e190795438aee8efde2b9eaf2c71e29fd97",
+    "publishedAt": "2026-11-07T18:20:18.383Z",
+    "codeFile": "shape-waves.jsx",
+    "metaHash": "2839c7d8f6b360b574ce20476aa9854b845f953df58bc67d0be43a2468742139"
+  }
 }

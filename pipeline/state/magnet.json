@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "magnet",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. cursor-effects. Touch ignored, no-op under reduced motion, shared global listeners, wrapper inline-block relative. ...props not listed in props (gate rejected); noted in editableByProps. No variants, frame, deps.",
-  "updatedAt": "2026-11-01T09:37:44.914Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.874Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/magnet/magnet.jsx",
+    "metaKey": "components/cursor-effects/magnet/magnet.json",
+    "codeSha256": "ba87381cbbefc4c87c15b007a1245588a7fb8600be385ee2d33b1545e03b0994",
+    "publishedAt": "2026-11-07T18:07:57.778Z",
+    "codeFile": "magnet.jsx",
+    "metaHash": "2ef599c245e6fc478e46b9d3cb16f31a975d722e8d20dfdb956d71c0972fdeed"
+  }
 }

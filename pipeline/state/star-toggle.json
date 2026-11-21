@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "star-toggle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap -> npm dynamic import; cleanup clears timeouts and kills tweens. Removed mounted placeholder and comments. className, ariaLabel added. Root w-full h-screen frame. containerBg kept. No variants.",
-  "updatedAt": "2026-11-01T13:23:29.249Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-14T18:41:06.620Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/star-toggle/star-toggle.jsx",
+    "metaKey": "components/ui-elements/star-toggle/star-toggle.json",
+    "codeSha256": "ed4298599609ff7c27f1b1d114f6ee081e85a2f5521c69255630a5b046a380f6",
+    "codeFile": "star-toggle.jsx",
+    "publishedAt": "2026-11-14T18:08:39.483Z",
+    "metaHash": "9f4800052ed0fe3b3240a9a4337004a4ceeda1ec1bf476d3a6dfad119102d963"
+  }
 }

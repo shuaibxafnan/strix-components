@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "glitch-scroll-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to glitch-scroll-gallery. Three.js CDN replaced with npm dynamic import; render parity vs r128 unchecked. Removed unused refIndex, console.error. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:34:23.728Z",
+  "updatedAt": "2026-11-10T18:02:59.291Z",
   "gateOutput": "gates passed"
 }

@@ -4,12 +4,21 @@
   "sourceHash": "81fb85be423ddf087c13d767e9702030c37de7d40f0ec60c59e3f41f5978d877",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "coffee-ratio-slider",
+  "slug": "ratio-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Component CoffeeMilkSlider -> CoffeeRatioSlider; frame added (min-h-screen -> h-screen); removed showDebug prop and debug style; coffeeLabel/milkLabel/ariaLabel/className props. bgColor and masked grid backdrop kept (arguably demo-only). Gates passed.",
-  "updatedAt": "2026-11-01T05:10:31.513Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-13T18:03:08.487Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/ratio-slider/ratio-slider.jsx",
+    "metaKey": "components/ui-elements/ratio-slider/ratio-slider.json",
+    "codeSha256": "33c74277fb50567a481adcf19cd60b1fdfffda1afd7ce5ba304218278a5ba2fb",
+    "codeFile": "ratio-slider.jsx",
+    "publishedAt": "2026-11-13T18:03:06.688Z",
+    "metaHash": "c78c0dd56f92d8e42aa0ab87433388ff97295af4dfd82f665c405976a161b6e9"
+  }
 }

@@ -3,10 +3,12 @@
   "name": "Sticky Sections Stack",
   "category": "scroll-section-layouts",
   "isReactBits": false,
-  "description": "Stack of full-height cards that stick to the top while scrolling, each shrinking and lifting away as the next one arrives, with an image contrast fade and smooth scrolling.",
+  "description": "Scroll layout with a big hero title at the top, a stack of full-height cards that stick while scrolling and shrink away as the next one arrives, and a closing statement at the bottom, with an image contrast fade and smooth scrolling.",
   "contents": [
+    "Hero with title and description",
     "Stack of sticky cards, each with counter, image, title with lead word and short text",
-    "Optional full-screen loader shown until images are ready"
+    "Closing outro paragraph",
+    "Optional full-screen black loader with a white spinner shown until images are ready"
   ],
   "behavior": [
     "Cards stick near the top and scale down while moving up as the next card covers them",
@@ -21,6 +23,26 @@
       "default": "6 sample cards"
     },
     {
+      "name": "heroTitleLead",
+      "type": "string",
+      "default": "Selected"
+    },
+    {
+      "name": "heroTitle",
+      "type": "string",
+      "default": "Work"
+    },
+    {
+      "name": "heroDescription",
+      "type": "string",
+      "default": "Recent projects."
+    },
+    {
+      "name": "outro",
+      "type": "string",
+      "default": "Let's build something together."
+    },
+    {
       "name": "backgroundColor",
       "type": "string",
       "default": "bg-black"
@@ -31,9 +53,14 @@
       "default": "text-white"
     },
     {
+      "name": "loaderBackground",
+      "type": "string",
+      "default": "bg-black"
+    },
+    {
       "name": "loaderColor",
       "type": "string",
-      "default": "bg-white/60"
+      "default": "border-t-white"
     },
     {
       "name": "cardTop",
@@ -117,6 +144,7 @@
     }
   ],
   "editableByProps": [
+    "Hero title, hero description and outro text, each hidden when empty",
     "Number of cards, images, titles, text and card colors",
     "Background, text and loader colors",
     "Card position, radius and image size",
@@ -124,6 +152,10 @@
     "Smooth scroll on or off and its smoothing"
   ],
   "needsCodeEdit": [
+    {
+      "change": "Change the hero or outro layout",
+      "where": "header element before the stack and section element after it"
+    },
     {
       "change": "Change the card layout or add a button",
       "where": "data-panel div inside sections.map"
@@ -136,7 +168,8 @@
   "fixed": [
     "Takes over page scrolling with Lenis when smoothScroll is on, so it should be the only smooth scroll on the page",
     "Loader covers the whole viewport until images load",
-    "Cards are 80vh tall and stick in place, which needs the page to scroll past them"
+    "Cards are 80vh tall and stick in place, which needs the page to scroll past them",
+    "Hero is at least 80vh tall and the outro is a full-height section with its text centered on screen"
   ],
   "mood": [
     "bold",

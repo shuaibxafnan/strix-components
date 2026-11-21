@@ -8,7 +8,7 @@
     "Hero header with title and description",
     "Sticky full-screen cards, each with image, title, text and counter",
     "Closing statement paragraph",
-    "Optional full-screen loader until images load"
+    "Optional full-screen black loader with a white spinner until images load"
   ],
   "behavior": [
     "Cards stick to the top and are dimmed by brightness and contrast filters as the next card covers them",
@@ -25,22 +25,22 @@
     {
       "name": "heroTitleLead",
       "type": "string",
-      "default": "The"
+      "default": "Selected"
     },
     {
       "name": "heroTitle",
       "type": "string",
-      "default": "Denizens"
+      "default": "Work"
     },
     {
       "name": "heroDescription",
       "type": "string",
-      "default": "As data conglomerates reveled in the opulence of cognitive wealth, a silent underclass manifested, condemned to the digital periphery."
+      "default": "Recent projects."
     },
     {
       "name": "outro",
       "type": "string",
-      "default": "Lost in perpetual dependency, inhabitants of the Synthetic Era found solace in cryptic simulations, where pain ebbed and cognitive loads momentarily lightened."
+      "default": "Let's build something together."
     },
     {
       "name": "fontFamily",
@@ -68,9 +68,14 @@
       "default": "text-white"
     },
     {
+      "name": "loaderBackground",
+      "type": "string",
+      "default": "bg-black"
+    },
+    {
       "name": "loaderColor",
       "type": "string",
-      "default": "bg-white/60"
+      "default": "border-t-white"
     },
     {
       "name": "cardRadius",
@@ -186,9 +191,9 @@
   ],
   "fixed": [
     "Takes over page scrolling with Lenis when smoothScroll is on, so it should be the only smooth scroll on the page",
-    "Hero header has an 80vh minimum height and the outro has 50vh top and 30vh bottom padding",
+    "Hero header has an 80vh minimum height and the outro is a full-height section with its text centered on screen",
     "Each card fills the viewport height",
-    "Loader overlay covers the whole screen until images load"
+    "Black loader overlay covers the whole screen until images load"
   ],
   "mood": [
     "dark",

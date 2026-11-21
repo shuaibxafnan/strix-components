@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-pattern-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed hover-menu -> hover-pattern-menu. Comments removed. Root w-screen -> w-full. Added className. Items get onClick for touch. Frame: none. Variants: none. Google Fonts link kept (Ibarra Real Nova). Supports up to 4 items.",
-  "updatedAt": "2026-11-01T08:11:50.408Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.177Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/hover-pattern-menu/hover-pattern-menu.jsx",
+    "metaKey": "components/navigation-menus/hover-pattern-menu/hover-pattern-menu.json",
+    "codeSha256": "109b375229ad9438873e259292355cecc74591da168eb667587b4cb97b8d4d16",
+    "codeFile": "hover-pattern-menu.jsx",
+    "publishedAt": "2026-11-12T06:48:48.205Z",
+    "metaHash": "393a51d8b693af3b8809edcf6a421ed7f599e697edf4c52493b4d77bf1e494da"
+  }
 }

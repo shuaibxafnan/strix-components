@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "circular-stack-intro",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap -> import('gsap'); dropped gsap.config trialWarn. Category scroll-section-layouts (cards-galleries also fits). Gate warning: style tag without template literal (scoped style built from uid/breakpoint props).",
-  "updatedAt": "2026-11-01T05:05:15.748Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-09T17:53:28.757Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/circular-stack-intro/circular-stack-intro.jsx",
+    "metaKey": "components/scroll-section-layouts/circular-stack-intro/circular-stack-intro.json",
+    "codeSha256": "91191d65a7ca4ff54fa8897f8bf926eb612c986fae0adc32afab0c68df1c6e29",
+    "publishedAt": "2026-11-08T18:50:17.477Z",
+    "codeFile": "circular-stack-intro.jsx",
+    "metaHash": "e4144506c96b7feaa7e9128a418c3ab05076c7b357605077506a575f4ae64390"
+  }
 }

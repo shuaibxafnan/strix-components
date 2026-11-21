@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "magic-rings",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no deps. Variants: motion (pulse, ripple, breathe); theme not a variant (schema allows one). Fixed: needs WebGL2; parent needs defined height; window-wide pointer listeners; rings capped at 12, bursts at 3; heavy on low-end mobile GPUs, lower maxDevicePixelRatio.",
-  "updatedAt": "2026-11-01T09:31:31.140Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.776Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/magic-rings/magic-rings.jsx",
+    "metaKey": "components/backgrounds-3d/magic-rings/magic-rings.json",
+    "codeSha256": "fa468770f0840b8685a6d4adaabeda6162766720f03806c0da5952e16fdfb697",
+    "publishedAt": "2026-11-07T18:07:31.204Z",
+    "codeFile": "magic-rings.jsx",
+    "metaHash": "d228a66da23a465ff8019f48da472fdccfb8d0d4a7f9f7b90909f69f5e15489c"
+  }
 }

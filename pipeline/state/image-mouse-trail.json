@@ -4,12 +4,21 @@
   "sourceHash": "5e5643082357cc8bb1c674c4e1bf290590f4e1d7503434b2d727e7f45f64b837",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "image-mouse-trail",
+  "slug": "mouse-trail-image",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Slug kept. Gates passed. Category cursor-effects. GSAP CDN loader and gsapCdnUrl prop removed, gsap now import(gsap) and in dependencies. Empty JSX placeholders removed. className added. Hidden gallery moved inside fixed trail layer for single root; cleanup removes tracked clones only. Mouse-only, no trail on touch, noted in fixed.",
-  "updatedAt": "2026-11-01T08:36:39.765Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T16:32:30.370Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/mouse-trail-image/mouse-trail-image.jsx",
+    "metaKey": "components/cursor-effects/mouse-trail-image/mouse-trail-image.json",
+    "codeSha256": "eb6f2cfb8a939b3120fb1d75789997afaad3c053e23172032c5450f7be1ffbf5",
+    "codeFile": "mouse-trail-image.jsx",
+    "publishedAt": "2026-11-11T16:32:29.284Z",
+    "metaHash": "bc89e0331df5025434523df84ed4149706ddf2a390672c698bf908316bf00924"
+  }
 }

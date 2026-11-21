@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "gradient-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits describe-only. Variants: linear, flow, conic via variant prop. Needs Tailwind arbitrary values and IntersectionObserver. direction overrides angle. No dependencies.",
-  "updatedAt": "2026-11-01T07:51:25.563Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.495Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/gradient-text/gradient-text.jsx",
+    "metaKey": "components/text-effects/gradient-text/gradient-text.json",
+    "codeSha256": "7bb11338a536a02b594fdf11c40148c8866acc447d75cfbd4fda76d12faa71a2",
+    "publishedAt": "2026-11-07T18:01:56.269Z",
+    "codeFile": "gradient-text.jsx",
+    "metaHash": "0ba031245bd3d628139049840d774ac5adafd9eb52b3ce1fed73a973fb6c7903"
+  }
 }

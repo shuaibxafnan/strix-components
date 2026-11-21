@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "animated-text-buttons",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className and label props added; demo bgColor removed; hasMounted guard and use client removed (now renders in SSR); style jsx -> style. Gates passed.",
-  "updatedAt": "2026-10-31T19:51:05.513Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:23:53.431Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/animated-text-buttons/animated-text-buttons.jsx",
+    "metaKey": "components/ui-elements/animated-text-buttons/animated-text-buttons.json",
+    "codeSha256": "de189fdbd94b101a1d29fb689feb577e076019f59640a752cc1703cbb0fced50",
+    "publishedAt": "2026-11-08T09:07:51.770Z",
+    "codeFile": "animated-text-buttons.jsx",
+    "metaHash": "2c636cad1f15c5aabcff285ca5f64b48ecec6fce1e9525c2845bb001f012955c"
+  }
 }

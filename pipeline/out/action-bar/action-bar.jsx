@@ -3,12 +3,12 @@
 import { useRef, useState, useCallback, useEffect } from "react";
 
 const DEFAULT_ITEMS = [
-  { icon: "person", label: "Profile" },
-  { icon: "push_pin", label: "Pinned" },
-  { icon: "alternate_email", label: "Following" },
-  { icon: "mail", label: "Inbox" },
-  { icon: "edit", label: "Edit" },
-  { icon: "cases", label: "Business" },
+  { icon: "home", label: "Home" },
+  { icon: "search", label: "Search" },
+  { icon: "add_circle", label: "Create" },
+  { icon: "notifications", label: "Alerts" },
+  { icon: "chat_bubble", label: "Messages" },
+  { icon: "settings", label: "Settings" },
 ];
 
 const SPRING =
@@ -16,11 +16,21 @@ const SPRING =
 
 export default function ActionBar({
   items = DEFAULT_ITEMS,
-  initialIndex = 2,
+  initialIndex = 0,
   tooltipDelay = 300,
   tooltipQuick = 100,
-  accentColor = "#ef4444",
-  accentBgColor = "#fef2f2",
+  dockOffset = "1.5rem",
+  lensOverhang = 8,
+  barBgColor = "rgba(42,47,74,0.82)",
+  barBorderColor = "rgba(180,186,217,0.22)",
+  iconColor = "#b4bad9",
+  hoverIconColor = "#ffffff",
+  selectedBgColor = "#ffb454",
+  selectedIconColor = "#1b1f33",
+  lensTint = "rgba(255,255,255,0.14)",
+  lensBorderColor = "rgba(255,255,255,0.45)",
+  tooltipBgColor = "#ffb454",
+  tooltipTextColor = "#1b1f33",
   className = "",
 }) {
   const [selectedIdx, setSelectedIdx] = useState(initialIndex);
@@ -94,69 +104,53 @@ export default function ActionBar({
     showTooltip(idx);
   };
 
-  const handleLeave = (idx) => {
+  const handleLeave = () => {
     setActiveIdx(null);
     movePointer(selectedIdx);
     hideTooltip();
   };
 
+  const getButtonStyle = (isSel, isHovered) => {
+    if (isSel) return { backgroundColor: selectedBgColor, color: selectedIconColor };
+    if (isHovered) return { backgroundColor: "transparent", color: hoverIconColor };
+    return { backgroundColor: "transparent", color: iconColor };
+  };
+
   return (
-    <div className={`w-full h-screen flex items-center justify-center ${className}`}>
-            <link
+    <div
+      className={`fixed left-1/2 -translate-x-1/2 z-50 ${className}`}
+      style={{ bottom: dockOffset }}
+    >
+      <link
         rel="stylesheet"
         href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@24,300,0,0"
       />
 
-            <svg width="0" height="0" className="absolute">
-        <filter
-          id="cyber-filter"
-          colorInterpolationFilters="linearRGB"
-          filterUnits="objectBoundingBox"
-          primitiveUnits="userSpaceOnUse"
-        >
-          <feDisplacementMap
-            in="SourceGraphic"
-            in2="SourceGraphic"
-            scale="5"
-            xChannelSelector="A"
-            yChannelSelector="A"
-            x="5"
-            y="-5"
-            width="100%"
-            height="100%"
-            result="displacementMap"
-          />
-        </filter>
-      </svg>
-
-            <div className="relative inline-block isolation-auto">
-                {pointerPos ? (
+      <div className="relative inline-block">
+        {pointerPos ? (
           <div
-            className="absolute w-12 h-20 rounded-[2rem] border border-gray-300 bg-none pointer-events-none overflow-hidden drop-shadow-[0_4px_8px_rgba(0,0,0,0.12)] z-10"
+            className="absolute rounded-full pointer-events-none z-30 border"
             style={{
-              top: pointerPos.top + pointerPos.height / 2 - 40,
-              left: pointerPos.left + pointerPos.width / 2 - 24,
-              backdropFilter: "url(#cyber-filter) blur(4px)",
-              transitionProperty: "top, left",
-              transitionDuration: "1s",
+              top: pointerPos.top - lensOverhang / 2,
+              left: pointerPos.left - lensOverhang / 2,
+              width: pointerPos.width + lensOverhang,
+              height: pointerPos.height + lensOverhang,
+              borderColor: lensBorderColor,
+              background: `radial-gradient(circle at 30% 25%, rgba(255,255,255,0.55) 0%, rgba(255,255,255,0) 38%), linear-gradient(160deg, ${lensTint}, rgba(255,255,255,0.02) 70%)`,
+              WebkitBackdropFilter: "blur(1.5px) saturate(1.8) brightness(1.12)",
+              boxShadow:
+                "inset 0 1px 1px rgba(255,255,255,0.7), inset 0 -6px 10px rgba(255,255,255,0.1), inset 0 0 0 1px rgba(255,255,255,0.06), 0 10px 22px rgba(0,0,0,0.45)",
+              transitionProperty: "top, left, width, height",
+              transitionDuration: "0.9s",
               transitionTimingFunction: SPRING,
             }}
-          >
-                        <div
-              className="absolute inset-0"
-              style={{
-                background: [
-                  "radial-gradient(1rem 3rem ellipse at 50% 85% in oklch, oklch(100% 0 0 / 0%) 10% 50%, oklch(100% 0 0 / 100%) 175% 165%)",
-                  "radial-gradient(2rem 3.5rem ellipse at 45% 35% in oklch, oklch(0% 0 0 / 0%) 80%, rgba(128,128,128,0.15) 150%)",
-                ].join(", "),
-              }}
-            />
-          </div>
+          />
         ) : null}
 
-                <div
+        <div
           ref={barRef}
-          className="flex items-center bg-white border border-gray-200 rounded-2xl p-2 shadow-[0_6px_20px_rgba(0,0,0,0.06)] relative text-black"
+          className="relative flex items-center gap-1 rounded-full border p-2 backdrop-blur-xl shadow-[0_18px_40px_rgba(0,0,0,0.55),inset_0_1px_0_rgba(255,255,255,0.12)]"
+          style={{ backgroundColor: barBgColor, borderColor: barBorderColor }}
         >
           {items.map((item, idx) => {
             const isSel = idx === selectedIdx;
@@ -164,8 +158,11 @@ export default function ActionBar({
 
             return (
               <div key={idx} className="relative">
-                                {tooltip === idx && (
-                  <div className="absolute bottom-[calc(100%+0.9rem)] left-1/2 -translate-x-1/2 bg-white text-black px-2.5 py-1 rounded-lg text-xs font-sans tracking-[0.3px] border border-gray-200 shadow-[0_4px_12px_rgba(0,0,0,0.08)] whitespace-nowrap z-30 pointer-events-none animate-[tooltipIn_0.12s_ease-out]">
+                {tooltip === idx && (
+                  <div
+                    className="absolute bottom-[calc(100%+1.1rem)] left-1/2 -translate-x-1/2 px-3 py-1 rounded-full text-xs font-medium tracking-wide whitespace-nowrap z-40 pointer-events-none shadow-[0_6px_16px_rgba(0,0,0,0.4)] animate-[tooltipIn_0.12s_ease-out]"
+                    style={{ backgroundColor: tooltipBgColor, color: tooltipTextColor }}
+                  >
                     {item.label}
                   </div>
                 )}
@@ -174,25 +171,20 @@ export default function ActionBar({
                   ref={(el) => (btnRefs.current[idx] = el)}
                   onClick={() => handleClick(idx)}
                   onMouseEnter={() => handleEnter(idx)}
-                  onMouseLeave={() => handleLeave(idx)}
+                  onMouseLeave={handleLeave}
                   onFocus={() => handleEnter(idx)}
-                  onBlur={() => handleLeave(idx)}
+                  onBlur={handleLeave}
                   aria-label={item.label}
                   aria-pressed={isSel}
-                  style={isSel ? { backgroundColor: accentBgColor, color: accentColor } : undefined}
-                  className={`relative px-4 py-2.5 flex items-center justify-center border-none rounded-full mx-1 cursor-pointer transition-colors duration-300 outline-none select-none z-20
-                    ${isSel ? "" : isHovered ? "bg-gray-100 text-black" : "bg-transparent text-black"}
-                  `}
+                  style={getButtonStyle(isSel, isHovered)}
+                  className="relative flex h-12 w-12 items-center justify-center rounded-full border-none cursor-pointer transition-colors duration-300 outline-none select-none z-20"
                 >
                   <span
-                    className="material-symbols-outlined text-[24px] bg-none transition-all duration-100"
+                    className="material-symbols-outlined text-[24px] transition-all duration-100"
                     style={{
                       fontVariationSettings: isSel
-                        ? "'FILL' 1, 'wght' 300, 'GRAD' 0, 'opsz' 24"
+                        ? "'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24"
                         : "'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24",
-                      filter: isSel
-                        ? `drop-shadow(0 0 4px ${accentColor})`
-                        : "none",
                     }}
                     aria-hidden="true"
                   >

@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "slide-commit",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Fixed pixel size, left to right drag, aria text hardcoded. Needs motion and @hugeicons. No variants.",
-  "updatedAt": "2026-11-01T12:39:00.315Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:39.500Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/slide-commit/slide-commit.jsx",
+    "metaKey": "components/ui-elements/slide-commit/slide-commit.json",
+    "codeSha256": "d7b3a240ebfbb23c1d0ef48ea66e29017007f9d4821f8687c9adea466021526d",
+    "publishedAt": "2026-11-07T18:33:22.264Z",
+    "codeFile": "slide-commit.jsx",
+    "metaHash": "323edad432a706ba85423e3673db714aef62bcd23a050717081b671b70ffdbd7"
+  }
 }

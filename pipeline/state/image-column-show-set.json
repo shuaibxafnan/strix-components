@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "hover-reveal-name-list",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed image-column-show-set -> hover-reveal-name-list (HoverRevealNameList; class prefix rihm- -> hrnl-). gsap CDN loader replaced with import('gsap'); dep gsap. Google Fonts link effect kept. Frame: none. Variants: none. Reveal hover-only.",
-  "updatedAt": "2026-11-01T08:12:35.677Z",
-  "gateOutput": "WARN  style tag without template literal\ngates passed"
+  "updatedAt": "2026-11-15T12:05:15.046Z",
+  "gateOutput": "WARN  style tag without template literal\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/hover-reveal-name-list/hover-reveal-name-list.jsx",
+    "metaKey": "components/cards-galleries/hover-reveal-name-list/hover-reveal-name-list.json",
+    "codeSha256": "feb2ec97841387c02b5629b732d02f3b68ee99143af04d890e46b5642372b4e7",
+    "codeFile": "hover-reveal-name-list.jsx",
+    "publishedAt": "2026-11-12T16:59:18.481Z",
+    "metaHash": "74a94b1485afc68d5902cb7d55c440941b4a32998bfdbb3ea48fe8b2e39890d5"
+  }
 }

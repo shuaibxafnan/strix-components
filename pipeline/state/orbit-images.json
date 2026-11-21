@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "orbit-images",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Parent must give width; height from path aspect ratio. aria-hidden unless onItemClick. Respects reduced motion. Horizontal drag only. Hardcoded 3 waves and timings. Tile styling not fully checked.",
-  "updatedAt": "2026-11-01T10:18:39.759Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:35.894Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/orbit-images/orbit-images.jsx",
+    "metaKey": "components/cards-galleries/orbit-images/orbit-images.json",
+    "codeSha256": "90f0c28263dfbc0fa5f62642be0e2181b851af6bd19dc034fe77c149f02ad4f9",
+    "publishedAt": "2026-11-07T18:11:22.408Z",
+    "codeFile": "orbit-images.jsx",
+    "metaHash": "3499bb60a3863881a33b618e5a51317cb95b8accb208abee90d7183f14b30a90"
+  }
 }

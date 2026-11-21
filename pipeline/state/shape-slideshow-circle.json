@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "circle-clip-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "renamed shape-slideshow-circle -> circle-clip-slideshow; removed Mooz title (brand) and showTitle; gsap CDN script loader replaced by dynamic import of gsap; frame: none (full-width slider); variants: none; responsive: nav wraps and tighter spacing on small screens",
-  "updatedAt": "2026-11-01T11:48:10.155Z",
-  "gateOutput": "WARN  style tag without template literal\nWARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-10T14:08:17.554Z",
+  "gateOutput": "WARN  style tag without template literal\nWARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/circle-clip-slideshow/circle-clip-slideshow.jsx",
+    "metaKey": "components/sliders-carousels/circle-clip-slideshow/circle-clip-slideshow.json",
+    "codeSha256": "43f13c7ac3d8b6a2f5073f76d2ae7e4745b26557d02c781f31ac07bd1cb98991",
+    "codeFile": "circle-clip-slideshow.jsx",
+    "publishedAt": "2026-11-10T14:00:38.847Z",
+    "metaHash": "f0b1e87a4289845bb989943640aa10e16c9c24f3011942205c265d759bd38216"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "laser-flow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2; parent needs size; heavy shader on low-end mobile; window pointer listeners; reveal image needs CORS; intro skipped on reduced motion.",
-  "updatedAt": "2026-11-01T09:14:29.540Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.999Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/laser-flow/laser-flow.jsx",
+    "metaKey": "components/backgrounds-3d/laser-flow/laser-flow.json",
+    "codeSha256": "7050e154c42ef6c2933bd17856856f17d61601d5dc6c798944934e2a9e6dca87",
+    "publishedAt": "2026-11-07T18:04:37.420Z",
+    "codeFile": "laser-flow.jsx",
+    "metaHash": "92400a70e39d4363970f24a729ab1aa9139177df92ce3dfcc6f1bfcef5f89be8"
+  }
 }

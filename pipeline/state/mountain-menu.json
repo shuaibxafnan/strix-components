@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fullscreen-image-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed mountain-menu -> fullscreen-image-menu. next/font/google imports kept (needed to render; listed in fixed). onFocus/onBlur added to link rows. Pexels videoSrc default kept. No deps, no variants, no frame change.",
-  "updatedAt": "2026-11-01T09:55:46.932Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.774Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/fullscreen-image-menu/fullscreen-image-menu.jsx",
+    "metaKey": "components/navigation-menus/fullscreen-image-menu/fullscreen-image-menu.json",
+    "codeSha256": "cc974a2ce02b7fc8a0a3e43a937866b13462e1fd1a709f295f7e48b163d694b8",
+    "codeFile": "fullscreen-image-menu.jsx",
+    "publishedAt": "2026-11-12T06:48:15.224Z",
+    "metaHash": "013dec185a1143d8075ce098665141efe4576d2236f77eb4578e3e0af53e3bf5"
+  }
 }

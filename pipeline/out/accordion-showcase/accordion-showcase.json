@@ -1,0 +1,159 @@
+{
+    "slug": "accordion-showcase",
+    "name": "Accordion Showcase",
+    "category": "sliders-carousels",
+    "isReactBits": false,
+    "description": "Monochrome accordion of image panels on a black or white section. On desktop the panels sit side by side and the active one widens in color with a solid inverted spec card. On mobile the panels stack with no fixed height, the active one grows to show its image and card in the page flow while the others stay as short grayscale strips.",
+    "contents": [
+        "Image panels with number, brand, name, subtitle, spec rows and stat cells",
+        "Sticky header with status label and slide counter",
+        "Square previous and next buttons"
+    ],
+    "behavior": [
+        "Clicking a panel expands it and collapses the others, clicking the active panel collapses all",
+        "Desktop: flex-grow transition with a slight image zoom and a delayed fade in of the card over the image",
+        "Mobile: panels stack and the page grows or shrinks with the open panel, the card opens below the image with a height transition and the opened panel scrolls into view",
+        "Arrow keys move between panels via a window keydown listener"
+    ],
+    "props": [
+        {
+            "name": "slides",
+            "type": "{image,number,brand,name,subtitle,specs:{label,value}[],badges:{label,value}[]}[]",
+            "default": "4 sample car slides"
+        },
+        {
+            "name": "initialActive",
+            "type": "number",
+            "default": 0
+        },
+        {
+            "name": "theme",
+            "type": "'dark' | 'light'",
+            "default": "dark"
+        },
+        {
+            "name": "height",
+            "type": "string (desktop only, mobile height follows the content)",
+            "default": "100vh"
+        },
+        {
+            "name": "collapsedFlex",
+            "type": "number",
+            "default": 1
+        },
+        {
+            "name": "activeFlex",
+            "type": "number",
+            "default": 3.5
+        },
+        {
+            "name": "mobileImageHeight",
+            "type": "string",
+            "default": "18rem"
+        },
+        {
+            "name": "mobileCollapsedHeight",
+            "type": "string",
+            "default": "5rem"
+        },
+        {
+            "name": "transitionDuration",
+            "type": "string",
+            "default": "0.8s"
+        },
+        {
+            "name": "transitionEasing",
+            "type": "string",
+            "default": "cubic-bezier(0.65, 0, 0.35, 1)"
+        },
+        {
+            "name": "showroomLabel",
+            "type": "string",
+            "default": "Now in Showroom"
+        },
+        {
+            "name": "prevLabel",
+            "type": "string",
+            "default": "Previous"
+        },
+        {
+            "name": "nextLabel",
+            "type": "string",
+            "default": "Next"
+        },
+        {
+            "name": "titleFont",
+            "type": "string",
+            "default": "'Instrument Serif', Georgia, serif"
+        },
+        {
+            "name": "bodyFont",
+            "type": "string",
+            "default": "'Geist', system-ui, sans-serif"
+        },
+        {
+            "name": "showNav",
+            "type": "boolean",
+            "default": true
+        },
+        {
+            "name": "enableKeyboard",
+            "type": "boolean",
+            "default": true
+        },
+        {
+            "name": "scrollOnOpen",
+            "type": "boolean",
+            "default": true
+        },
+        {
+            "name": "onSlideChange",
+            "type": "function",
+            "default": null
+        },
+        {
+            "name": "className",
+            "type": "string",
+            "default": ""
+        }
+    ],
+    "editableByProps": [
+        "Slides, images, specs and stat cells",
+        "Black or white theme",
+        "Desktop height and panel proportions, mobile image and strip heights",
+        "Transition timing, fonts, nav buttons, keyboard control, scroll on open and all label text"
+    ],
+    "needsCodeEdit": [
+        {
+            "change": "Change the exact black or white values",
+            "where": "THEMES object at the top of the file"
+        },
+        {
+            "change": "Change the mobile breakpoint",
+            "where": "md: prefixed classes in the track, panels and card, and MOBILE_QUERY"
+        }
+    ],
+    "fixed": [
+        "Adds a window keydown listener for arrow keys while mounted, removed on unmount",
+        "Imports Instrument Serif and Geist from Google Fonts through link tags",
+        "Below 768px the height prop is ignored and the section grows with its content"
+    ],
+    "mood": [
+        "monochrome",
+        "editorial",
+        "minimal",
+        "cinematic"
+    ],
+    "industries": [
+        "automotive",
+        "luxury goods",
+        "real estate",
+        "travel"
+    ],
+    "sections": [
+        "hero",
+        "gallery",
+        "portfolio"
+    ],
+    "dependencies": []
+}

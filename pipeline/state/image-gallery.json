@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "zoom-pan-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "image-gallery -> zoom-pan-gallery; removed empty comment placeholders; added className, altPrefix, expandLabel, zoomLabel props; no frame (full-screen gallery); no variants; responsive: already ok (viewport-sized)",
-  "updatedAt": "2026-11-01T08:32:29.088Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T12:05:15.491Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/zoom-pan-gallery/zoom-pan-gallery.jsx",
+    "metaKey": "components/cards-galleries/zoom-pan-gallery/zoom-pan-gallery.json",
+    "codeSha256": "937fbdbce91fc722699acd3f5df6cb13dcc965b1ca469cffb7a6bb67abc98758",
+    "codeFile": "zoom-pan-gallery.jsx",
+    "publishedAt": "2026-11-14T09:02:13.932Z",
+    "metaHash": "93ae1917bc17b29fcf78a5fd55a7f9151f9161b89cf8f066ae3f84e5c873a6df"
+  }
 }

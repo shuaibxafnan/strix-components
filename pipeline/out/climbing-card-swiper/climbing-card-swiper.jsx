@@ -143,8 +143,8 @@ export default function ClimbingCardSwiper({
           {slides.map((slide, idx) => (
             <div
               key={idx}
-              style={{ height: "var(--ch)", width: "var(--cw)" }}
-              className="swiper-slide group"
+              style={{ width: "var(--cw)" }}
+              className="swiper-slide group aspect-[10/11] h-auto md:aspect-auto md:h-[var(--ch)]"
             >
               <div
                 className={`flex h-full w-full flex-col rounded-[3px] bg-[linear-gradient(180deg,#f8f5ee,#eee8da)] p-[14px] shadow-[0_28px_50px_-14px_rgba(0,0,0,0.75)] brightness-[0.62] transition duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] group-[.swiper-slide-active]:rotate-0 group-[.swiper-slide-active]:brightness-100 ${TILTS[idx % TILTS.length]
@@ -160,8 +160,8 @@ export default function ClimbingCardSwiper({
                   <span className="pointer-events-none absolute inset-0 shadow-[inset_0_0_0_1px_rgba(0,0,0,0.08)]" />
                 </div>
 
-                <div className="h-[118px] shrink-0 px-1 pt-4 text-[#2a2723]">
-                  <h3 className="font-[family-name:var(--title-font)] text-[2.4rem] font-bold leading-none">
+                <div className="shrink-0 px-1 pb-1 pt-3 text-[#2a2723]">
+                  <h3 className="font-[family-name:var(--title-font)] text-[2rem] font-bold leading-none md:text-[2.4rem]">
                     {slide.title}
                   </h3>
                   <p className="mt-2 max-w-[34ch] text-[0.8rem] leading-snug text-[#6a645b] [clip-path:inset(0_100%_0_0)] transition-[clip-path] duration-[1200ms] ease-out group-[.swiper-slide-active]:delay-300 group-[.swiper-slide-active]:[clip-path:inset(0_0_0_0)]">

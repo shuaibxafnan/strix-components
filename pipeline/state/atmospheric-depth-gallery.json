@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "atmospheric-depth-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN three.js dynamic import replaced with import('three'). No other changes. Gates passed.",
-  "updatedAt": "2026-10-31T19:55:15.760Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.601Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/atmospheric-depth-gallery/atmospheric-depth-gallery.jsx",
+    "metaKey": "components/cards-galleries/atmospheric-depth-gallery/atmospheric-depth-gallery.json",
+    "codeSha256": "dd7391094b46ef8f39d847f39ed16f30f83ba13e20602002151ace199b8582db",
+    "publishedAt": "2026-11-08T13:54:02.784Z",
+    "codeFile": "atmospheric-depth-gallery.jsx",
+    "metaHash": "471adcc362da47f3872799c8c20f5a77f5bf35946ec7b870fe4f600803055ba7"
+  }
 }

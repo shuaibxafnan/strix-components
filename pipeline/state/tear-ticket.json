@@ -6,10 +6,19 @@
   "bitsFolder": "micro",
   "slug": "tear-ticket",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category ui-elements. Variants documented from orientation prop. Needs motion/react and Tailwind. Gates passed.",
-  "updatedAt": "2026-11-01T14:09:05.457Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.683Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/tear-ticket/tear-ticket.jsx",
+    "metaKey": "components/ui-elements/tear-ticket/tear-ticket.json",
+    "codeSha256": "ebe2c0af803d9877a59ae5ef91e667d011385b8702a1a72effac366ea8b713b5",
+    "publishedAt": "2026-11-07T18:29:19.991Z",
+    "codeFile": "tear-ticket.jsx",
+    "metaHash": "497932de7820af4835ded00f3ff9c7e21fc0b47a09d6203c03cb35f6ff0d7e9b"
+  }
 }

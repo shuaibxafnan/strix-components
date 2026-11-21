@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "text-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category cursor-effects. Variants from mode prop (stamp, ribbon, chain). Needs sized parent. Gates passed.",
-  "updatedAt": "2026-11-01T14:12:25.262Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.995Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/text-cursor/text-cursor.jsx",
+    "metaKey": "components/cursor-effects/text-cursor/text-cursor.json",
+    "codeSha256": "db20df2b29d9e213012f1257574cf6689ba98f7352c9e35cfabef7b1f16dcf4e",
+    "publishedAt": "2026-11-07T18:28:44.673Z",
+    "codeFile": "text-cursor.jsx",
+    "metaHash": "bc7eaf521ac2cb5c1e163cdb226da8e03505d500cb5e27de6e9a21869de4aca9"
+  }
 }

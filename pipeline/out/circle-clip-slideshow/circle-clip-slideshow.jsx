@@ -7,73 +7,82 @@ const DEFAULT_SLIDES = [
     image:
       "https://images.unsplash.com/photo-1781513747645-757fb2619e57?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "Far from\u00a0" }, { text: "Venice", style: "em" }],
+      [{ text: "Time at " }, { text: "the harbour", style: "em" }],
       [
-        { text: "sunset", style: "strong" },
-        { text: " in her " },
-        { text: "gaze", style: "em" },
+        { text: "before the " },
+        { text: "boats", style: "strong" },
+        { text: " leave" },
       ],
     ],
-    linkLabel: "Explore",
+    caption: "Six a.m., cold coffee, and nothing on the water yet.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
   {
     image:
       "https://images.unsplash.com/photo-1780163930838-1502715c3bc1?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "Temptation" }],
+      [{ text: "A quiet " }, { text: "room", style: "strong" }],
       [
-        { text: "a " },
-        { text: "desire", style: "em" },
-        { text: " to " },
-        { text: "engage", style: "strong" },
+        { text: "with the " },
+        { text: "windows", style: "em" },
+        { text: " open" },
       ],
     ],
-    linkLabel: "Explore",
+    caption: "Dust in the light and a radio somewhere down the hall.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
   {
     image:
       "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "Somebody's " }, { text: "game", style: "strong" }],
-      [{ text: "in ancient " }, { text: "dreams", style: "em" }],
+      [{ text: "Where the " }, { text: "road", style: "em" }],
+      [{ text: "runs " }, { text: "out", style: "strong" }],
     ],
-    linkLabel: "Explore",
+    caption: "Forty kilometres of nothing, and the best lunch of the year.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
   {
     image:
       "https://images.unsplash.com/photo-1611419010196-a360856fc42f?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "Heartful " }, { text: "acts", style: "strong" }],
-      [{ text: "when " }, { text: "passion", style: "em" }, { text: " calls" }],
+      [{ text: "Late " }, { text: "summer", style: "strong" }],
+      [
+        { text: "in a " },
+        { text: "borrowed", style: "em" },
+        { text: " town" },
+      ],
     ],
-    linkLabel: "Explore",
+    caption: "Long tables, loud neighbours and a language we mostly guessed.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
   {
     image:
       "https://images.unsplash.com/photo-1777902609361-a8b8b7a697fb?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "High " }, { text: "freedom", style: "em" }],
+      [{ text: "First " }, { text: "snow", style: "em" }],
       [
-        { text: "when " },
-        { text: "tears", style: "strong" },
-        { text: " are gone" },
+        { text: "on the " },
+        { text: "high", style: "strong" },
+        { text: " pass" },
       ],
     ],
-    linkLabel: "Explore",
+    caption: "The last bus turned back. We kept walking.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
   {
     image:
       "https://images.unsplash.com/photo-1777947085284-d454d1aa2f40?auto=format&fit=crop&w=720&q=80",
     rows: [
-      [{ text: "Silent " }, { text: "hours", style: "em" }],
-      [{ text: "before the " }, { text: "dawn", style: "strong" }],
+      [{ text: "The long " }, { text: "way", style: "strong" }],
+      [{ text: "back to " }, { text: "shore", style: "em" }],
     ],
-    linkLabel: "Explore",
+    caption: "We rowed against the tide and called it a decision.",
+    linkLabel: "Read more",
     linkHref: "#",
   },
 ];
@@ -83,13 +92,12 @@ export default function CircleClipSlideshow({
   bgColor = "#000",
   textColor = "#fff",
   frameColor = "#ff5ba4",
+  prevLabel = "Previous slide",
+  nextLabel = "Next slide",
   showNav = true,
   showIndex = true,
   clipInitial = "circle(55% at 70% 50%)",
   clipFinal = "circle(15% at 70% 50%)",
-  clipHover = "circle(20% at 30% 50%)",
-  hoverDuration = 1,
-  hoverEase = "expo",
   clipOutDuration = 1,
   clipOutEase = "power3",
   clipInDuration = 1.5,
@@ -108,9 +116,11 @@ export default function CircleClipSlideshow({
   autoplayDelay = 5000,
   enableKeyboard = true,
   enableWheel = false,
-  headlineSize = "clamp(2rem,6.5vw,6rem)",
-  accentSize = "clamp(2rem,7vw,6rem)",
-  serifFamily = "Georgia, serif",
+  headlineSize = "clamp(2.25rem,6vw,5.5rem)",
+  accentSize = "clamp(2.5rem,7.5vw,6.75rem)",
+  serifFamily = "'Instrument Serif', Georgia, serif",
+  sansFamily = "'Geist', system-ui, sans-serif",
+  fontUrl = "https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500&display=swap",
   height = "100vh",
   className = "",
 }) {
@@ -130,8 +140,6 @@ export default function CircleClipSlideshow({
 
   useEffect(() => {
     let cancelled = false;
-
-    const cleanups = [];
 
     import("gsap")
       .then((mod) => {
@@ -159,32 +167,6 @@ export default function CircleClipSlideshow({
           clipPath: clipInitial,
         });
         setReady(true);
-
-        parts.forEach((p) => {
-          if (!p.link) return;
-          const enter = () => {
-            gsap.killTweensOf(p.imgWrap);
-            gsap.to(p.imgWrap, {
-              duration: hoverDuration,
-              ease: hoverEase,
-              clipPath: clipHover,
-            });
-          };
-          const leave = () => {
-            gsap.killTweensOf(p.imgWrap);
-            gsap.to(p.imgWrap, {
-              duration: hoverDuration,
-              ease: hoverEase,
-              clipPath: clipInitial,
-            });
-          };
-          p.link.addEventListener("mouseenter", enter);
-          p.link.addEventListener("mouseleave", leave);
-          cleanups.push(() => {
-            p.link.removeEventListener("mouseenter", enter);
-            p.link.removeEventListener("mouseleave", leave);
-          });
-        });
 
         const navigate = (direction) => {
           if (animatingRef.current) return false;
@@ -318,11 +300,10 @@ export default function CircleClipSlideshow({
 
         navigateRef.current = navigate;
       })
-      .catch(() => {});
+      .catch(() => { });
 
     return () => {
       cancelled = true;
-      cleanups.forEach((fn) => fn());
       navigateRef.current = null;
       if (gsapRef.current && rootRef.current) {
         gsapRef.current.killTweensOf(rootRef.current.querySelectorAll("*"));
@@ -333,9 +314,6 @@ export default function CircleClipSlideshow({
     total,
     clipInitial,
     clipFinal,
-    clipHover,
-    hoverDuration,
-    hoverEase,
     clipOutDuration,
     clipOutEase,
     clipInDuration,
@@ -370,16 +348,20 @@ export default function CircleClipSlideshow({
     const root = rootRef.current;
     if (!root) return;
     let locked = false;
+    let timer;
     const onWheel = (e) => {
       if (locked || !navigateRef.current) return;
       locked = true;
       navigateRef.current(e.deltaY > 0 ? "next" : "prev");
-      setTimeout(() => {
+      timer = setTimeout(() => {
         locked = false;
       }, 900);
     };
     root.addEventListener("wheel", onWheel, { passive: true });
-    return () => root.removeEventListener("wheel", onWheel);
+    return () => {
+      clearTimeout(timer);
+      root.removeEventListener("wheel", onWheel);
+    };
   }, [enableWheel]);
 
   useEffect(() => {
@@ -405,7 +387,7 @@ export default function CircleClipSlideshow({
     cls +
     "-headline{font-size:" +
     headlineSize +
-    ";line-height:0.9;}" +
+    ";line-height:1;}" +
     "." +
     cls +
     "-headline em,." +
@@ -417,81 +399,94 @@ export default function CircleClipSlideshow({
     ";font-weight:400;}" +
     "." +
     cls +
-    "-headline em{font-style:italic;}" +
-    "." +
-    cls +
-    "-link::after{content:'';position:absolute;width:50%;height:1px;background:currentColor;left:0;bottom:-25%;transform:scale3d(0,1,1);opacity:0;transform-origin:0% 50%;transition:transform 0.3s,opacity 0s 0.3s;}" +
-    "." +
-    cls +
-    "-link:hover::after{opacity:1;transition:transform 0.3s;transform:scale3d(1,1,1);}";
+    "-headline em{font-style:italic;}";
+
+  const circleBtn =
+    "grid h-12 w-12 md:h-14 md:w-14 cursor-pointer place-items-center rounded-full border border-[color:var(--as-text)] bg-transparent p-0 text-[color:var(--as-text)] outline-none transition-colors duration-300 hover:bg-[color:var(--as-text)] hover:text-[color:var(--as-bg)] focus-visible:bg-[color:var(--as-text)] focus-visible:text-[color:var(--as-bg)]";
 
   return (
     <div
       ref={rootRef}
       className={
-        "relative w-full overflow-hidden font-sans antialiased " + className
+        "relative w-full overflow-hidden antialiased " + className
       }
-      style={{ backgroundColor: bgColor, color: textColor, height }}
+      style={{
+        backgroundColor: bgColor,
+        color: textColor,
+        height,
+        fontFamily: sansFamily,
+        "--as-text": textColor,
+        "--as-bg": bgColor,
+      }}
     >
+      <link rel="stylesheet" href={fontUrl} />
       <style dangerouslySetInnerHTML={{ __html: css }} />
 
-      <div
-        className="pointer-events-none absolute inset-0 z-50 grid content-between px-6 py-8 md:px-14 md:py-8"
-        style={{ color: frameColor }}
-      >
-        <span />
-
-        {showNav ? (
-          <div className="pointer-events-auto flex flex-wrap items-center justify-center md:justify-end">
-            <button
-              type="button"
-              aria-label="Previous slide"
-              onClick={() => navigateRef.current && navigateRef.current("prev")}
-              className="mx-2 block h-6 md:mx-3 w-[55px] cursor-pointer appearance-none border-0 bg-transparent p-0 outline-none"
-            >
-              <svg
-                viewBox="0 0 55 24"
-                className="block h-full w-full"
-                style={{ fill: textColor }}
-              >
-                <path d="M1.176 11.532a.5.5 0 00-.352.936c5.228 1.96 9.475 5.555 12.752 10.797a.5.5 0 00.848-.53c-3.39-5.424-7.81-9.163-13.248-11.203z" />
-                <path d="M1.176 12.468a.5.5 0 01-.352-.936C6.052 9.572 10.3 5.978 13.576.735a.5.5 0 01.848.53c-3.39 5.424-7.81 9.163-13.248 11.203z" />
-                <path d="M1 12.5a.5.5 0 110-1h53a.5.5 0 110 1H1z" />
-              </svg>
-            </button>
-
-            <button
-              type="button"
-              aria-label="Next slide"
-              onClick={() => navigateRef.current && navigateRef.current("next")}
-              className="mx-2 block h-6 md:mx-3 w-[55px] cursor-pointer appearance-none border-0 bg-transparent p-0 outline-none"
-            >
-              <svg
-                viewBox="0 0 55 24"
-                className="block h-full w-full"
-                style={{ fill: textColor }}
-              >
-                <path d="M53.824 11.532a.5.5 0 01.352.936c-5.228 1.96-9.475 5.555-12.752 10.797a.5.5 0 01-.848-.53c3.39-5.424 7.81-9.163 13.248-11.203z" />
-                <path d="M53.824 12.468a.5.5 0 00.352-.936C48.948 9.572 44.7 5.978 41.424.735a.5.5 0 00-.848.53c3.39 5.424 7.81 9.163 13.248 11.203z" />
-                <path d="M54 12.5a.5.5 0 100-1H1a.5.5 0 100 1h53z" />
-              </svg>
-            </button>
-
-            {showIndex && (
-              <div
-                className="ml-4 flex md:ml-8 items-center whitespace-nowrap rounded-full border px-4 py-3 text-center md:px-6 md:py-4"
-                style={{ color: textColor, borderColor: textColor }}
-              >
-                <span className="relative w-8 overflow-hidden">
-                  <span className="inline-block">{pad(current + 1)}</span>
-                </span>
-                <span className="mx-1">&mdash;</span>
-                <span className="w-8">{pad(total)}</span>
-              </div>
-            )}
+      <div className="pointer-events-none absolute inset-0 z-50">
+        {showIndex && (
+          <div className="absolute inset-x-0 top-0 flex items-center justify-end px-6 pt-6 md:px-[6vw] md:pt-8">
+            <div className="flex items-center gap-3 text-xs tabular-nums tracking-[0.2em] md:gap-4 md:text-sm">
+              <span style={{ color: frameColor }}>{pad(current + 1)}</span>
+              <span className="relative h-px w-12 md:w-20">
+                <span
+                  className="absolute inset-0 opacity-30"
+                  style={{ backgroundColor: textColor }}
+                />
+                <span
+                  className="absolute inset-0 origin-left transition-transform duration-700 ease-out"
+                  style={{
+                    backgroundColor: frameColor,
+                    transform: "scaleX(" + (current + 1) / total + ")",
+                  }}
+                />
+              </span>
+              <span className="opacity-60">{pad(total)}</span>
+            </div>
           </div>
-        ) : (
-          <span />
+        )}
+
+        {showNav && (
+          <div className="pointer-events-auto absolute bottom-8 right-6 flex gap-3 md:bottom-[9vh] md:right-[6vw]">
+            <button
+              type="button"
+              aria-label={prevLabel}
+              onClick={() => navigateRef.current && navigateRef.current("prev")}
+              className={circleBtn}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                className="h-5 w-5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M19 12H5M11 5l-7 7 7 7" />
+              </svg>
+            </button>
+
+            <button
+              type="button"
+              aria-label={nextLabel}
+              onClick={() => navigateRef.current && navigateRef.current("next")}
+              className={circleBtn}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                className="h-5 w-5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.5"
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                aria-hidden="true"
+              >
+                <path d="M5 12h14M13 5l7 7-7 7" />
+              </svg>
+            </button>
+          </div>
         )}
       </div>
 
@@ -504,7 +499,7 @@ export default function CircleClipSlideshow({
             key={i}
             className={
               cls +
-              "-slide absolute left-0 top-0 m-0 flex h-full w-full items-center justify-center" +
+              "-slide absolute left-0 top-0 m-0 flex h-full w-full items-end justify-start" +
               (i === 0 ? " " + cls + "-current" : "")
             }
           >
@@ -523,11 +518,11 @@ export default function CircleClipSlideshow({
               />
             </div>
 
-            <figcaption className="relative w-full cursor-default px-[10vw]">
+            <figcaption className="relative w-full cursor-default px-6 pb-8 text-left md:px-[6vw] md:pb-[9vh]">
               <h2
                 className={
                   cls +
-                  "-headline m-0 font-light uppercase [&_strong]:font-normal"
+                  "-headline m-0 font-light tracking-[-0.02em] [&_strong]:font-normal"
                 }
               >
                 {slide.rows.map((row, r) => (
@@ -553,18 +548,38 @@ export default function CircleClipSlideshow({
                 ))}
               </h2>
 
+              {slide.caption ? (
+                <p
+                  className={
+                    cls + "-row relative mt-5 block max-w-[34ch] overflow-hidden"
+                  }
+                >
+                  <span className="relative block text-base font-light leading-snug opacity-70 md:text-lg">
+                    {slide.caption}
+                  </span>
+                </p>
+              ) : null}
+
               <a
                 href={slide.linkHref || "#"}
                 className={
                   cls +
-                  "-link relative mt-4 inline-block font-light no-underline outline-none"
+                  "-link relative mt-6 inline-flex items-center gap-3 rounded-full border border-[color:var(--as-text)] px-6 py-3 text-base font-light no-underline outline-none transition-colors duration-300 hover:bg-[color:var(--as-text)] hover:text-[color:var(--as-bg)] focus-visible:bg-[color:var(--as-text)] focus-visible:text-[color:var(--as-bg)] md:mt-8 md:text-lg"
                 }
-                style={{
-                  color: textColor,
-                  fontSize: "clamp(1rem, 5vw, 1.75rem)",
-                }}
               >
-                <span>{slide.linkLabel || "Explore"}</span>
+                <span>{slide.linkLabel || "Read more"}</span>
+                <svg
+                  viewBox="0 0 24 24"
+                  className="h-4 w-4"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="1.5"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  aria-hidden="true"
+                >
+                  <path d="M5 12h14M13 5l7 7-7 7" />
+                </svg>
               </a>
             </figcaption>
           </figure>

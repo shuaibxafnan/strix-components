@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-contrast-pop",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap and gsap/Observer imports. Cleanup kills timeline and tweens. className and nav aria-labels added, mobile offsets. No variants.",
-  "updatedAt": "2026-11-01T12:41:12.688Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:54.692Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-contrast-pop/slideshow-contrast-pop.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-contrast-pop/slideshow-contrast-pop.json",
+    "codeSha256": "dc1af58ddd727aa4019634bedc0a030b85bc643f13182b23ffb9416b3e80957b",
+    "publishedAt": "2026-11-08T19:00:45.739Z",
+    "codeFile": "slideshow-contrast-pop.jsx",
+    "metaHash": "78fc4c498145a8ce5068cd31964996db09b7bdda37d83161651a677b7dc3e907"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "text-sparks",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Unused containerRef and fontStyle prop removed; background from canvasBg inline; className added. Letter mask not rebuilt on resize. Gates passed.",
-  "updatedAt": "2026-11-01T14:14:54.061Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:09.013Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/text-sparks/text-sparks.jsx",
+    "metaKey": "components/text-effects/text-sparks/text-sparks.json",
+    "codeSha256": "3395ae341d231a063b16cc4d904a354dc199fbf135a763c4c32c12208e6d04c6",
+    "codeFile": "text-sparks.jsx",
+    "publishedAt": "2026-11-15T09:20:35.502Z",
+    "metaHash": "7dd94062837006a728e4d720fb5d4bbb0c7a36a68ee3482fcee37c969c64bf8d"
+  }
 }

@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "smart-mouse-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Tiles wrap below lg, className added. Font Awesome CDN stylesheet kept, removed on unmount. Cursor is mouse-only. No variants.",
-  "updatedAt": "2026-11-01T12:55:41.757Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:15.891Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/smart-mouse-gallery/smart-mouse-gallery.jsx",
+    "metaKey": "components/cards-galleries/smart-mouse-gallery/smart-mouse-gallery.json",
+    "codeSha256": "5c444101d4b92e061e92daad67b8420af51fe7c85442e3895b3a0b7c51d9a14a",
+    "codeFile": "smart-mouse-gallery.jsx",
+    "publishedAt": "2026-11-10T18:23:24.480Z",
+    "metaHash": "022c6a4f26796d0e19a3cc8aeb4c14f93581158ea85836244f384b457b3f4157"
+  }
 }

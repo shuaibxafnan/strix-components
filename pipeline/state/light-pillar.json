@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "light-pillar",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, no variants, no deps. Fixed: needs WebGL2; absolutely positioned, parent must be positioned and sized; window pointer listeners; screen blend suits dark backgrounds; GPU-heavy raymarching; reduced-motion disables animation.",
-  "updatedAt": "2026-11-01T09:18:55.882Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:34.279Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/light-pillar/light-pillar.jsx",
+    "metaKey": "components/backgrounds-3d/light-pillar/light-pillar.json",
+    "codeSha256": "303ab2d1d71030e2240829ad2d11060d76d3df08ad0cfa762143939b98a510d5",
+    "publishedAt": "2026-11-07T18:05:21.936Z",
+    "codeFile": "light-pillar.jsx",
+    "metaHash": "5238e0fc20af2660a0c3006fd8da1207941374a9d0e700b93c5513459c752082"
+  }
 }

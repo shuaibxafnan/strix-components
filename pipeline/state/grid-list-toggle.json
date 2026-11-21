@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "grid-list-toggle",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Export renamed GridListToggleButton -> GridListToggle. Removed canvasBg, demo background, isMounted guard. Frame: root w-full h-screen flex centered. Shared ToggleIcon helper. Added gridLabel, listLabel, className props. Variants: none.",
-  "updatedAt": "2026-11-01T07:54:28.804Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T18:41:06.139Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/grid-list-toggle/grid-list-toggle.jsx",
+    "metaKey": "components/ui-elements/grid-list-toggle/grid-list-toggle.json",
+    "codeSha256": "c6226abaf5c6611f5d764af10787f4f8f5320894529fce1d543c55c182ae8a4a",
+    "codeFile": "grid-list-toggle.jsx",
+    "publishedAt": "2026-11-14T18:41:05.299Z",
+    "metaHash": "59d3ea9b75e5579bfb9a19b5db2205e1ad40500fc8b3241317181ad1f2bf4775"
+  }
 }

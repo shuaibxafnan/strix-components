@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "week-scheduler",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "No rename. Labels/colors now props. Kept Google Fonts import, randomUUID. Added timer cleanup (gate WARN remains). min-h-full to min-h-screen. Slot row wraps, min-w-[120px] time box. No frame, no variants.",
-  "updatedAt": "2026-11-01T15:37:25.927Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-15T10:39:58.121Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/week-scheduler/week-scheduler.jsx",
+    "metaKey": "components/ui-elements/week-scheduler/week-scheduler.json",
+    "codeSha256": "cbaa9c908892c26d25548d5cb3d7f3fe097ec81eb11a898cde67d4e5ee23c7d1",
+    "codeFile": "week-scheduler.jsx",
+    "publishedAt": "2026-11-15T09:16:05.630Z",
+    "metaHash": "6b92ee18a1f33a23ae4e1c7de0837ff0f759a9f3574e7cbf2f14535e23118fc5"
+  }
 }

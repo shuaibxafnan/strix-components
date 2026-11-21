@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fullscreen-section-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed green-sock-scroll -> fullscreen-section-scroll. gsap CDN loader replaced with dynamic import (gsap, gsap/Observer). Cleanup on unmount. Added textColor, backgroundColor, className, per-slide position. Default slide texts changed. Fixed invalid Tailwind class. Variants: none. Takes over page scroll.",
-  "updatedAt": "2026-11-01T07:52:15.107Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T11:43:41.421Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/fullscreen-section-scroll/fullscreen-section-scroll.jsx",
+    "metaKey": "components/scroll-section-layouts/fullscreen-section-scroll/fullscreen-section-scroll.json",
+    "codeSha256": "6579f92ed03682869f3da76d98e8f2501c215ea46a37a949cd570dec6ed95a91",
+    "codeFile": "fullscreen-section-scroll.jsx",
+    "publishedAt": "2026-11-14T10:53:25.969Z",
+    "metaHash": "04d7f05bd0cda35d888215287d2f3bb7dcbba437b310fb3428397cbf9b9b2383"
+  }
 }

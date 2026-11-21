@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "bounce-cards",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cards-galleries. No variants. transformStyles parses only rotate/translate strings; spring values and PATTERN hardcoded. Gates passed.",
-  "updatedAt": "2026-11-01T04:52:42.103Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:27.131Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bounce-cards/bounce-cards.jsx",
+    "metaKey": "components/cards-galleries/bounce-cards/bounce-cards.json",
+    "codeSha256": "a0834aeddfe698899dba13eae874ea391ccc82c0e6c37229205af3c2b11708d7",
+    "publishedAt": "2026-11-07T17:26:45.638Z",
+    "codeFile": "bounce-cards.jsx",
+    "metaHash": "cf8ee6c6946ce82853a721f9354383bc46631a781994c235610c8602ca86b674"
+  }
 }

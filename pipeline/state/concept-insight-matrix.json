@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "concept-insight-matrix",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame kept; items, labels, color props and className added. Behavior fixes beyond template: hover handlers read window.gsap (never set) so hover never ran, now use dynamically imported gsap; added unmount cleanup (timeline, tweens, onclick). Replay button fixed to viewport. Gates passed.",
-  "updatedAt": "2026-11-01T05:14:07.250Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-10T14:59:19.988Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/concept-insight-matrix/concept-insight-matrix.jsx",
+    "metaKey": "components/text-effects/concept-insight-matrix/concept-insight-matrix.json",
+    "codeSha256": "e7983dde46ff6cf844a0351674489ea2f92939229a2f600ed987a07a2d316d84",
+    "codeFile": "concept-insight-matrix.jsx",
+    "publishedAt": "2026-11-10T14:59:18.948Z",
+    "metaHash": "68b0db358e4a2d6de573fb2d818d3243dabba8d3716c6d6052849f586afa02a2"
+  }
 }

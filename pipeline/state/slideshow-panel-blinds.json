@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "slideshow-panel-blinds",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN loader replaced by gsap imports. Timeline and tweens killed on unmount, className added, console.error and trialWarn removed. No variants.",
-  "updatedAt": "2026-11-01T12:46:53.501Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T05:43:55.116Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/slideshow-panel-blinds/slideshow-panel-blinds.jsx",
+    "metaKey": "components/sliders-carousels/slideshow-panel-blinds/slideshow-panel-blinds.json",
+    "codeSha256": "238a9c867756758ea8224e592cfc1021269deae87a68649cbdf39a8d2b44fb5e",
+    "publishedAt": "2026-11-08T19:02:56.416Z",
+    "codeFile": "slideshow-panel-blinds.jsx",
+    "metaHash": "dcb10a3c1e4530341862b1705d8aca5abaac7141e0de49a7b87e2baa2017cda5"
+  }
 }

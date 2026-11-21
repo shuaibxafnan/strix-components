@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "animated-sparkle-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Frame added (demo gradient bg, padding dropped); className and hintColor props; comments removed. Gates passed.",
-  "updatedAt": "2026-10-31T19:50:34.145Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:26:08.479Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/animated-sparkle-text/animated-sparkle-text.jsx",
+    "metaKey": "components/text-effects/animated-sparkle-text/animated-sparkle-text.json",
+    "codeSha256": "d59121c278dac19a788ff75d83699173424e690e41c4ff25ed353c47118db585",
+    "publishedAt": "2026-11-08T15:21:04.567Z",
+    "codeFile": "animated-sparkle-text.jsx",
+    "metaHash": "2f8eb5fd1908f83037092a97155a38172a3f4df40dfd13168134f02f1e8043f6"
+  }
 }

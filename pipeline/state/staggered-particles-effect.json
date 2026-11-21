@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "staggered-particles-effect",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "className added. Empty placeholder removed. Cleanup pauses manualMovementTimeout. No frame, no variants. Category backgrounds-3d. Dep animejs. Idle path viewport measured once on mount.",
-  "updatedAt": "2026-11-01T13:20:37.200Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:13:42.189Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/staggered-particles-effect/staggered-particles-effect.jsx",
+    "metaKey": "components/backgrounds-3d/staggered-particles-effect/staggered-particles-effect.json",
+    "codeSha256": "f858385e3657d51a3799c5e3f219096e52400795c91514f4d66a9e2c1e437b79",
+    "codeFile": "staggered-particles-effect.jsx",
+    "publishedAt": "2026-11-14T11:54:17.078Z",
+    "metaHash": "6075442840e32a7b5c0e02043b837d5b930360065a2a7c2889e9d955e624b593"
+  }
 }

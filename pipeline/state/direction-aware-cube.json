@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "direction-aware-cube",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten. Gates passed. Removed demo header and showHeader/headerTitle/headerSubtitle props (ambiguous). ul maxWidth now min(100%, ...px). Google Fonts @import kept (fixed). No frame; no variants.",
-  "updatedAt": "2026-11-01T06:15:37.792Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T12:05:14.608Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/direction-aware-cube/direction-aware-cube.jsx",
+    "metaKey": "components/cards-galleries/direction-aware-cube/direction-aware-cube.json",
+    "codeSha256": "48f7432acf7f69f6fc7d8b4fe5da538dc4bbeb509abc1c318dfbbe8cabf70b28",
+    "codeFile": "direction-aware-cube.jsx",
+    "publishedAt": "2026-11-14T08:56:39.118Z",
+    "metaHash": "9c15d9e00f85dc2c85b739d4a1458321a411a60e107d4ba527ca316ab8cbfed9"
+  }
 }

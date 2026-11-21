@@ -6,10 +6,19 @@
   "bitsFolder": "text_animations",
   "slug": "scrambled-text",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Category text-effects. Variants on effect prop. Needs GSAP SplitText and ScrambleTextPlugin; children must be a string; root has hardcoded margin/max-width/font size.",
-  "updatedAt": "2026-11-01T11:17:04.119Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:38.372Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "text-effects",
+    "codeKey": "components/text-effects/scrambled-text/scrambled-text.jsx",
+    "metaKey": "components/text-effects/scrambled-text/scrambled-text.json",
+    "codeSha256": "026785b199a33592b317ec91848cbbb5837b4146a92c18ad3299111cf0f4e846",
+    "publishedAt": "2026-11-07T18:18:21.421Z",
+    "codeFile": "scrambled-text.jsx",
+    "metaHash": "4a77bd1544f55778541eb7c69cc7c86b88a476d67b4aa2f1335df49cc344ad86"
+  }
 }

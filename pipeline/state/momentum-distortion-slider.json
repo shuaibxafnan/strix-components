@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "momentum-distortion-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Index label min size 10px for mobile. Preloader, particles, hint kept. Wheel capture and touch-move preventDefault in fixed. Small portrait screens crop slide. No frame change, no variants.",
-  "updatedAt": "2026-11-01T09:50:37.118Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T13:06:48.289Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/momentum-distortion-slider/momentum-distortion-slider.jsx",
+    "metaKey": "components/sliders-carousels/momentum-distortion-slider/momentum-distortion-slider.json",
+    "codeSha256": "070409144d79206ffde8fa984449d57e4c47a23dbc160e0abe9d211aa4bc085f",
+    "codeFile": "momentum-distortion-slider.jsx",
+    "publishedAt": "2026-11-11T17:37:43.414Z",
+    "metaHash": "60dec5511374213650a743e232120fb7c5e5cc4c512ecec537e892bef8e12964"
+  }
 }

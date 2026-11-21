@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "parallax-showcase",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Added className on root. Nothing removed. Google Fonts link and font props kept. GSAP ScrollSmoother takes over page scroll.",
-  "updatedAt": "2026-11-01T10:23:31.542Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:36.089Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/parallax-showcase/parallax-showcase.jsx",
+    "metaKey": "components/scroll-section-layouts/parallax-showcase/parallax-showcase.json",
+    "codeSha256": "5f41bca201a3324fe9832496415563eac1768c579f133a06ae3e034bb36f391e",
+    "publishedAt": "2026-11-08T15:05:16.301Z",
+    "codeFile": "parallax-showcase.jsx",
+    "metaHash": "172c4af22d1378adfd51d20393d226821b13ad2fc4ed27572ed574eb0d60d9b9"
+  }
 }

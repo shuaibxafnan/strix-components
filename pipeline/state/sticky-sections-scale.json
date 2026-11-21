@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "sticky-sections-scale",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Lenis -> npm dynamic imports. Removed lenisUrl prop and Lenis fallback. className added. No frame, no variants. Kept fontFamily/fontFaces @font-face, hero, outro, loader overlay.",
-  "updatedAt": "2026-11-01T13:31:38.279Z",
+  "updatedAt": "2026-11-08T19:08:36.282Z",
   "gateOutput": "WARN  addEventListener with once and no removeEventListener\ngates passed"
 }

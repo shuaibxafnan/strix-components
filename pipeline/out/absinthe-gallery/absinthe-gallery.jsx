@@ -387,14 +387,14 @@ export default function AbsintheGallery({
                     />
 
                     <div
-                      className={`absolute inset-x-0 bottom-0 p-[5.5vmin] text-[max(2.9vmin,12px)] leading-[1.45] transition duration-500 ${flipped ? "translate-y-3" : "translate-y-0"
+                      className={`absolute inset-x-0 bottom-0 p-[5.5vmin] text-[max(2vmin,12px)] leading-[1.45] transition duration-500 ${flipped ? "translate-y-3" : "translate-y-0"
                         }`}
                     >
-                      <h3 className="mb-[0.3em] font-[family-name:var(--title)] text-[2.2em] font-normal leading-none">
+                      <h3 className="mb-[0.3em] font-[family-name:var(--title)] text-[1.5em] font-normal leading-none">
                         {item.frontTitle}
                       </h3>
                       <p className="m-0">
-                        <strong className="block text-[1.05em] font-medium tracking-wide text-[var(--accent)]">
+                        <strong className="block font-medium tracking-wide text-[var(--accent)]">
                           {item.frontDate}
                         </strong>
                         <em className="mt-[0.5em] block max-w-[52ch] font-light not-italic opacity-90">
@@ -427,7 +427,7 @@ export default function AbsintheGallery({
                     />
 
                     <div
-                      className={`absolute inset-x-0 bottom-0 p-[5.5vmin] text-[max(2.9vmin,12px)] leading-[1.75] transition duration-500 ${flipped ? "translate-y-0" : "translate-y-3"
+                      className={`absolute inset-x-0 bottom-0 p-[5.5vmin] text-[max(2vmin,12px)] leading-[1.75] transition duration-500 ${flipped ? "translate-y-0" : "translate-y-3"
                         }`}
                     >
                       <p className="m-0">
@@ -437,7 +437,7 @@ export default function AbsintheGallery({
                             dangerouslySetInnerHTML={{ __html: item.backQuote }}
                           />
                         </q>
-                        <em className="mt-[0.6em] block font-[family-name:var(--serif)] text-[1.9em] not-italic leading-none text-[var(--accent)]">
+                        <em className="mt-[0.6em] block font-[family-name:var(--serif)] text-[1.5em] not-italic leading-none text-[var(--accent)]">
                           {item.backAttribution}
                         </em>
                       </p>

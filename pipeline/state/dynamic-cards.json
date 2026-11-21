@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "dynamic-cards",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Header kept, now prop-driven (eyebrow, bgColor, textColor, className, per-card imageAlt and cta.href). Subtitle default changed to Curated Archive. Per-card image toggle in fixed. No frame, no variants.",
-  "updatedAt": "2026-11-01T06:33:58.235Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-12T16:26:40.578Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/dynamic-cards/dynamic-cards.jsx",
+    "metaKey": "components/cards-galleries/dynamic-cards/dynamic-cards.json",
+    "codeSha256": "b0c7fab9fc4778419182ba5c8701473e80343a1fd4f04b7acf26405c421315da",
+    "codeFile": "dynamic-cards.jsx",
+    "publishedAt": "2026-11-12T16:26:39.324Z",
+    "metaHash": "6c3cc58b40db1b85badbf55aad5c6db2bed8434662d42713fd43ded832627136"
+  }
 }

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useRef, useState } from "react";
+import { useRef, useState } from "react";
 
 const DEFAULT_SLIDES = [
   {
@@ -37,247 +37,187 @@ const DEFAULT_SLIDES = [
   },
 ];
 
+const pad = (n) => String(n + 1).padStart(2, "0");
+
+const NAV_BTN =
+  "absolute flex h-12 w-12 cursor-pointer items-center justify-center border-none bg-white/[0.07] text-xl [transition:color_var(--ms)_ease-in-out,background-color_0.2s,transform_0.2s] hover:bg-white/[0.12] focus:outline-none focus-visible:ring-2 focus-visible:ring-white/60 active:scale-95";
+
 export default function VerticalSplitSlider({
   slides = DEFAULT_SLIDES,
   splitRatio = 35,
+  mobileSplitRatio = 40,
   transitionMs = 500,
   leftBg = "#0d0d0d",
   leftTextColor = "#e8e8e8",
   leftMutedColor = "#555555",
   fontFamily = "Sometype Mono",
   showCounter = true,
+  prevLabel = "Previous slide",
+  nextLabel = "Next slide",
+  swipe = true,
   className = "",
 }) {
   const [activeIndex, setActiveIndex] = useState(0);
-
-  const leftRef = useRef(null);
-  const rightRef = useRef(null);
+  const touchStart = useRef({ x: 0, y: 0 });
 
   const total = slides.length;
-  useEffect(() => {
-    const left = leftRef.current;
-    if (!left) return;
-    left.style.top = `-${(total - 1) * 100}vh`;
-  }, [total]);
-  function changeSlide(direction) {
-    setActiveIndex((prev) => {
-      let next = prev;
-      if (direction === "up") {
-        next = prev + 1 >= total ? 0 : prev + 1;
-      } else {
-        next = prev - 1 < 0 ? total - 1 : prev - 1;
-      }
-
-      const sliderHeight =
-        leftRef.current?.closest(".ps-container")?.clientHeight ??
-        window.innerHeight;
-      if (rightRef.current) {
-        rightRef.current.style.transform = `translateY(-${next * sliderHeight}px)`;
-      }
-      if (leftRef.current) {
-        leftRef.current.style.transform = `translateY(${next * sliderHeight}px)`;
-      }
-
-      return next;
-    });
-  }
   const accent = slides[activeIndex]?.accent ?? "#888";
-  const pad = (n) => String(n + 1).padStart(2, "0");
+  const textSlides = slides.map((slide, i) => ({ slide, i })).reverse();
+
+  const step = (direction) =>
+    setActiveIndex((prev) => (prev + direction + total) % total);
+
+  const onTouchStart = (e) => {
+    touchStart.current = { x: e.touches[0].clientX, y: e.touches[0].clientY };
+  };
+
+  const onTouchEnd = (e) => {
+    if (!swipe) return;
+    const dx = e.changedTouches[0].clientX - touchStart.current.x;
+    const dy = e.changedTouches[0].clientY - touchStart.current.y;
+    if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+    step(dx < 0 ? 1 : -1);
+  };
+
+  const rootStyle = {
+    fontFamily: `'${fontFamily}', monospace`,
+    "--i": activeIndex,
+    "--n": total,
+    "--ms": `${transitionMs}ms`,
+    "--split": `${splitRatio}%`,
+    "--m-split": `${mobileSplitRatio}%`,
+    "--lbg": leftBg,
+    "--ltext": leftTextColor,
+    "--lmuted": leftMutedColor,
+  };
 
   return (
-    <>
-      <style>{`
-        @import url('https://fonts.googleapis.com/css2?family=${encodeURIComponent(fontFamily)}:wght@400;700&display=swap');
+    <div
+      className={`relative flex h-[100svh] w-full touch-pan-y flex-col overflow-hidden md:h-screen md:flex-row ${className}`}
+      style={rootStyle}
+      onTouchStart={onTouchStart}
+      onTouchEnd={onTouchEnd}
+    >
+      <link
+        rel="stylesheet"
+        href={`https://fonts.googleapis.com/css2?family=${fontFamily.replace(/ /g, "+")}:wght@400;700&display=swap`}
+      />
 
-        .ps-left-panel,
-        .ps-right-panel {
-          transition: transform ${transitionMs}ms ease-in-out;
-        }
-        .ps-accent-rule {
-          transition: border-color ${transitionMs}ms ease-in-out,
-                      color        ${transitionMs}ms ease-in-out;
-        }
-        .ps-watermark {
-          transition: color ${transitionMs}ms ease-in-out,
-                      opacity ${transitionMs}ms ease-in-out;
-        }
-        .ps-nav-btn:hover {
-          background-color: rgba(255,255,255,0.12);
-        }
-        .ps-nav-btn:focus {
-          outline: none;
-        }
-        .ps-nav-btn:active {
-          transform: scale(0.94);
-        }
-      `}</style>
-      <div
-        className={`ps-container relative w-full h-screen overflow-hidden ${className}`}
-        style={{ fontFamily: `'${fontFamily}', monospace` }}
-      >
-        <div
-          ref={leftRef}
-          className="ps-left-panel absolute top-0 left-0 h-full"
-          style={{
-            width: `${splitRatio}%`,
-            backgroundColor: leftBg,
-          }}
-        >
-          {slides.map((slide, i) => (
-            <div
-              key={i}
-              className="relative flex flex-col justify-center h-screen px-4 sm:px-10 overflow-hidden"
-              style={{ backgroundColor: leftBg }}
-            >
-              <span
-                className="ps-watermark absolute right-4 bottom-4 select-none pointer-events-none"
-                style={{
-                  fontSize: "clamp(6rem, 14vw, 11rem)",
-                  fontWeight: 700,
-                  lineHeight: 1,
-                  color: i === activeIndex ? slide.accent : "transparent",
-                  opacity: i === activeIndex ? 0.08 : 0,
-                }}
-                aria-hidden="true"
-              >
-                {pad(i)}
-              </span>
+      <div className="relative order-2 h-[var(--m-split)] w-full shrink-0 overflow-hidden bg-[color:var(--lbg)] md:order-1 md:h-full md:w-[var(--split)]">
+        <div className="absolute inset-0 flex transition-transform duration-[var(--ms)] ease-in-out [transform:translateX(calc((var(--i)_-_var(--n)_+_1)*100%))] md:flex-col md:[transform:translateY(calc((var(--i)_-_var(--n)_+_1)*100%))]">
+          {textSlides.map(({ slide, i }) => {
+            const isActive = i === activeIndex;
+
+            return (
               <div
-                className="ps-accent-rule pl-3 sm:pl-6 relative"
-                style={{
-                  borderLeft: `3px solid ${i === activeIndex ? slide.accent : "transparent"}`,
-                }}
+                key={i}
+                className="relative flex h-full w-full shrink-0 flex-col justify-center overflow-hidden bg-[color:var(--lbg)] px-6 md:px-10"
               >
-                <p
-                  className="mb-3 tracking-[0.2em] uppercase text-xs"
-                  style={{ color: leftMutedColor }}
-                >
-                  {slide.subtitle}
-                </p>
-                <h1
-                  className="mb-4 font-bold leading-none"
+                <span
+                  className="pointer-events-none absolute bottom-3 right-4 select-none text-[clamp(6rem,14vw,11rem)] font-bold leading-none [transition:color_var(--ms)_ease-in-out,opacity_var(--ms)_ease-in-out] md:bottom-4"
                   style={{
-                    fontSize: "clamp(1.25rem, 4vw, 3.5rem)",
-                    color: leftTextColor,
+                    color: isActive ? slide.accent : "transparent",
+                    opacity: isActive ? 0.08 : 0,
                   }}
+                  aria-hidden="true"
                 >
-                  {slide.title}
-                </h1>
-                <p
-                  className="text-sm tracking-wide"
-                  style={{ color: leftMutedColor }}
-                >
-                  {slide.body}
-                </p>
-              </div>
-              {showCounter && i === activeIndex && (
+                  {pad(i)}
+                </span>
+
                 <div
-                  className="absolute bottom-10 left-4 sm:left-10 text-xs tracking-[0.25em]"
-                  style={{ color: leftMutedColor }}
+                  className="relative border-l-[3px] pl-4 [transition:border-color_var(--ms)_ease-in-out] md:pl-6"
+                  style={{ borderLeftColor: isActive ? slide.accent : "transparent" }}
                 >
-                  <span style={{ color: slide.accent }}>{pad(i)}</span>
-                  <span className="mx-1">/</span>
-                  <span>{pad(total - 1)}</span>
+                  <p className="mb-3 text-xs uppercase tracking-[0.2em] text-[color:var(--lmuted)]">
+                    {slide.subtitle}
+                  </p>
+                  <h1 className="mb-4 text-[length:clamp(1.75rem,8vw,2.75rem)] font-bold leading-none text-[color:var(--ltext)] md:text-[length:clamp(1.25rem,4vw,3.5rem)]">
+                    {slide.title}
+                  </h1>
+                  <p className="text-sm tracking-wide text-[color:var(--lmuted)]">
+                    {slide.body}
+                  </p>
                 </div>
-              )}
-            </div>
-          ))}
-        </div>
-        <div
-          ref={rightRef}
-          className="ps-right-panel absolute top-0 h-full"
-          style={{
-            left: `${splitRatio}%`,
-            width: `${100 - splitRatio}%`,
-          }}
-        >
-          {slides.map((slide, i) => (
-            <div
-              key={i}
-              className="relative h-screen w-full bg-center bg-cover bg-no-repeat"
-              style={{ backgroundImage: `url('${slide.image}')` }}
-            >
-              <div
-                className="absolute inset-0 pointer-events-none"
-                style={{
-                  background:
-                    "linear-gradient(to right, rgba(0,0,0,0.35) 0%, transparent 18%)",
-                }}
-              />
-            </div>
-          ))}
-        </div>
-        <div
-          className="absolute z-50"
-          style={{
-            left: `${splitRatio}%`,
-            top: "50%",
-          }}
-        >
-          <button
-            className="ps-nav-btn absolute flex items-center justify-center cursor-pointer border-none"
-            onClick={() => changeSlide("down")}
-            aria-label="Previous slide"
-            style={{
-              transform: "translateX(-100%)",
-              borderRadius: "50% 0 0 50%",
-              width: 48,
-              height: 48,
-              backgroundColor: "rgba(255,255,255,0.07)",
-              color: accent,
-              transition: `color ${transitionMs}ms ease-in-out, background-color 0.2s`,
-              fontSize: 18,
-            }}
-          >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 16 16"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M4 6l4 4 4-4"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </button>
-          <button
-            className="ps-nav-btn absolute flex items-center justify-center cursor-pointer border-none"
-            onClick={() => changeSlide("up")}
-            aria-label="Next slide"
-            style={{
-              transform: "translateY(-100%)",
-              borderRadius: "0 50% 50% 0",
-              width: 48,
-              height: 48,
-              backgroundColor: "rgba(255,255,255,0.07)",
-              color: accent,
-              transition: `color ${transitionMs}ms ease-in-out, background-color 0.2s`,
-              fontSize: 18,
-            }}
-          >
-            <svg
-              width="16"
-              height="16"
-              viewBox="0 0 16 16"
-              fill="none"
-              aria-hidden="true"
-            >
-              <path
-                d="M4 10l4-4 4 4"
-                stroke="currentColor"
-                strokeWidth="1.8"
-                strokeLinecap="round"
-                strokeLinejoin="round"
-              />
-            </svg>
-          </button>
+
+                {showCounter && isActive && (
+                  <div className="absolute bottom-6 left-6 text-xs tracking-[0.25em] text-[color:var(--lmuted)] md:bottom-10 md:left-10">
+                    <span style={{ color: slide.accent }}>{pad(i)}</span>
+                    <span className="mx-1">/</span>
+                    <span>{pad(total - 1)}</span>
+                  </div>
+                )}
+              </div>
+            );
+          })}
         </div>
       </div>
-    </>
+
+      <div className="relative order-1 min-h-0 w-full flex-1 overflow-hidden md:order-2 md:h-full">
+        <div className="absolute inset-0 flex transition-transform duration-[var(--ms)] ease-in-out [transform:translateX(calc(var(--i)*-100%))] md:flex-col md:[transform:translateY(calc(var(--i)*-100%))]">
+          {slides.map((slide, i) => (
+            <div
+              key={i}
+              role="img"
+              aria-label={slide.title}
+              className="relative h-full w-full shrink-0 bg-cover bg-center bg-no-repeat"
+              style={{ backgroundImage: `url('${slide.image}')` }}
+            >
+              <div className="pointer-events-none absolute inset-0 [background:linear-gradient(to_top,rgba(0,0,0,0.35)_0%,transparent_18%)] md:[background:linear-gradient(to_right,rgba(0,0,0,0.35)_0%,transparent_18%)]" />
+            </div>
+          ))}
+        </div>
+      </div>
+
+      <div className="absolute left-1/2 top-[calc(100%-var(--m-split))] z-50 md:left-[var(--split)] md:top-1/2">
+        <button
+          type="button"
+          className={`${NAV_BTN} -translate-x-full -translate-y-1/2 rounded-l-full md:translate-y-0`}
+          onClick={() => step(-1)}
+          aria-label={prevLabel}
+          style={{ color: accent }}
+        >
+          <svg
+            className="rotate-90 md:rotate-0"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 6l4 4 4-4"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </button>
+        <button
+          type="button"
+          className={`${NAV_BTN} -translate-y-1/2 rounded-r-full md:-translate-y-full`}
+          onClick={() => step(1)}
+          aria-label={nextLabel}
+          style={{ color: accent }}
+        >
+          <svg
+            className="rotate-90 md:rotate-0"
+            width="16"
+            height="16"
+            viewBox="0 0 16 16"
+            fill="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 10l4-4 4 4"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              strokeLinecap="round"
+              strokeLinejoin="round"
+            />
+          </svg>
+        </button>
+      </div>
+    </div>
   );
 }

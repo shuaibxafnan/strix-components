@@ -4,41 +4,43 @@ import { useEffect, useState, useRef } from "react";
 
 const DEFAULT_SLIDES = [
   {
-    id: "scotland",
+    id: "first-light",
     image:
       "https://images.unsplash.com/photo-1781513747645-757fb2619e57?auto=format&fit=crop&w=1600&q=80",
-    title: "Highlands",
-    subtitle: "Scotland",
-    description: "The mountains are calling",
+    title: "First Light",
+    subtitle: "Morning",
+    description: "Start before the world wakes up",
   },
   {
-    id: "peru",
+    id: "long-ridge",
     image:
       "https://images.unsplash.com/photo-1780163930838-1502715c3bc1?auto=format&fit=crop&w=1600&q=80",
-    title: "Machu Picchu",
-    subtitle: "Peru",
-    description: "Adventure is never far away",
+    title: "Long Ridge",
+    subtitle: "Afternoon",
+    description: "Follow the line to the edge",
   },
   {
-    id: "france",
+    id: "still-water",
     image:
       "https://images.unsplash.com/photo-1780269579991-79bc18ee6f56?auto=format&fit=crop&w=1600&q=80",
-    title: "Chamonix",
-    subtitle: "France",
-    description: "Let your dreams come true",
+    title: "Still Water",
+    subtitle: "Evening",
+    description: "Stay until the light goes quiet",
   },
 ];
 
 export default function VoyageSlider({
   slidesData = DEFAULT_SLIDES,
-  slideWidth = "clamp(120px,25vw,300px)",
-  slideAspect = "2/3",
+  slideWidth = "clamp(160px,28vw,380px)",
+  mobileSlideWidth = "62vw",
+  slideAspect = "1/1",
   transitionDuration = "800ms",
   backgroundColor = "#0a0a0a",
   textColor = "#ffffff",
-  loadingLabel = "{loadingLabel}",
+  loadingLabel = "Syncing Environments",
   prevLabel = "Previous Slide",
   nextLabel = "Next Slide",
+  swipe = true,
   className = "",
 }) {
   const [mounted, setMounted] = useState(false);
@@ -237,6 +239,30 @@ export default function VoyageSlider({
     };
   }, [mounted, slidesData]);
 
+  useEffect(() => {
+    const el = containerRef.current;
+    if (!mounted || !swipe || !el) return;
+    let x = 0;
+    let y = 0;
+    const onStart = (e) => {
+      x = e.touches[0].clientX;
+      y = e.touches[0].clientY;
+    };
+    const onEnd = (e) => {
+      const dx = e.changedTouches[0].clientX - x;
+      const dy = e.changedTouches[0].clientY - y;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+      const total = slidesData.length;
+      setCurrentIndex((prev) => (prev + (dx < 0 ? 1 : -1) + total) % total);
+    };
+    el.addEventListener("touchstart", onStart, { passive: true });
+    el.addEventListener("touchend", onEnd, { passive: true });
+    return () => {
+      el.removeEventListener("touchstart", onStart);
+      el.removeEventListener("touchend", onEnd);
+    };
+  }, [mounted, swipe, slidesData.length]);
+
   if (!mounted) {
     return <div className="fixed inset-0" style={{ backgroundColor }} />;
   }
@@ -251,37 +277,40 @@ export default function VoyageSlider({
   return (
     <div
       ref={containerRef}
-      className={`w-full h-screen flex items-center justify-center overflow-hidden font-sans relative antialiased ${className}`}
+      className={`relative flex min-h-screen w-full items-center justify-center overflow-hidden py-10 font-sans antialiased [--slide-width:var(--sw-m)] md:h-screen md:py-0 md:[--slide-width:var(--sw-d)] touch-pan-y ${className}`}
       style={{
-        "--slide-width": slideWidth,
+        "--sw-d": slideWidth,
+        "--sw-m": mobileSlideWidth,
         "--slide-aspect": slideAspect,
         "--slide-transition-duration": transitionDuration,
-        "--slide-transition-easing": "ease",
         backgroundColor,
         color: textColor,
       }}
     >
       {slidesData.map((slide, i) => {
-        let stateAttr = {};
-        if (i === currentIndex) stateAttr["data-current"] = true;
-        else if (i === nextIdx) stateAttr["data-next"] = true;
-        else if (i === prevIdx) stateAttr["data-previous"] = true;
+        const state =
+          i === currentIndex
+            ? "opacity-100"
+            : i === nextIdx
+              ? "translate-x-10 opacity-0"
+              : i === prevIdx
+                ? "-translate-x-10 opacity-0"
+                : "opacity-0";
 
         return (
           <div
             key={`bg-${slide.id}`}
-            {...stateAttr}
             style={{ "--bg": `url(${slide.image})` }}
-            className="fixed inset-[-20%] bg-[image:var(--bg)] bg-cover bg-center z-0 pointer-events-none transition-all duration-[var(--slide-transition-duration)] var(--slide-transition-easing) before:absolute before:inset-0 before:bg-black/75 before:backdrop-blur-md not-[[data-current]]:opacity-0 data-[data-previous]:-translate-x-10 data-[data-next]:translate-x-10"
+            className={`pointer-events-none fixed inset-[-20%] z-0 bg-[image:var(--bg)] bg-cover bg-center transition-all duration-[var(--slide-transition-duration)] before:absolute before:inset-0 before:bg-black/75 before:backdrop-blur-md ${state}`}
           />
         );
       })}
 
-      <div className="w-[calc(3*var(--slide-width))] h-[calc(2*(var(--slide-width)*1.5))] flex items-center justify-between px-4 z-10 relative">
+      <div className="relative z-10 flex w-full flex-wrap items-center justify-center gap-x-8 gap-y-6 px-4 md:w-[calc(3*var(--slide-width))] md:flex-nowrap md:justify-between md:gap-0">
         <button
           onClick={() => handleStep(-1)}
           aria-label={prevLabel}
-          className="w-12 h-12 flex items-center justify-center rounded-full opacity-60 hover:opacity-100 transition-opacity z-50 group"
+          className="group z-50 flex h-12 w-12 items-center justify-center rounded-full opacity-60 ring-1 ring-white/25 transition-opacity hover:opacity-100 md:ring-0"
         >
           <svg
             className="w-10 h-10 fill-none stroke-2 transition-transform group-hover:-translate-x-0.5"
@@ -294,8 +323,8 @@ export default function VoyageSlider({
           </svg>
         </button>
 
-        <div className="flex-1 h-full grid place-items-center relative">
-              <div className="w-full h-full grid place-items-center [grid-area:1/-1] pointer-events-none z-10">
+        <div className="relative order-first grid w-full basis-full place-items-center md:order-none md:flex-1 md:basis-auto">
+          <div className="w-full h-full grid place-items-center [grid-area:1/-1] pointer-events-none z-10">
             {slidesData.map((slide, i) => {
               const isCurrent = i === currentIndex;
               const isNext = i === nextIdx;
@@ -323,20 +352,21 @@ export default function VoyageSlider({
                 <div
                   key={`slide-${slide.id}`}
                   data-slide-item
-                  className={`w-[var(--slide-width)] aspect-[var(--slide-aspect)] select-none [perspective:1200px] [grid-area:1/-1] transition-all duration-[var(--slide-transition-duration)] var(--slide-transition-easing) ${placementStyles} ${zIndexClass}`}
+                  className={`w-[var(--slide-width)] aspect-[var(--slide-aspect)] select-none [perspective:1200px] [grid-area:1/-1] transition-all duration-[var(--slide-transition-duration)] ${placementStyles} ${zIndexClass}`}
                 >
-                              <div
+                  <div
                     data-slide-inner
                     className="w-full h-full relative [transform-style:preserve-3d] [backface-visibility:hidden] [transform:rotateX(var(--rotX,0deg))_rotateY(var(--rotY,0deg))]"
                   >
                     <div className="w-full h-full relative shadow-2xl [transform:translateZ(0px)] [mask-image:linear-gradient(white,white)]">
                       <img
-                        className={`w-full h-full object-cover absolute top-50 left-50 [transform:translate(-50%,-50%)_scale(1.15)_translate3d(var(--bgPosX,0%),var(--bgPosY,0%),0px)] [backface-visibility:hidden] transition-all duration-300 ${isCurrent ? "brightness-[0.85]" : "brightness-[0.45]"
+                        className={`absolute inset-0 h-full w-full object-cover [transform:scale(1.15)_translate3d(var(--bgPosX,0%),var(--bgPosY,0%),0px)] [backface-visibility:hidden] transition-all duration-300 ${isCurrent ? "brightness-[0.85]" : "brightness-[0.45]"
                           }`}
                         src={slide.image}
                         alt={slide.title}
                         loading="eager"
                       />
+                      <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
                     </div>
                   </div>
                 </div>
@@ -344,7 +374,7 @@ export default function VoyageSlider({
             })}
           </div>
 
-              <div className="w-full h-full grid place-items-center [grid-area:1/-1] pointer-events-none z-40">
+          <div className="w-full h-full grid place-items-center [grid-area:1/-1] pointer-events-none z-40">
             {slidesData.map((slide, i) => {
               const isCurrent = i === currentIndex;
 
@@ -360,9 +390,9 @@ export default function VoyageSlider({
                     <div className="absolute left-[-5%] bottom-[12%] h-fit pointer-events-none [transform:translateZ(60px)] z-50">
                       <div className="overflow-hidden font-bold uppercase tracking-wider text-[calc(1.4rem+1cqw)] leading-none drop-shadow-md">
                         <span
-                          className={`block transition-all duration-[var(--slide-transition-duration)] var(--slide-transition-easing) delay-100 ${isCurrent
-                              ? "opacity-100 translate-y-0"
-                              : "opacity-0 translate-y-full"
+                          className={`block transition-all duration-[var(--slide-transition-duration)] delay-100 ${isCurrent
+                            ? "opacity-100 translate-y-0"
+                            : "opacity-0 translate-y-full"
                             }`}
                         >
                           {slide.title}
@@ -371,9 +401,9 @@ export default function VoyageSlider({
 
                       <div className="overflow-hidden font-semibold text-neutral-200 uppercase tracking-wide text-[calc(0.9rem+0.5cqw)] mt-1.5 ml-1 drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]">
                         <span
-                          className={`block transition-all duration-[var(--slide-transition-duration)] var(--slide-transition-easing) delay-150 ${isCurrent
-                              ? "opacity-100 translate-y-0"
-                              : "opacity-0 translate-y-full"
+                          className={`block transition-all duration-[var(--slide-transition-duration)] delay-150 ${isCurrent
+                            ? "opacity-100 translate-y-0"
+                            : "opacity-0 translate-y-full"
                             }`}
                         >
                           {slide.subtitle}
@@ -382,9 +412,9 @@ export default function VoyageSlider({
 
                       <div className="overflow-hidden font-light text-neutral-300 text-xs tracking-normal mt-2 ml-1.5 font-serif italic drop-shadow-[0_2px_4px_rgba(0,0,0,0.4)]">
                         <span
-                          className={`block transition-all duration-[var(--slide-transition-duration)] var(--slide-transition-easing) delay-200 ${isCurrent
-                              ? "opacity-100 translate-y-0"
-                              : "opacity-0 translate-y-full"
+                          className={`block transition-all duration-[var(--slide-transition-duration)] delay-200 ${isCurrent
+                            ? "opacity-100 translate-y-0"
+                            : "opacity-0 translate-y-full"
                             }`}
                         >
                           {slide.description}
@@ -401,7 +431,7 @@ export default function VoyageSlider({
         <button
           onClick={() => handleStep(1)}
           aria-label={nextLabel}
-          className="w-12 h-12 flex items-center justify-center rounded-full opacity-60 hover:opacity-100 transition-opacity z-50 group"
+          className="group z-50 flex h-12 w-12 items-center justify-center rounded-full opacity-60 ring-1 ring-white/25 transition-opacity hover:opacity-100 md:ring-0"
         >
           <svg
             className="w-10 h-10 fill-none stroke-2 transition-transform group-hover:translate-x-0.5"

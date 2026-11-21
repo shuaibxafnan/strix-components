@@ -4,12 +4,12 @@
   "sourceHash": "e34a658c8951b49f5f358d1a879068f3e23df53042cdaa4151aabbcefa47dc72",
   "isReactBits": false,
   "bitsFolder": null,
-  "slug": "warp-zoom-slideshow",
+  "slug": "zoom-warp-slideshow",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed ContemplativeWarpSlideshowN2 -> WarpZoomSlideshow. No frame. Loaded gsap and CustomEase via npm dynamic import instead of CDN scripts; fixed listener cleanup; hint text and className now props. Removed console.error catch. No variants.",
-  "updatedAt": "2026-11-01T05:16:10.677Z",
+  "updatedAt": "2026-11-15T13:43:37.216Z",
   "gateOutput": "gates passed"
 }

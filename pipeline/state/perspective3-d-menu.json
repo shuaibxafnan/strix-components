@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "perspective-3d-menu",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed perspective3-d-menu -> perspective-3d-menu; responsive adjusted",
-  "updatedAt": "2026-11-01T10:30:55.306Z",
-  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed"
+  "updatedAt": "2026-11-14T10:14:25.002Z",
+  "gateOutput": "WARN  setTimeout without clearTimeout\ngates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/perspective-3d-menu/perspective-3d-menu.jsx",
+    "metaKey": "components/navigation-menus/perspective-3d-menu/perspective-3d-menu.json",
+    "codeSha256": "878a2b0c424fdfb83767b0ceb4f75ca6409d37ac5ae35b8f450998ab8bec2934",
+    "codeFile": "perspective-3d-menu.jsx",
+    "publishedAt": "2026-11-12T06:45:06.894Z",
+    "metaHash": "a0816bbcf15fe42f004d6c88aa93256e9775e8e673f2d8d51a77b4f512f9438d"
+  }
 }

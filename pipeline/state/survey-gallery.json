@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "survey-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Hardcoded text moved to props label, returnLabel, elevationSuffix; className added; card width max(slotWidthVw, 180px); touch listeners added and removed on unmount. Gates passed.",
-  "updatedAt": "2026-11-01T14:00:56.258Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.326Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/survey-gallery/survey-gallery.jsx",
+    "metaKey": "components/cards-galleries/survey-gallery/survey-gallery.json",
+    "codeSha256": "6b683cd974a156d1ff31b9221fd2ab8088dcabc5651f393037a8587521f86036",
+    "publishedAt": "2026-11-08T19:14:29.358Z",
+    "codeFile": "survey-gallery.jsx",
+    "metaHash": "34229bd420234e4024d8f97808e59458c95963ca8f54e65c83ed4bed996fe68f"
+  }
 }

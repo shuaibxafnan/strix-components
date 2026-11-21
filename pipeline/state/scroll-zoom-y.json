@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "scroll-zoom-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Renamed to scroll-zoom-gallery. Removed unused accentColor, scrollbar CSS. Fixed 0$1 label bug. items prop, color props, className. Needs CSS animation-timeline. No frame, no variants.",
-  "updatedAt": "2026-11-01T11:39:04.532Z",
+  "updatedAt": "2026-11-11T14:42:38.435Z",
   "gateOutput": "gates passed"
 }

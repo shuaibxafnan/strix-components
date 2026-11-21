@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "phone-letters-scroll",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Renamed historical-call-letters -> phone-letters-scroll (HistoricalLetters -> PhoneLettersScroll). CDN next/script loading replaced with dynamic imports (gsap, gsap/ScrollTrigger). Added title, emptyText, className; removed unused phoneRef. Listeners removed on unmount. Frame added. Variants: none. Phone max-w fits 360px.",
-  "updatedAt": "2026-11-07T05:54:01.040Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T14:48:55.935Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/phone-letters-scroll/phone-letters-scroll.jsx",
+    "metaKey": "components/scroll-section-layouts/phone-letters-scroll/phone-letters-scroll.json",
+    "codeSha256": "1f67e9f2a720a21c9be6b871274c62396c8834bfdb13c991ce8b55ebd61fd93c",
+    "codeFile": "phone-letters-scroll.jsx",
+    "publishedAt": "2026-11-11T14:48:54.820Z",
+    "metaHash": "7a00e0e77bf896dc5b436ccfca909f23283a82754cdc973ed2d3ce85fe3d20fa"
+  }
 }

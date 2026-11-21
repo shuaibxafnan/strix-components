@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "flow-field",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Removed unused stateRef. Added min-h-screen to root. bgColor trail fade supports hex or black only. Category backgrounds-3d. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:11:31.571Z",
+  "updatedAt": "2026-11-14T10:50:49.039Z",
   "gateOutput": "gates passed"
 }

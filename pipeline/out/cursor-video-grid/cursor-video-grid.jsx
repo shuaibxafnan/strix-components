@@ -96,7 +96,7 @@ export default function CursorVideoGrid({
     : false;
 
   return (
-    <div className={`relative flex w-full select-none flex-col items-center justify-center overflow-hidden p-4 md:p-8 ${className}`}>
+    <div className={`relative flex w-full min-h-screen select-none flex-col items-center justify-center overflow-hidden p-4 md:p-8 ${className}`}>
       <div className="grid w-full max-w-6xl grid-cols-1 gap-8 lg:grid-cols-2">
         {videos.map((item) => {
           const isPlaying = playbackStates[item.id] || false;

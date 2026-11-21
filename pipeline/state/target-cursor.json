@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "target-cursor",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "JSON written; component unchanged. Category cursor-effects. Fine-pointer only; global listeners and style tag. Gates passed.",
-  "updatedAt": "2026-11-01T14:07:21.411Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:43.659Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/target-cursor/target-cursor.jsx",
+    "metaKey": "components/cursor-effects/target-cursor/target-cursor.json",
+    "codeSha256": "5d559c0b96b5d71f27dd5f7f35f59d9cadb906acfea9cad16692aedccf4a9dfc",
+    "publishedAt": "2026-11-07T18:30:52.929Z",
+    "codeFile": "target-cursor.jsx",
+    "metaHash": "1403eb88a52d8b9e4720111259a5aa85980f12e6dade160a8f458770d5eba4fc"
+  }
 }

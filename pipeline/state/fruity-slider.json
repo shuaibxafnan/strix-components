@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "fruity-slider",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Removed brand header and brandName prop. Root w-screen to w-full. next/font kept. No frame, no variants.",
-  "updatedAt": "2026-11-01T07:19:50.527Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-11T14:57:39.052Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "sliders-carousels",
+    "codeKey": "components/sliders-carousels/fruity-slider/fruity-slider.jsx",
+    "metaKey": "components/sliders-carousels/fruity-slider/fruity-slider.json",
+    "codeSha256": "d771378afb4d28158a6361ed99afc02364dfadd10c0fe92463e2998d195ec7de",
+    "codeFile": "fruity-slider.jsx",
+    "publishedAt": "2026-11-11T14:57:37.965Z",
+    "metaHash": "19960dad62902d5db8508923e8d655510be7f88cbab262e775d6380c57f97d71"
+  }
 }

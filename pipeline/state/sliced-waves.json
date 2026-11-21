@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "sliced-waves",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits: JSON only. Needs WebGL2, fills parent, window pointermove. dpr has no default. No variants.",
-  "updatedAt": "2026-11-01T12:38:26.401Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:39.473Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/sliced-waves/sliced-waves.jsx",
+    "metaKey": "components/backgrounds-3d/sliced-waves/sliced-waves.json",
+    "codeSha256": "3a92899df7d5d47c2aad9b62095ab2ef832ef5d0442928b28ac91b133480297f",
+    "publishedAt": "2026-11-07T18:33:04.958Z",
+    "codeFile": "sliced-waves.jsx",
+    "metaHash": "5dd879f340c3bca74b349f33b7ed365820a93fbad2d54bdc76e0418830ad4d6c"
+  }
 }

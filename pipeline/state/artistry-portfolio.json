@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "artistry-portfolio",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Brand/email defaults neutralized; className/bgColor/textColor/footerColor props; header and button colors hardcoded (needsCodeEdit). Gates passed.",
-  "updatedAt": "2026-10-31T19:54:33.381Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:25.538Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "scroll-section-layouts",
+    "codeKey": "components/scroll-section-layouts/artistry-portfolio/artistry-portfolio.jsx",
+    "metaKey": "components/scroll-section-layouts/artistry-portfolio/artistry-portfolio.json",
+    "codeSha256": "894e20ec22ca183dfbf91ee3ce4a2be514a571972822787aa0073bf7523cef89",
+    "publishedAt": "2026-11-08T10:00:11.701Z",
+    "codeFile": "artistry-portfolio.jsx",
+    "metaHash": "4b77eed4dce78aaa8771562dcfa0cde981d1b65212e7df622e7d5c8f06ded28f"
+  }
 }

@@ -4,7 +4,7 @@ import React, { useEffect, useRef, useState } from "react";
 import { DotLottie } from "@lottiefiles/dotlottie-web";
 
 export default function AnimatedSparkleText({
-  text = "Animation",
+  text = "Sparkles",
   fontSize = "clamp(3rem, 8vw, 6rem)",
   speed = 1,
   accentColor = "#ffd36b",

@@ -6,10 +6,19 @@
   "bitsFolder": "background",
   "slug": "plasma-wave",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Needs WebGL2 and sized parent. Heavy shader on low-end mobile. Pointer listener on window. Honors reduced motion. Pixel ratio cap 2, light pixels cap 2.4M. No variants, no deps.",
-  "updatedAt": "2026-11-01T10:38:22.116Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:37.027Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/plasma-wave/plasma-wave.jsx",
+    "metaKey": "components/backgrounds-3d/plasma-wave/plasma-wave.json",
+    "codeSha256": "7669adee9ba0ee849c677c4a4551273c40e93ed241ed3023dbedeac3bc84882f",
+    "publishedAt": "2026-11-07T18:16:26.533Z",
+    "codeFile": "plasma-wave.jsx",
+    "metaHash": "c2b49ea910dc55a7544367373493c9ebd85a9028e6e6d286db9b03dd461c9450"
+  }
 }

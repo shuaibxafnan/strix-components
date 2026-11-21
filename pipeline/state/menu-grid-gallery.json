@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "menu-grid-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "gates passed. gsap via dynamic import with gsap.context cleanup; console.error removed; label props and className added. Google Fonts injection and body background tint kept (listed in fixed). No variants, no frame.",
-  "updatedAt": "2026-11-01T09:43:13.902Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-14T10:14:24.585Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "navigation-menus",
+    "codeKey": "components/navigation-menus/menu-grid-gallery/menu-grid-gallery.jsx",
+    "metaKey": "components/navigation-menus/menu-grid-gallery/menu-grid-gallery.json",
+    "codeSha256": "08fac11db2622fc44b6f08adafdbde7f86e7df9b95be00aebf6a0aa19e69ad6a",
+    "codeFile": "menu-grid-gallery.jsx",
+    "publishedAt": "2026-11-14T09:25:29.927Z",
+    "metaHash": "4207e2e107b30bff4ad0d179d9de82c11c7d36f61fccb2ef68cb0be276662bf9"
+  }
 }

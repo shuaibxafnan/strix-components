@@ -1,0 +1,62 @@
+[
+    {
+        "id": "mit",
+        "label": "MIT",
+        "name": "MIT",
+        "decision": "attribution"
+    },
+    {
+        "id": "apache-2",
+        "label": "Apache 2.0",
+        "name": "Apache-2.0",
+        "decision": "attribution"
+    },
+    {
+        "id": "bsd",
+        "label": "BSD",
+        "name": "BSD",
+        "decision": "attribution"
+    },
+    {
+        "id": "isc",
+        "label": "ISC",
+        "name": "ISC",
+        "decision": "attribution"
+    },
+    {
+        "id": "cc-by",
+        "label": "CC BY",
+        "name": "CC BY",
+        "decision": "attribution"
+    },
+    {
+        "id": "mit-commons-clause",
+        "label": "MIT + Commons Clause (React Bits)",
+        "name": "MIT + Commons Clause",
+        "decision": "attribution"
+    },
+    {
+        "id": "cc0",
+        "label": "CC0 or public domain",
+        "name": "CC0",
+        "decision": "cleared"
+    },
+    {
+        "id": "permission",
+        "label": "Own work or written permission",
+        "name": "Own work or written permission",
+        "decision": "cleared"
+    },
+    {
+        "id": "custom",
+        "label": "Custom, describe in notes",
+        "name": "Custom",
+        "decision": "attribution"
+    },
+    {
+        "id": "none",
+        "label": "No license or not usable",
+        "name": "No license",
+        "decision": "blocked"
+    }
+]

@@ -6,10 +6,10 @@
   "bitsFolder": null,
   "slug": "tip-coin",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "dropped",
   "attempt": 0,
   "comments": [],
   "note": "Rewritten to template. Root min-h-screen changed to h-screen. Kept next/font Gloria Hallelujah. Category ui-elements; dep gsap.",
-  "updatedAt": "2026-11-01T14:21:56.763Z",
+  "updatedAt": "2026-11-15T09:18:30.272Z",
   "gateOutput": "gates passed"
 }

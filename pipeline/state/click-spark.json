@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "click-spark",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Category cursor-effects. Variants: shape (line, streak, dot, star). No dependencies. Parent needs defined height. Gates passed.",
-  "updatedAt": "2026-11-01T05:06:13.428Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:29.152Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cursor-effects",
+    "codeKey": "components/cursor-effects/click-spark/click-spark.jsx",
+    "metaKey": "components/cursor-effects/click-spark/click-spark.json",
+    "codeSha256": "1c31c73406640fb14b7e6cae22bea571ae9b080c1eb1e4927956ba56d42db9e3",
+    "publishedAt": "2026-11-07T17:28:39.630Z",
+    "codeFile": "click-spark.jsx",
+    "metaHash": "eedbd6b08cb2fd293362f885a7a41ada9d23e99b54a4c866df5f305728c1fa15"
+  }
 }

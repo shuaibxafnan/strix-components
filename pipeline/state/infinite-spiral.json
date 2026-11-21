@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "infinite-spiral",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Bits describe-only. Gates passed. Category cards-galleries. animationMode (auto, scroll, drag, all) documented as variants. Limits in fixed: needs items well above cardsPerTurn, parent needs height, window scroll listener and rAF loop, drag blocks link clicks. Source unchanged.",
-  "updatedAt": "2026-11-01T08:54:03.395Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.645Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/infinite-spiral/infinite-spiral.jsx",
+    "metaKey": "components/cards-galleries/infinite-spiral/infinite-spiral.json",
+    "codeSha256": "0982006c17023ebfa2821f330bd3554b61d2b6443ae1081966241c8846eb9fc4",
+    "publishedAt": "2026-11-07T18:03:15.333Z",
+    "codeFile": "infinite-spiral.jsx",
+    "metaHash": "28553aef5f6354444358c6897eedd357b8a4422954c0fe6a2f08aa579d83cd71"
+  }
 }

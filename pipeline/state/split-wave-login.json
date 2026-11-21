@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "split-wave-login",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Empty comments removed. Props added: className, text, link and href props. No frame, no variants. Kept mounted gate and style jsx global (affects all inputs).",
-  "updatedAt": "2026-11-01T13:12:24.404Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T09:34:39.568Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/split-wave-login/split-wave-login.jsx",
+    "metaKey": "components/ui-elements/split-wave-login/split-wave-login.json",
+    "codeSha256": "eeb7a5f9cf615723f01b6fe90e74f10fbcea31601eda526c9488df4f67b77c9b",
+    "codeFile": "split-wave-login.jsx",
+    "publishedAt": "2026-11-15T09:34:38.434Z",
+    "metaHash": "6b156115691ef96aed970023c741a5c5703176a5eb2f0f95cde7438bbb5f3614"
+  }
 }

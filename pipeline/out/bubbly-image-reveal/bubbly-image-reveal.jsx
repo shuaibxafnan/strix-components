@@ -110,9 +110,7 @@ const createMeshItem = (w, h, segments) => {
 export default function BubblyImageReveal({
   images = DEFAULT_IMAGES,
   imageSizes = DEFAULT_IMAGE_SIZES,
-  heading = "Image Reveal",
   bgColor = "#000",
-  headingColor = "#fff",
   revealDuration = 3.0,
   cameraFov = 35,
   cameraNear = 0.1,
@@ -239,14 +237,6 @@ export default function BubblyImageReveal({
         ref={canvasRef}
         className="fixed top-0 left-0 outline-none [scrollbar-width:none]"
       />
-
-      <h1
-        className="fixed bottom-4 right-8 uppercase font-medium text-[12vmin] leading-none [mix-blend-mode:difference]"
-        style={{ color: headingColor }}
-      >
-        {heading}
-      </h1>
-
       {images.map((_, i) => (
         <section key={i} className="relative h-screen" />
       ))}

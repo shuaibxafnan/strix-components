@@ -6,10 +6,19 @@
   "bitsFolder": "animations",
   "slug": "sticker-peel",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "Gates passed. Source copied unchanged. Category ui-elements. Needs WebGL2. Absolutely positioned top-left in parent. Remote images need CORS. Fixed pixel width.",
-  "updatedAt": "2026-11-01T13:25:18.178Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:42.266Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "ui-elements",
+    "codeKey": "components/ui-elements/sticker-peel/sticker-peel.jsx",
+    "metaKey": "components/ui-elements/sticker-peel/sticker-peel.json",
+    "codeSha256": "158a7c68d522d040731b4d766a7c10b9da4d3c6ec094874fcf899be0862f9fa1",
+    "publishedAt": "2026-11-07T18:32:04.198Z",
+    "codeFile": "sticker-peel.jsx",
+    "metaHash": "afc3fbc12b0f65737ba91f094095254f73b3e8304f1b17e4d8a3aba6ec73f01a"
+  }
 }

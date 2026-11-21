@@ -6,10 +6,19 @@
   "bitsFolder": null,
   "slug": "bento-flip-gallery",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "CDN gsap/ScrollTrigger/Flip -> npm dynamic imports; className prop. Gates passed.",
-  "updatedAt": "2026-10-31T19:59:29.744Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-15T11:09:01.207Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "cards-galleries",
+    "codeKey": "components/cards-galleries/bento-flip-gallery/bento-flip-gallery.jsx",
+    "metaKey": "components/cards-galleries/bento-flip-gallery/bento-flip-gallery.json",
+    "codeSha256": "6b515441abd8e547606bbde18b5b5f6743000bdd49c2004d2984c0ed2b714d6b",
+    "publishedAt": "2026-11-08T18:37:59.001Z",
+    "codeFile": "bento-flip-gallery.jsx",
+    "metaHash": "24040e4ef3f568c3c8ddc262b41729d241ef42c873434c0c8ee9e6104b96e55b"
+  }
 }

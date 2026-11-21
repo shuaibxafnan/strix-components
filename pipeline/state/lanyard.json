@@ -6,10 +6,19 @@
   "bitsFolder": "components",
   "slug": "lanyard",
   "nameLocked": true,
-  "status": "in_review",
+  "status": "published",
   "attempt": 0,
   "comments": [],
   "note": "React Bits, JSX copied unchanged. Category backgrounds-3d, dep three. Variants: glossy, matte, holographic, metallic. Fixed: needs WebGL; parent needs height; canvas aria-hidden; cross-origin images need CORS.",
-  "updatedAt": "2026-11-01T09:13:47.217Z",
-  "gateOutput": "gates passed"
+  "updatedAt": "2026-11-09T17:53:33.853Z",
+  "gateOutput": "gates passed",
+  "published": {
+    "category": "backgrounds-3d",
+    "codeKey": "components/backgrounds-3d/lanyard/lanyard.jsx",
+    "metaKey": "components/backgrounds-3d/lanyard/lanyard.json",
+    "codeSha256": "898129d2741301e9a298cd82c22c6839694833d5e511f59fd7411a8856c64a66",
+    "publishedAt": "2026-11-07T18:04:20.242Z",
+    "codeFile": "lanyard.jsx",
+    "metaHash": "54be2ecf1176d0e49f3d60a03ff6d02a032cbbb4abfa29b3de8f863831bf3125"
+  }
 }
